@@ -1,0 +1,10 @@
+# Strictly isolate all British Library EAP temporary thumbnails/crops & build artifacts
+_local_iiif_cache/
+_scratch/
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.obj
+*.pdb
+.DS_Store
