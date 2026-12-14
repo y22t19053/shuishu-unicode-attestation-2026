@@ -1,0 +1,7367 @@
+[
+  {
+    "row_id": 1,
+    "pdam22_codepoint": "U+1B300",
+    "han_gloss": "一",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.666,
+    "wsf_head_iou3": 0.4222,
+    "peer_scores": {
+      "WSF": 0.4222,
+      "WZL": 0.313,
+      "Mojikyo": 0.666
+    }
+  },
+  {
+    "row_id": 2,
+    "pdam22_codepoint": "U+1B31A",
+    "han_gloss": "二",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.27,
+    "wsf_head_iou3": 0.1893,
+    "peer_scores": {
+      "WSF": 0.1893,
+      "WZL": 0.169,
+      "ZJR": 0.2134,
+      "Nishida": 0.27,
+      "Mojikyo": 0.2029
+    }
+  },
+  {
+    "row_id": 3,
+    "pdam22_codepoint": "U+1B31D",
+    "han_gloss": "三",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.2772,
+    "wsf_head_iou3": 0.2352,
+    "peer_scores": {
+      "WSF": 0.2352,
+      "WZL": 0.2052,
+      "ZJR": 0.1551,
+      "Nishida": 0.2772,
+      "Mojikyo": 0.2221
+    }
+  },
+  {
+    "row_id": 4,
+    "pdam22_codepoint": "U+1B49F",
+    "han_gloss": "四",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.5207,
+    "wsf_head_iou3": 0.4016,
+    "peer_scores": {
+      "WSF": 0.4016,
+      "WZL": 0.4418,
+      "ZJR": 0.3478,
+      "Nishida": 0.5207,
+      "Mojikyo": 0.4286
+    }
+  },
+  {
+    "row_id": 5,
+    "pdam22_codepoint": "U+1B442",
+    "han_gloss": "五",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.4228,
+    "wsf_head_iou3": 0.3891,
+    "peer_scores": {
+      "WSF": 0.3891,
+      "WZL": 0.3296,
+      "WZL_g2": 0.1599,
+      "WZL_g3": 0.0687,
+      "ZJR": 0.4016,
+      "Nishida": 0.4228,
+      "Mojikyo": 0.3414
+    }
+  },
+  {
+    "row_id": 6,
+    "pdam22_codepoint": "U+1B41D",
+    "han_gloss": "六",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.486,
+    "wsf_head_iou3": 0.486,
+    "peer_scores": {
+      "WSF": 0.486,
+      "WZL": 0.4586,
+      "ZJR": 0.1854,
+      "Nishida": 0.3839,
+      "Mojikyo": 0.4514
+    }
+  },
+  {
+    "row_id": 7,
+    "pdam22_codepoint": "U+1B3DD",
+    "han_gloss": "七",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4932,
+    "wsf_head_iou3": 0.2704,
+    "peer_scores": {
+      "WSF": 0.2704,
+      "WZL": 0.4932,
+      "ZJR": 0.2544,
+      "Nishida": 0.4114,
+      "Mojikyo": 0.3587
+    }
+  },
+  {
+    "row_id": 8,
+    "pdam22_codepoint": "U+1B429",
+    "han_gloss": "八",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.551,
+    "wsf_head_iou3": 0.551,
+    "peer_scores": {
+      "WSF": 0.551,
+      "WZL": 0.2261,
+      "ZJR": 0.432,
+      "Nishida": 0.1289,
+      "Mojikyo": 0.211
+    }
+  },
+  {
+    "row_id": 9,
+    "pdam22_codepoint": "U+1B3E1",
+    "han_gloss": "九",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.3203,
+    "wsf_head_iou3": 0.2579,
+    "peer_scores": {
+      "WSF": 0.2579,
+      "WZL": 0.3128,
+      "ZJR": 0.1798,
+      "Nishida": 0.2336,
+      "Mojikyo": 0.3203
+    }
+  },
+  {
+    "row_id": 10,
+    "pdam22_codepoint": "U+1B3DC",
+    "han_gloss": "十",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.6678,
+    "wsf_head_iou3": 0.5949,
+    "peer_scores": {
+      "WSF": 0.5949,
+      "WZL": 0.6678,
+      "ZJR": 0.6609,
+      "Nishida": 0.5542,
+      "Mojikyo": 0.5305
+    }
+  },
+  {
+    "row_id": 11,
+    "pdam22_codepoint": "U+1B3DE",
+    "han_gloss": "十一",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.6175,
+    "wsf_head_iou3": 0.4651,
+    "peer_scores": {
+      "WSF": 0.4651,
+      "WZL": 0.6175,
+      "ZJR": 0.2686,
+      "Nishida": 0.2798
+    }
+  },
+  {
+    "row_id": 12,
+    "pdam22_codepoint": "U+1B3E4",
+    "han_gloss": "十二",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.6294,
+    "wsf_head_iou3": 0.6294,
+    "peer_scores": {
+      "WSF": 0.6294,
+      "WZL": 0.4591,
+      "ZJR": 0.0771,
+      "Nishida": 0.1601
+    }
+  },
+  {
+    "row_id": 13,
+    "pdam22_codepoint": "U+1B454",
+    "han_gloss": "二十",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 14,
+    "pdam22_codepoint": "U+1B3CC",
+    "han_gloss": "百",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4654,
+    "wsf_head_iou3": 0.4306,
+    "peer_scores": {
+      "WSF": 0.4306,
+      "WZL": 0.4654
+    }
+  },
+  {
+    "row_id": 15,
+    "pdam22_codepoint": "U+1B3C2",
+    "han_gloss": "千",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 16,
+    "pdam22_codepoint": "U+1B393",
+    "han_gloss": "万",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4818,
+    "wsf_head_iou3": 0.4818,
+    "peer_scores": {
+      "WSF": 0.4818
+    }
+  },
+  {
+    "row_id": 17,
+    "pdam22_codepoint": "U+1B33B",
+    "han_gloss": "半",
+    "category": "01_numbers",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4031,
+    "wsf_head_iou3": 0.4031,
+    "peer_scores": {
+      "WSF": 0.4031,
+      "WZL": 0.396
+    }
+  },
+  {
+    "row_id": 18,
+    "pdam22_codepoint": "U+1B3E3",
+    "han_gloss": "双",
+    "category": "01_numbers",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 19,
+    "pdam22_codepoint": "U+1B362",
+    "han_gloss": "甲",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.7867,
+    "wsf_head_iou3": 0.537,
+    "peer_scores": {
+      "WSF": 0.537,
+      "WZL": 0.3179,
+      "WZL_g2": 0.3243,
+      "WZL_g3": 0.418,
+      "WZL_g4": 0.3342,
+      "ZJR": 0.7867,
+      "Nishida": 0.5424,
+      "Mojikyo": 0.5633
+    }
+  },
+  {
+    "row_id": 20,
+    "pdam22_codepoint": "U+1B352",
+    "han_gloss": "乙",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.1696,
+    "wsf_head_iou3": 0.1199,
+    "peer_scores": {
+      "WSF": 0.1199,
+      "WZL": 0.0852,
+      "ZJR": 0.0958,
+      "Nishida": 0.1696,
+      "Mojikyo": 0.1238
+    }
+  },
+  {
+    "row_id": 21,
+    "pdam22_codepoint": "U+1B301",
+    "han_gloss": "丙",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.4779,
+    "wsf_head_iou3": 0.394,
+    "peer_scores": {
+      "WSF": 0.394,
+      "WZL": 0.3064,
+      "ZJR": 0.3539,
+      "Nishida": 0.3317,
+      "Mojikyo": 0.4779
+    }
+  },
+  {
+    "row_id": 22,
+    "pdam22_codepoint": "U+1B3C6",
+    "han_gloss": "丁",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5364,
+    "wsf_head_iou3": 0.5364,
+    "peer_scores": {
+      "WSF": 0.5364,
+      "WZL": 0.3423,
+      "ZJR": 0.5035,
+      "Nishida": 0.4644,
+      "Mojikyo": 0.1866
+    }
+  },
+  {
+    "row_id": 23,
+    "pdam22_codepoint": "U+1B3E7",
+    "han_gloss": "戊",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.537,
+    "wsf_head_iou3": 0.3591,
+    "peer_scores": {
+      "WSF": 0.3591,
+      "WZL": 0.245,
+      "ZJR": 0.3032,
+      "Nishida": 0.537,
+      "Mojikyo": 0.447
+    }
+  },
+  {
+    "row_id": 24,
+    "pdam22_codepoint": "U+1B37D",
+    "han_gloss": "己",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.3531,
+    "wsf_head_iou3": 0.3001,
+    "peer_scores": {
+      "WSF": 0.3001,
+      "WZL": 0.2244,
+      "WZL_g2": 0.125,
+      "ZJR": 0.3441,
+      "Nishida": 0.3531,
+      "Mojikyo": 0.3099
+    }
+  },
+  {
+    "row_id": 25,
+    "pdam22_codepoint": "U+1B450",
+    "han_gloss": "庚",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.617,
+    "wsf_head_iou3": 0.617,
+    "peer_scores": {
+      "WSF": 0.617,
+      "WZL": 0.4502,
+      "ZJR": 0.359,
+      "Nishida": 0.4619,
+      "Mojikyo": 0.2895
+    }
+  },
+  {
+    "row_id": 26,
+    "pdam22_codepoint": "U+1B321",
+    "han_gloss": "辛",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.7021,
+    "wsf_head_iou3": 0.7021,
+    "peer_scores": {
+      "WSF": 0.7021,
+      "WZL": 0.2506,
+      "WZL_g2": 0.4933,
+      "WZL_g3": 0.162,
+      "WZL_g4": 0.2452,
+      "ZJR": 0.3491,
+      "Nishida": 0.5254,
+      "Mojikyo": 0.405
+    }
+  },
+  {
+    "row_id": 27,
+    "pdam22_codepoint": "U+1B383",
+    "han_gloss": "壬",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.4226,
+    "wsf_head_iou3": 0.4015,
+    "peer_scores": {
+      "WSF": 0.4015,
+      "WZL": 0.3028,
+      "ZJR": 0.304,
+      "Nishida": 0.4226,
+      "Mojikyo": 0.2424
+    }
+  },
+  {
+    "row_id": 28,
+    "pdam22_codepoint": "U+1B34B",
+    "han_gloss": "癸",
+    "category": "02_heavenly_stems_10",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4766,
+    "wsf_head_iou3": 0.4766,
+    "peer_scores": {
+      "WSF": 0.4766,
+      "WZL": 0.422,
+      "WZL_g2": 0.3911,
+      "ZJR": 0.4122,
+      "Nishida": 0.3013,
+      "Mojikyo": 0.3392
+    }
+  },
+  {
+    "row_id": 29,
+    "pdam22_codepoint": "U+1B3EB",
+    "han_gloss": "子",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.4824,
+    "wsf_head_iou3": 0.4459,
+    "peer_scores": {
+      "WSF": 0.4459,
+      "WZL": 0.4004,
+      "WZL_g2": 0.2783,
+      "ZJR": 0.4824,
+      "Nishida": 0.4483,
+      "Mojikyo": 0.4251
+    }
+  },
+  {
+    "row_id": 30,
+    "pdam22_codepoint": "U+1B3EC",
+    "han_gloss": "丑",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.6898,
+    "wsf_head_iou3": 0.5286,
+    "peer_scores": {
+      "WSF": 0.5286,
+      "WZL": 0.3822,
+      "WZL_g2": 0.3326,
+      "ZJR": 0.3207,
+      "Nishida": 0.6898,
+      "Mojikyo": 0.3028
+    }
+  },
+  {
+    "row_id": 31,
+    "pdam22_codepoint": "U+1B420",
+    "han_gloss": "寅",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.659,
+    "wsf_head_iou3": 0.5107,
+    "peer_scores": {
+      "WSF": 0.5107,
+      "WZL": 0.6288,
+      "WZL_g2": 0.4618,
+      "WZL_g3": 0.3249,
+      "WZL_g5": 0.4803,
+      "WZL_g6": 0.3009,
+      "WZL_g7": 0.5058,
+      "ZJR": 0.659,
+      "Nishida": 0.5559,
+      "Mojikyo": 0.6515
+    }
+  },
+  {
+    "row_id": 32,
+    "pdam22_codepoint": "U+1B364",
+    "han_gloss": "卯",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.6916,
+    "wsf_head_iou3": 0.6678,
+    "peer_scores": {
+      "WSF": 0.6678,
+      "WZL": 0.3287,
+      "WZL_g2": 0.4067,
+      "WZL_g3": 0.3403,
+      "ZJR": 0.6844,
+      "Nishida": 0.6392,
+      "Mojikyo": 0.6916
+    }
+  },
+  {
+    "row_id": 33,
+    "pdam22_codepoint": "U+1B44C",
+    "han_gloss": "辰",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.6645,
+    "wsf_head_iou3": 0.6645,
+    "peer_scores": {
+      "WSF": 0.6645,
+      "WZL": 0.514,
+      "ZJR": 0.4865,
+      "Nishida": 0.5143,
+      "Mojikyo": 0.4272
+    }
+  },
+  {
+    "row_id": 34,
+    "pdam22_codepoint": "U+1B3EA",
+    "han_gloss": "巳",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.662,
+    "wsf_head_iou3": 0.3014,
+    "peer_scores": {
+      "WSF": 0.3014,
+      "WZL": 0.4865,
+      "WZL_g2": 0.2884,
+      "ZJR": 0.662,
+      "Nishida": 0.366,
+      "Mojikyo": 0.344
+    }
+  },
+  {
+    "row_id": 35,
+    "pdam22_codepoint": "U+1B3E2",
+    "han_gloss": "午",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.4458,
+    "wsf_head_iou3": 0.3531,
+    "peer_scores": {
+      "WSF": 0.3531,
+      "WZL": 0.3767,
+      "WZL_g2": 0.3982,
+      "WZL_g3": 0.3936,
+      "ZJR": 0.2266,
+      "Nishida": 0.4023,
+      "Mojikyo": 0.4458
+    }
+  },
+  {
+    "row_id": 36,
+    "pdam22_codepoint": "U+1B44A",
+    "han_gloss": "未",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.4693,
+    "wsf_head_iou3": 0.376,
+    "peer_scores": {
+      "WSF": 0.376,
+      "WZL": 0.3577,
+      "ZJR": 0.4693,
+      "Nishida": 0.3918,
+      "Mojikyo": 0.404
+    }
+  },
+  {
+    "row_id": 37,
+    "pdam22_codepoint": "U+1B3BA",
+    "han_gloss": "申",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.6092,
+    "wsf_head_iou3": 0.5843,
+    "peer_scores": {
+      "WSF": 0.5843,
+      "WZL": 0.5661,
+      "ZJR": 0.5812,
+      "Nishida": 0.6092,
+      "Mojikyo": 0.58
+    }
+  },
+  {
+    "row_id": 38,
+    "pdam22_codepoint": "U+1B308",
+    "han_gloss": "酉",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.7052,
+    "wsf_head_iou3": 0.5399,
+    "peer_scores": {
+      "WSF": 0.5399,
+      "WZL": 0.7052,
+      "WZL_g2": 0.3312,
+      "ZJR": 0.5634,
+      "Nishida": 0.6565,
+      "Mojikyo": 0.4734
+    }
+  },
+  {
+    "row_id": 39,
+    "pdam22_codepoint": "U+1B309",
+    "han_gloss": "戌",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5611,
+    "wsf_head_iou3": 0.5611,
+    "peer_scores": {
+      "WSF": 0.5611,
+      "WZL": 0.4419,
+      "ZJR": 0.2629,
+      "Nishida": 0.3263,
+      "Mojikyo": 0.2988
+    }
+  },
+  {
+    "row_id": 40,
+    "pdam22_codepoint": "U+1B336",
+    "han_gloss": "亥",
+    "category": "03_earthly_branches_12",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.408,
+    "wsf_head_iou3": 0.3711,
+    "peer_scores": {
+      "WSF": 0.3711,
+      "WZL": 0.3575,
+      "WZL_g2": 0.3233,
+      "ZJR": 0.408,
+      "Nishida": 0.3556,
+      "Mojikyo": 0.3376
+    }
+  },
+  {
+    "row_id": 41,
+    "pdam22_codepoint": "U+1B462",
+    "han_gloss": "乾",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4967,
+    "wsf_head_iou3": 0.4967,
+    "peer_scores": {
+      "WSF": 0.4967,
+      "WZL": 0.4562
+    }
+  },
+  {
+    "row_id": 42,
+    "pdam22_codepoint": "U+1B343",
+    "han_gloss": "坤",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5421,
+    "wsf_head_iou3": 0.5421,
+    "peer_scores": {
+      "WSF": 0.5421,
+      "WZL": 0.507
+    }
+  },
+  {
+    "row_id": 43,
+    "pdam22_codepoint": "U+1B373",
+    "han_gloss": "离",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2875,
+    "wsf_head_iou3": 0.2875,
+    "peer_scores": {
+      "WSF": 0.2875,
+      "WZL": 0.2591
+    }
+  },
+  {
+    "row_id": 44,
+    "pdam22_codepoint": "U+1B338",
+    "han_gloss": "震",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5665,
+    "wsf_head_iou3": 0.5665,
+    "peer_scores": {
+      "WSF": 0.5665,
+      "WZL": 0.4554
+    }
+  },
+  {
+    "row_id": 45,
+    "pdam22_codepoint": "U+1B424",
+    "han_gloss": "巽",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4336,
+    "wsf_head_iou3": 0.3493,
+    "peer_scores": {
+      "WSF": 0.3493,
+      "WZL": 0.4336
+    }
+  },
+  {
+    "row_id": 46,
+    "pdam22_codepoint": "U+1B478",
+    "han_gloss": "坎",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3645,
+    "wsf_head_iou3": 0.3645,
+    "peer_scores": {
+      "WSF": 0.3645,
+      "WZL": 0.3039
+    }
+  },
+  {
+    "row_id": 47,
+    "pdam22_codepoint": "U+1B492",
+    "han_gloss": "艮",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3583,
+    "wsf_head_iou3": 0.3583,
+    "peer_scores": {
+      "WSF": 0.3583,
+      "WZL": 0.3528
+    }
+  },
+  {
+    "row_id": 48,
+    "pdam22_codepoint": "U+1B30B",
+    "han_gloss": "兑",
+    "category": "04_trigrams_8",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4159,
+    "wsf_head_iou3": 0.4159,
+    "peer_scores": {
+      "WSF": 0.4159,
+      "WZL": 0.3626
+    }
+  },
+  {
+    "row_id": 49,
+    "pdam22_codepoint": "U+1B414",
+    "han_gloss": "金",
+    "category": "05_five_elements_5",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.6359,
+    "wsf_head_iou3": 0.6359,
+    "peer_scores": {
+      "WSF": 0.6359,
+      "WZL": 0.4014,
+      "WZL_g2": 0.3149,
+      "WZL_g3": 0.2883,
+      "WZL_g5": 0.3596,
+      "WZL_g6": 0.4376,
+      "WZL_g7": 0.3255,
+      "WZL_g8": 0.1604,
+      "ZJR": 0.5157,
+      "Nishida": 0.4611,
+      "Mojikyo": 0.4302
+    }
+  },
+  {
+    "row_id": 50,
+    "pdam22_codepoint": "U+1B30C",
+    "han_gloss": "木",
+    "category": "05_five_elements_5",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.5083,
+    "wsf_head_iou3": 0.4681,
+    "peer_scores": {
+      "WSF": 0.4681,
+      "WZL": 0.3404,
+      "WZL_g2": 0.4081,
+      "WZL_g3": 0.317,
+      "ZJR": 0.4779,
+      "Nishida": 0.5083,
+      "Mojikyo": 0.3996
+    }
+  },
+  {
+    "row_id": 51,
+    "pdam22_codepoint": "U+1B384",
+    "han_gloss": "水",
+    "category": "05_five_elements_5",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3936,
+    "wsf_head_iou3": 0.3936,
+    "peer_scores": {
+      "WSF": 0.3936,
+      "WZL": 0.3048,
+      "WZL_g2": 0.3829,
+      "ZJR": 0.3632,
+      "Nishida": 0.2609,
+      "Nishida_g2": 0.2661,
+      "Nishida_g3": 0.0539,
+      "Mojikyo": 0.3131
+    }
+  },
+  {
+    "row_id": 52,
+    "pdam22_codepoint": "U+1B42B",
+    "han_gloss": "火",
+    "category": "05_five_elements_5",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.6055,
+    "wsf_head_iou3": 0.6055,
+    "peer_scores": {
+      "WSF": 0.6055,
+      "WZL": 0.4692,
+      "WZL_g2": 0.2913,
+      "WZL_g3": 0.3779,
+      "ZJR": 0.4775,
+      "Nishida": 0.4614,
+      "Nishida_g2": 0.2629,
+      "Mojikyo": 0.5362
+    }
+  },
+  {
+    "row_id": 53,
+    "pdam22_codepoint": "U+1B441",
+    "han_gloss": "土",
+    "category": "05_five_elements_5",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5336,
+    "wsf_head_iou3": 0.5336,
+    "peer_scores": {
+      "WSF": 0.5336,
+      "WZL": 0.3342,
+      "WZL_g2": 0.2604,
+      "Mojikyo": 0.3425
+    }
+  },
+  {
+    "row_id": 54,
+    "pdam22_codepoint": "U+1B3BD",
+    "han_gloss": "贪狼星",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.5991,
+    "wsf_head_iou3": 0.5153,
+    "peer_scores": {
+      "WSF": 0.5153,
+      "WZL": 0.5991,
+      "WZL_g2": 0.4088,
+      "WZL_g3": 0.5154,
+      "ZJR": 0.4401,
+      "Mojikyo": 0.4417
+    }
+  },
+  {
+    "row_id": 55,
+    "pdam22_codepoint": "U+1B445",
+    "han_gloss": "巨",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL_g3",
+    "best_peer_iou3": 0.4669,
+    "wsf_head_iou3": 0.431,
+    "peer_scores": {
+      "WSF": 0.431,
+      "WZL": 0.2234,
+      "WZL_g2": 0.3583,
+      "WZL_g3": 0.4669,
+      "Mojikyo": 0.3466,
+      "Mojikyo_g2": 0.3068
+    }
+  },
+  {
+    "row_id": 56,
+    "pdam22_codepoint": "U+1B449",
+    "han_gloss": "禄",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.3356,
+    "wsf_head_iou3": 0.3052,
+    "peer_scores": {
+      "WSF": 0.3052,
+      "WZL": 0.3356,
+      "WZL_g2": 0.2919,
+      "Mojikyo": 0.2627
+    }
+  },
+  {
+    "row_id": 57,
+    "pdam22_codepoint": "U+1B381",
+    "han_gloss": "文曲星",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5987,
+    "wsf_head_iou3": 0.5987,
+    "peer_scores": {
+      "WSF": 0.5987,
+      "ZJR": 0.368,
+      "Mojikyo": 0.3857
+    }
+  },
+  {
+    "row_id": 58,
+    "pdam22_codepoint": "U+1B3BC",
+    "han_gloss": "廉贞星",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL_g2",
+    "best_peer_iou3": 0.3771,
+    "wsf_head_iou3": 0.3471,
+    "peer_scores": {
+      "WSF": 0.3471,
+      "WZL": 0.3328,
+      "WZL_g2": 0.3771,
+      "Mojikyo": 0.3252
+    }
+  },
+  {
+    "row_id": 59,
+    "pdam22_codepoint": "U+1B353",
+    "han_gloss": "武曲星",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4553,
+    "wsf_head_iou3": 0.4553,
+    "peer_scores": {
+      "WSF": 0.4553,
+      "WZL": 0.2669,
+      "WZL_g2": 0.3208,
+      "WZL_g3": 0.2283,
+      "WZL_g4": 0.3688,
+      "Mojikyo": 0.4243,
+      "Mojikyo_g2": 0.2159
+    }
+  },
+  {
+    "row_id": 60,
+    "pdam22_codepoint": "U+1B4B0",
+    "han_gloss": "破军星",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.4529,
+    "wsf_head_iou3": 0.4232,
+    "peer_scores": {
+      "WSF": 0.4232,
+      "WZL": 0.2837,
+      "WZL_g2": 0.28,
+      "WZL_g3": 0.2244,
+      "ZJR": 0.4529,
+      "Mojikyo": 0.2926,
+      "Mojikyo_g2": 0.2905
+    }
+  },
+  {
+    "row_id": 61,
+    "pdam22_codepoint": "U+1B4B3",
+    "han_gloss": "左辅星",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5907,
+    "wsf_head_iou3": 0.5907,
+    "peer_scores": {
+      "WSF": 0.5907,
+      "WZL": 0.541,
+      "ZJR": 0.4436,
+      "Mojikyo": 0.3996,
+      "Mojikyo_g2": 0.3933
+    }
+  },
+  {
+    "row_id": 62,
+    "pdam22_codepoint": "U+1B418",
+    "han_gloss": "右弼星",
+    "category": "06_big_dipper_9",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4401,
+    "wsf_head_iou3": 0.3859,
+    "peer_scores": {
+      "WSF": 0.3859,
+      "WZL": 0.4401,
+      "WZL_g2": 0.3401,
+      "WZL_g3": 0.3426,
+      "ZJR": 0.2841,
+      "Mojikyo": 0.3017,
+      "Mojikyo_g2": 0.2725
+    }
+  },
+  {
+    "row_id": 63,
+    "pdam22_codepoint": "U+1B4DE",
+    "han_gloss": "角木蛟",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5067,
+    "wsf_head_iou3": 0.5067,
+    "peer_scores": {
+      "WSF": 0.5067
+    }
+  },
+  {
+    "row_id": 64,
+    "pdam22_codepoint": "U+1B4DD",
+    "han_gloss": "亢金龙",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4178,
+    "wsf_head_iou3": 0.4178,
+    "peer_scores": {
+      "WSF": 0.4178,
+      "Mojikyo": 0.205
+    }
+  },
+  {
+    "row_id": 65,
+    "pdam22_codepoint": "U+1B4D0",
+    "han_gloss": "氐土貉",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.5787,
+    "wsf_head_iou3": 0.4884,
+    "peer_scores": {
+      "WSF": 0.4884,
+      "Mojikyo": 0.5787
+    }
+  },
+  {
+    "row_id": 66,
+    "pdam22_codepoint": "U+1B4CE",
+    "han_gloss": "房日兔",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3384,
+    "wsf_head_iou3": 0.3384,
+    "peer_scores": {
+      "WSF": 0.3384
+    }
+  },
+  {
+    "row_id": 67,
+    "pdam22_codepoint": "U+1B40E",
+    "han_gloss": "心月狐",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4329,
+    "wsf_head_iou3": 0.4329,
+    "peer_scores": {
+      "WSF": 0.4329
+    }
+  },
+  {
+    "row_id": 68,
+    "pdam22_codepoint": "U+1B4D1",
+    "han_gloss": "尾火虎",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5019,
+    "wsf_head_iou3": 0.5019,
+    "peer_scores": {
+      "WSF": 0.5019
+    }
+  },
+  {
+    "row_id": 69,
+    "pdam22_codepoint": "U+1B388",
+    "han_gloss": "箕水豹",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4741,
+    "wsf_head_iou3": 0.4741,
+    "peer_scores": {
+      "WSF": 0.4741
+    }
+  },
+  {
+    "row_id": 70,
+    "pdam22_codepoint": "U+1B4E3",
+    "han_gloss": "斗木獬",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4199,
+    "wsf_head_iou3": 0.4199,
+    "peer_scores": {
+      "WSF": 0.4199,
+      "Mojikyo": 0.4118
+    }
+  },
+  {
+    "row_id": 71,
+    "pdam22_codepoint": "U+1B4D2",
+    "han_gloss": "牛金牛",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.385,
+    "wsf_head_iou3": 0.385,
+    "peer_scores": {
+      "WSF": 0.385,
+      "Mojikyo": 0.3194
+    }
+  },
+  {
+    "row_id": 72,
+    "pdam22_codepoint": "U+1B4BC",
+    "han_gloss": "女土蝠",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5115,
+    "wsf_head_iou3": 0.5115,
+    "peer_scores": {
+      "WSF": 0.5115,
+      "Mojikyo": 0.3744
+    }
+  },
+  {
+    "row_id": 73,
+    "pdam22_codepoint": "U+1B4CD",
+    "han_gloss": "虚日鼠",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4663,
+    "wsf_head_iou3": 0.4663,
+    "peer_scores": {
+      "WSF": 0.4663,
+      "Mojikyo": 0.2597
+    }
+  },
+  {
+    "row_id": 74,
+    "pdam22_codepoint": "U+1B4D7",
+    "han_gloss": "危月燕",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4503,
+    "wsf_head_iou3": 0.3077,
+    "peer_scores": {
+      "WSF": 0.3077,
+      "WZL": 0.4503,
+      "ZJR": 0.404,
+      "Nishida": 0.259
+    }
+  },
+  {
+    "row_id": 75,
+    "pdam22_codepoint": "U+1B4CF",
+    "han_gloss": "室火猪",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4321,
+    "wsf_head_iou3": 0.4321,
+    "peer_scores": {
+      "WSF": 0.4321,
+      "Mojikyo": 0.3236
+    }
+  },
+  {
+    "row_id": 76,
+    "pdam22_codepoint": "U+1B4DF",
+    "han_gloss": "壁水貐",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.4896,
+    "wsf_head_iou3": 0.3173,
+    "peer_scores": {
+      "WSF": 0.3173,
+      "Mojikyo": 0.4896
+    }
+  },
+  {
+    "row_id": 77,
+    "pdam22_codepoint": "U+1B3B9",
+    "han_gloss": "奎木狼",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.624,
+    "wsf_head_iou3": 0.6149,
+    "peer_scores": {
+      "WSF": 0.6149,
+      "WZL": 0.3183,
+      "ZJR": 0.624
+    }
+  },
+  {
+    "row_id": 78,
+    "pdam22_codepoint": "U+1B4C3",
+    "han_gloss": "娄金狗",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3857,
+    "wsf_head_iou3": 0.3857,
+    "peer_scores": {
+      "WSF": 0.3857,
+      "Mojikyo": 0.2082
+    }
+  },
+  {
+    "row_id": 79,
+    "pdam22_codepoint": "U+1B4DA",
+    "han_gloss": "胃土雉",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4113,
+    "wsf_head_iou3": 0.4113,
+    "peer_scores": {
+      "WSF": 0.4113,
+      "Mojikyo": 0.2749
+    }
+  },
+  {
+    "row_id": 80,
+    "pdam22_codepoint": "U+1B4D8",
+    "han_gloss": "昴日鸡",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5236,
+    "wsf_head_iou3": 0.5236,
+    "peer_scores": {
+      "WSF": 0.5236,
+      "Mojikyo": 0.3383
+    }
+  },
+  {
+    "row_id": 81,
+    "pdam22_codepoint": "U+1B4D9",
+    "han_gloss": "毕月乌",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.4839,
+    "wsf_head_iou3": 0.4665,
+    "peer_scores": {
+      "WSF": 0.4665,
+      "Mojikyo": 0.4839
+    }
+  },
+  {
+    "row_id": 82,
+    "pdam22_codepoint": "U+1B4CC",
+    "han_gloss": "觜火猴",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4301,
+    "wsf_head_iou3": 0.4301,
+    "peer_scores": {
+      "WSF": 0.4301,
+      "Mojikyo": 0.2407
+    }
+  },
+  {
+    "row_id": 83,
+    "pdam22_codepoint": "U+1B4C9",
+    "han_gloss": "参水猿",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4322,
+    "wsf_head_iou3": 0.4322,
+    "peer_scores": {
+      "WSF": 0.4322
+    }
+  },
+  {
+    "row_id": 84,
+    "pdam22_codepoint": "U+1B4DB",
+    "han_gloss": "井木犴",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3924,
+    "wsf_head_iou3": 0.3924,
+    "peer_scores": {
+      "WSF": 0.3924
+    }
+  },
+  {
+    "row_id": 85,
+    "pdam22_codepoint": "U+1B4B8",
+    "han_gloss": "鬼金羊",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.3715,
+    "wsf_head_iou3": 0.3575,
+    "peer_scores": {
+      "WSF": 0.3575,
+      "ZJR": 0.3715,
+      "Mojikyo": 0.2941
+    }
+  },
+  {
+    "row_id": 86,
+    "pdam22_codepoint": "U+1B4E2",
+    "han_gloss": "柳土獐",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3799,
+    "wsf_head_iou3": 0.3799,
+    "peer_scores": {
+      "WSF": 0.3799
+    }
+  },
+  {
+    "row_id": 87,
+    "pdam22_codepoint": "U+1B4C5",
+    "han_gloss": "星日马",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3346,
+    "wsf_head_iou3": 0.3346,
+    "peer_scores": {
+      "WSF": 0.3346
+    }
+  },
+  {
+    "row_id": 88,
+    "pdam22_codepoint": "U+1B361",
+    "han_gloss": "张月鹿",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5025,
+    "wsf_head_iou3": 0.5025,
+    "peer_scores": {
+      "WSF": 0.5025,
+      "Mojikyo": 0.3246
+    }
+  },
+  {
+    "row_id": 89,
+    "pdam22_codepoint": "U+1B4DC",
+    "han_gloss": "翼火蛇",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.35,
+    "wsf_head_iou3": 0.35,
+    "peer_scores": {
+      "WSF": 0.35
+    }
+  },
+  {
+    "row_id": 90,
+    "pdam22_codepoint": "U+1B432",
+    "han_gloss": "轸水蚓",
+    "category": "07_lunar_mansions_28",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3247,
+    "wsf_head_iou3": 0.3247,
+    "peer_scores": {
+      "WSF": 0.3247
+    }
+  },
+  {
+    "row_id": 91,
+    "pdam22_codepoint": "U+1B404",
+    "han_gloss": "春",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL_g4",
+    "best_peer_iou3": 0.4798,
+    "wsf_head_iou3": 0.4325,
+    "peer_scores": {
+      "WSF": 0.4325,
+      "WZL": 0.4796,
+      "WZL_g2": 0.3674,
+      "WZL_g3": 0.361,
+      "WZL_g4": 0.4798,
+      "ZJR": 0.4332,
+      "Nishida": 0.399,
+      "Mojikyo": 0.4413
+    }
+  },
+  {
+    "row_id": 92,
+    "pdam22_codepoint": "U+1B3C8",
+    "han_gloss": "夏",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.5184,
+    "wsf_head_iou3": 0.4954,
+    "peer_scores": {
+      "WSF": 0.4954,
+      "WZL": 0.5184,
+      "WZL_g2": 0.4811,
+      "ZJR": 0.4548,
+      "Nishida": 0.4978,
+      "Mojikyo": 0.41
+    }
+  },
+  {
+    "row_id": 93,
+    "pdam22_codepoint": "U+1B426",
+    "han_gloss": "秋",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Nishida",
+    "best_peer_iou3": 0.5407,
+    "wsf_head_iou3": 0.5007,
+    "peer_scores": {
+      "WSF": 0.5007,
+      "WZL": 0.4078,
+      "WZL_g2": 0.3441,
+      "ZJR": 0.5085,
+      "Nishida": 0.5407,
+      "Mojikyo": 0.3892
+    }
+  },
+  {
+    "row_id": 94,
+    "pdam22_codepoint": "U+1B410",
+    "han_gloss": "冬",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.5098,
+    "wsf_head_iou3": 0.3636,
+    "peer_scores": {
+      "WSF": 0.3636,
+      "WZL": 0.4676,
+      "ZJR": 0.5098,
+      "Nishida": 0.4691,
+      "Mojikyo": 0.3828
+    }
+  },
+  {
+    "row_id": 95,
+    "pdam22_codepoint": "U+1B330",
+    "han_gloss": "年",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL_g3",
+    "best_peer_iou3": 0.4969,
+    "wsf_head_iou3": 0.4624,
+    "peer_scores": {
+      "WSF": 0.4624,
+      "WZL": 0.4444,
+      "WZL_g2": 0.328,
+      "WZL_g3": 0.4969,
+      "WZL_g4": 0.447,
+      "ZJR": 0.3255,
+      "Mojikyo": 0.4251
+    }
+  },
+  {
+    "row_id": 96,
+    "pdam22_codepoint": "U+1B34C",
+    "han_gloss": "月份",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.4579,
+    "wsf_head_iou3": 0.3928,
+    "peer_scores": {
+      "WSF": 0.3928,
+      "WZL": 0.3167,
+      "WZL_g2": 0.2095,
+      "WZL_g3": 0.1848,
+      "WZL_g5": 0.2887,
+      "WZL_g6": 0.3408,
+      "ZJR": 0.4579,
+      "Mojikyo": 0.3557
+    }
+  },
+  {
+    "row_id": 97,
+    "pdam22_codepoint": "U+1B3A2",
+    "han_gloss": "日",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL_g2",
+    "best_peer_iou3": 0.699,
+    "wsf_head_iou3": 0.5908,
+    "peer_scores": {
+      "WSF": 0.5908,
+      "WZL": 0.5963,
+      "WZL_g2": 0.699,
+      "WZL_g3": 0.2527,
+      "ZJR": 0.6085,
+      "Mojikyo": 0.6719
+    }
+  },
+  {
+    "row_id": 98,
+    "pdam22_codepoint": "U+1B3CF",
+    "han_gloss": "时",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.59,
+    "wsf_head_iou3": 0.4532,
+    "peer_scores": {
+      "WSF": 0.4532,
+      "WZL": 0.4586,
+      "WZL_g2": 0.4163,
+      "WZL_g3": 0.268,
+      "WZL_g4": 0.2535,
+      "ZJR": 0.59,
+      "Mojikyo": 0.5224
+    }
+  },
+  {
+    "row_id": 102,
+    "pdam22_codepoint": "U+1B443",
+    "han_gloss": "正",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.5374,
+    "wsf_head_iou3": 0.4171,
+    "peer_scores": {
+      "WSF": 0.4171,
+      "WZL": 0.2622,
+      "WZL_g2": 0.2676,
+      "ZJR": 0.5374,
+      "Mojikyo": 0.518
+    }
+  },
+  {
+    "row_id": 103,
+    "pdam22_codepoint": "U+1B349",
+    "han_gloss": "初",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.374,
+    "wsf_head_iou3": 0.374,
+    "peer_scores": {
+      "WSF": 0.374,
+      "WZL": 0.3417,
+      "Mojikyo": 0.2269,
+      "Mojikyo_g2": 0.3011
+    }
+  },
+  {
+    "row_id": 104,
+    "pdam22_codepoint": "U+1B453",
+    "han_gloss": "晚上",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 105,
+    "pdam22_codepoint": "U+1B495",
+    "han_gloss": "这",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.404,
+    "wsf_head_iou3": 0.404,
+    "peer_scores": {
+      "WSF": 0.404,
+      "WZL": 0.3403
+    }
+  },
+  {
+    "row_id": 106,
+    "pdam22_codepoint": "U+1B4A7",
+    "han_gloss": "早上",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 109,
+    "pdam22_codepoint": "U+1B3D0",
+    "han_gloss": "旧",
+    "category": "08_time_and_seasons",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.3593,
+    "wsf_head_iou3": 0.341,
+    "peer_scores": {
+      "WSF": 0.341,
+      "WZL": 0.3593
+    }
+  },
+  {
+    "row_id": 122,
+    "pdam22_codepoint": "U+1B3A4",
+    "han_gloss": "中",
+    "category": "09_direction_and_location",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3266,
+    "wsf_head_iou3": 0.3266,
+    "peer_scores": {
+      "WSF": 0.3266,
+      "WZL": 0.3209,
+      "WZL_g2": 0.2041
+    }
+  },
+  {
+    "row_id": 123,
+    "pdam22_codepoint": "U+1B3CD",
+    "han_gloss": "上",
+    "category": "09_direction_and_location",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5148,
+    "wsf_head_iou3": 0.5148,
+    "peer_scores": {
+      "WSF": 0.5148,
+      "WZL": 0.2657,
+      "WZL_g2": 0.142
+    }
+  },
+  {
+    "row_id": 125,
+    "pdam22_codepoint": "U+1B34A",
+    "han_gloss": "方",
+    "category": "09_direction_and_location",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4135,
+    "wsf_head_iou3": 0.4135,
+    "peer_scores": {
+      "WSF": 0.4135,
+      "WZL": 0.3545,
+      "WZL_g2": 0.333,
+      "ZJR": 0.3647,
+      "Mojikyo": 0.3169
+    }
+  },
+  {
+    "row_id": 126,
+    "pdam22_codepoint": "U+1B363",
+    "han_gloss": "前",
+    "category": "09_direction_and_location",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 127,
+    "pdam22_codepoint": "U+1B371",
+    "han_gloss": "后",
+    "category": "09_direction_and_location",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 128,
+    "pdam22_codepoint": "U+1B459",
+    "han_gloss": "里面",
+    "category": "09_direction_and_location",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 129,
+    "pdam22_codepoint": "U+1B448",
+    "han_gloss": "天",
+    "category": "10_sky_and_heavens",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.346,
+    "wsf_head_iou3": 0.346,
+    "peer_scores": {
+      "WSF": 0.346,
+      "WZL": 0.2907
+    }
+  },
+  {
+    "row_id": 130,
+    "pdam22_codepoint": "U+1B3DB",
+    "han_gloss": "太阳",
+    "category": "10_sky_and_heavens",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 131,
+    "pdam22_codepoint": "U+1B30D",
+    "han_gloss": "扫把星",
+    "category": "10_sky_and_heavens",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 132,
+    "pdam22_codepoint": "U+1B39C",
+    "han_gloss": "行星",
+    "category": "10_sky_and_heavens",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 133,
+    "pdam22_codepoint": "U+1B3A8",
+    "han_gloss": "星辰",
+    "category": "10_sky_and_heavens",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5413,
+    "wsf_head_iou3": 0.5413,
+    "peer_scores": {
+      "WSF": 0.5413
+    }
+  },
+  {
+    "row_id": 135,
+    "pdam22_codepoint": "U+1B37E",
+    "han_gloss": "彩虹",
+    "category": "11_weather",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 136,
+    "pdam22_codepoint": "U+1B395",
+    "han_gloss": "雾",
+    "category": "11_weather",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 141,
+    "pdam22_codepoint": "U+1B306",
+    "han_gloss": "第",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.5427,
+    "wsf_head_iou3": 0.4974,
+    "peer_scores": {
+      "WSF": 0.4974,
+      "WZL": 0.5427,
+      "Mojikyo": 0.4857
+    }
+  },
+  {
+    "row_id": 142,
+    "pdam22_codepoint": "U+1B44E",
+    "han_gloss": "山",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4791,
+    "wsf_head_iou3": 0.4791,
+    "peer_scores": {
+      "WSF": 0.4791,
+      "WZL": 0.3296,
+      "WZL_g2": 0.4295
+    }
+  },
+  {
+    "row_id": 146,
+    "pdam22_codepoint": "U+1B322",
+    "han_gloss": "森林",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3831,
+    "wsf_head_iou3": 0.3831,
+    "peer_scores": {
+      "WSF": 0.3831,
+      "WZL": 0.2561,
+      "WZL_g2": 0.342,
+      "WZL_g3": 0.3671
+    }
+  },
+  {
+    "row_id": 147,
+    "pdam22_codepoint": "U+1B327",
+    "han_gloss": "大森林",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 148,
+    "pdam22_codepoint": "U+1B467",
+    "han_gloss": "田",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.6984,
+    "wsf_head_iou3": 0.6984,
+    "peer_scores": {
+      "WSF": 0.6984,
+      "WZL": 0.4841,
+      "Mojikyo": 0.301,
+      "Mojikyo_g2": 0.3518
+    }
+  },
+  {
+    "row_id": 149,
+    "pdam22_codepoint": "U+1B46C",
+    "han_gloss": "荒田",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.3757,
+    "wsf_head_iou3": 0.3735,
+    "peer_scores": {
+      "WSF": 0.3735,
+      "WZL": 0.3757
+    }
+  },
+  {
+    "row_id": 150,
+    "pdam22_codepoint": "U+1B3A5",
+    "han_gloss": "地域",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.7562,
+    "wsf_head_iou3": 0.5996,
+    "peer_scores": {
+      "WSF": 0.5996,
+      "WZL": 0.7562,
+      "Mojikyo": 0.3014,
+      "Mojikyo_g2": 0.28
+    }
+  },
+  {
+    "row_id": 151,
+    "pdam22_codepoint": "U+1B451",
+    "han_gloss": "地方",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 152,
+    "pdam22_codepoint": "U+1B316",
+    "han_gloss": "吹风",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3896,
+    "wsf_head_iou3": 0.3896,
+    "peer_scores": {
+      "WSF": 0.3896,
+      "WZL": 0.3076,
+      "WZL_g2": 0.2372
+    }
+  },
+  {
+    "row_id": 153,
+    "pdam22_codepoint": "U+1B36C",
+    "han_gloss": "山地",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 154,
+    "pdam22_codepoint": "U+1B36F",
+    "han_gloss": "堆（量词）",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3063,
+    "wsf_head_iou3": 0.3063,
+    "peer_scores": {
+      "WSF": 0.3063
+    }
+  },
+  {
+    "row_id": 155,
+    "pdam22_codepoint": "U+1B399",
+    "han_gloss": "旱地",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 156,
+    "pdam22_codepoint": "U+1B39F",
+    "han_gloss": "垮",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 157,
+    "pdam22_codepoint": "U+1B3B6",
+    "han_gloss": "坡",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5795,
+    "wsf_head_iou3": 0.5795,
+    "peer_scores": {
+      "WSF": 0.5795
+    }
+  },
+  {
+    "row_id": 158,
+    "pdam22_codepoint": "U+1B416",
+    "han_gloss": "石",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 159,
+    "pdam22_codepoint": "U+1B42D",
+    "han_gloss": "山洞",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 160,
+    "pdam22_codepoint": "U+1B43B",
+    "han_gloss": "田坝",
+    "category": "12_earth_and_geography",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 169,
+    "pdam22_codepoint": "U+1B4B7",
+    "han_gloss": "鬼",
+    "category": "13_supernatural_beings",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4447,
+    "wsf_head_iou3": 0.4447,
+    "peer_scores": {
+      "WSF": 0.4447,
+      "WZL": 0.439,
+      "Nishida": 0.2856,
+      "Nishida_g2": 0.2791,
+      "Nishida_g3": 0.0709,
+      "Mojikyo": 0.2921,
+      "Mojikyo_g2": 0.2279,
+      "Mojikyo_g3": 0.0971,
+      "Mojikyo_g4": 0.2016,
+      "Mojikyo_g5": 0.2468
+    }
+  },
+  {
+    "row_id": 171,
+    "pdam22_codepoint": "U+1B37A",
+    "han_gloss": "鬼怪",
+    "category": "13_supernatural_beings",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2369,
+    "wsf_head_iou3": 0.2369,
+    "peer_scores": {
+      "WSF": 0.2369
+    }
+  },
+  {
+    "row_id": 173,
+    "pdam22_codepoint": "U+1B4B9",
+    "han_gloss": "人",
+    "category": "14_people",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5728,
+    "wsf_head_iou3": 0.5728,
+    "peer_scores": {
+      "WSF": 0.5728,
+      "WZL": 0.4315,
+      "Nishida": 0.4186
+    }
+  },
+  {
+    "row_id": 174,
+    "pdam22_codepoint": "U+1B33D",
+    "han_gloss": "女",
+    "category": "14_people",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4238,
+    "wsf_head_iou3": 0.3884,
+    "peer_scores": {
+      "WSF": 0.3884,
+      "WZL": 0.4238,
+      "WZL_g2": 0.3174
+    }
+  },
+  {
+    "row_id": 175,
+    "pdam22_codepoint": "U+1B4C2",
+    "han_gloss": "两兄弟",
+    "category": "14_people",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.6173,
+    "wsf_head_iou3": null,
+    "peer_scores": {
+      "WZL": 0.6173
+    }
+  },
+  {
+    "row_id": 176,
+    "pdam22_codepoint": "U+1B313",
+    "han_gloss": "家族",
+    "category": "14_people",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 177,
+    "pdam22_codepoint": "U+1B315",
+    "han_gloss": "富贵之家",
+    "category": "14_people",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 178,
+    "pdam22_codepoint": "U+1B344",
+    "han_gloss": "男仆",
+    "category": "14_people",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 179,
+    "pdam22_codepoint": "U+1B496",
+    "han_gloss": "女佣",
+    "category": "14_people",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 180,
+    "pdam22_codepoint": "U+1B354",
+    "han_gloss": "主人",
+    "category": "14_people",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 181,
+    "pdam22_codepoint": "U+1B3F8",
+    "han_gloss": "仙",
+    "category": "14_people",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 182,
+    "pdam22_codepoint": "U+1B406",
+    "han_gloss": "潦倒人",
+    "category": "14_people",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 183,
+    "pdam22_codepoint": "U+1B43C",
+    "han_gloss": "富人",
+    "category": "14_people",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 184,
+    "pdam22_codepoint": "U+1B40D",
+    "han_gloss": "孩子",
+    "category": "14_people",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 185,
+    "pdam22_codepoint": "U+1B482",
+    "han_gloss": "儿子",
+    "category": "14_people",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 186,
+    "pdam22_codepoint": "U+1B470",
+    "han_gloss": "男",
+    "category": "14_people",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.401,
+    "wsf_head_iou3": 0.401,
+    "peer_scores": {
+      "WSF": 0.401
+    }
+  },
+  {
+    "row_id": 187,
+    "pdam22_codepoint": "U+1B4BD",
+    "han_gloss": "拿梭镖人",
+    "category": "14_people",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 188,
+    "pdam22_codepoint": "U+1B4BE",
+    "han_gloss": "扑碗人",
+    "category": "14_people",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 189,
+    "pdam22_codepoint": "U+1B4C0",
+    "han_gloss": "拿旗人",
+    "category": "14_people",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 190,
+    "pdam22_codepoint": "U+1B4C1",
+    "han_gloss": "一对人遭凶亡",
+    "category": "14_people",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 196,
+    "pdam22_codepoint": "U+1B40C",
+    "han_gloss": "父",
+    "category": "15_kinship_terms",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL_g2",
+    "best_peer_iou3": 0.3631,
+    "wsf_head_iou3": 0.3265,
+    "peer_scores": {
+      "WSF": 0.3265,
+      "WZL": 0.3508,
+      "WZL_g2": 0.3631,
+      "WZL_g3": 0.2526,
+      "Nishida": 0.2852
+    }
+  },
+  {
+    "row_id": 197,
+    "pdam22_codepoint": "U+1B365",
+    "han_gloss": "母",
+    "category": "15_kinship_terms",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3497,
+    "wsf_head_iou3": 0.3497,
+    "peer_scores": {
+      "WSF": 0.3497,
+      "WZL": 0.2694,
+      "WZL_g2": 0.3073,
+      "WZL_g3": 0.201
+    }
+  },
+  {
+    "row_id": 213,
+    "pdam22_codepoint": "U+1B35B",
+    "han_gloss": "媳妇",
+    "category": "15_kinship_terms",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 216,
+    "pdam22_codepoint": "U+1B463",
+    "han_gloss": "眼",
+    "category": "16_body_parts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.2534,
+    "wsf_head_iou3": 0.2441,
+    "peer_scores": {
+      "WSF": 0.2441,
+      "WZL": 0.2456,
+      "Mojikyo": 0.2534
+    }
+  },
+  {
+    "row_id": 217,
+    "pdam22_codepoint": "U+1B461",
+    "han_gloss": "头",
+    "category": "16_body_parts",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5269,
+    "wsf_head_iou3": 0.5269,
+    "peer_scores": {
+      "WSF": 0.5269,
+      "WZL": 0.3922
+    }
+  },
+  {
+    "row_id": 218,
+    "pdam22_codepoint": "U+1B311",
+    "han_gloss": "身子",
+    "category": "16_body_parts",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 219,
+    "pdam22_codepoint": "U+1B342",
+    "han_gloss": "尾巴",
+    "category": "16_body_parts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 220,
+    "pdam22_codepoint": "U+1B3BF",
+    "han_gloss": "脚",
+    "category": "16_body_parts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4173,
+    "wsf_head_iou3": 0.4173,
+    "peer_scores": {
+      "WSF": 0.4173,
+      "WZL": 0.397
+    }
+  },
+  {
+    "row_id": 221,
+    "pdam22_codepoint": "U+1B446",
+    "han_gloss": "首",
+    "category": "16_body_parts",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 232,
+    "pdam22_codepoint": "U+1B360",
+    "han_gloss": "龙",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4067,
+    "wsf_head_iou3": 0.4067,
+    "peer_scores": {
+      "WSF": 0.4067,
+      "WZL": 0.3807,
+      "Nishida": 0.2259
+    }
+  },
+  {
+    "row_id": 233,
+    "pdam22_codepoint": "U+1B4E0",
+    "han_gloss": "鱼",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.4133,
+    "wsf_head_iou3": 0.3858,
+    "peer_scores": {
+      "WSF": 0.3858,
+      "WZL": 0.3268,
+      "ZJR": 0.4133,
+      "Nishida": 0.4093
+    }
+  },
+  {
+    "row_id": 234,
+    "pdam22_codepoint": "U+1B4D6",
+    "han_gloss": "鹅",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2791,
+    "wsf_head_iou3": 0.2791,
+    "peer_scores": {
+      "WSF": 0.2791,
+      "WZL": 0.2388
+    }
+  },
+  {
+    "row_id": 235,
+    "pdam22_codepoint": "U+1B4CB",
+    "han_gloss": "猴",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3544,
+    "wsf_head_iou3": 0.3544,
+    "peer_scores": {
+      "WSF": 0.3544,
+      "WZL": 0.2555
+    }
+  },
+  {
+    "row_id": 236,
+    "pdam22_codepoint": "U+1B368",
+    "han_gloss": "蝴蝶",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 237,
+    "pdam22_codepoint": "U+1B471",
+    "han_gloss": "虫蛀",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 238,
+    "pdam22_codepoint": "U+1B4C6",
+    "han_gloss": "羊",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 239,
+    "pdam22_codepoint": "U+1B4C7",
+    "han_gloss": "牛",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.402,
+    "wsf_head_iou3": 0.402,
+    "peer_scores": {
+      "WSF": 0.402,
+      "WZL": 0.3886,
+      "Nishida": 0.3768,
+      "Nishida_g2": 0.2829,
+      "Nishida_g3": 0.1623
+    }
+  },
+  {
+    "row_id": 240,
+    "pdam22_codepoint": "U+1B4CA",
+    "han_gloss": "马",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4301,
+    "wsf_head_iou3": 0.4301,
+    "peer_scores": {
+      "WSF": 0.4301
+    }
+  },
+  {
+    "row_id": 241,
+    "pdam22_codepoint": "U+1B4D3",
+    "han_gloss": "大牲口",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4161,
+    "wsf_head_iou3": 0.4161,
+    "peer_scores": {
+      "WSF": 0.4161
+    }
+  },
+  {
+    "row_id": 242,
+    "pdam22_codepoint": "U+1B4D5",
+    "han_gloss": "鸭",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 243,
+    "pdam22_codepoint": "U+1B4E4",
+    "han_gloss": "马蜂",
+    "category": "17_animals_birds_bugs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 266,
+    "pdam22_codepoint": "U+1B398",
+    "han_gloss": "花",
+    "category": "18_trees_and_plants",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3993,
+    "wsf_head_iou3": 0.3993,
+    "peer_scores": {
+      "WSF": 0.3993,
+      "WZL": 0.3035
+    }
+  },
+  {
+    "row_id": 268,
+    "pdam22_codepoint": "U+1B440",
+    "han_gloss": "谷穗",
+    "category": "18_trees_and_plants",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WZL_g2",
+    "best_peer_iou3": 0.3596,
+    "wsf_head_iou3": 0.3461,
+    "peer_scores": {
+      "WSF": 0.3461,
+      "WZL": 0.2556,
+      "WZL_g2": 0.3596
+    }
+  },
+  {
+    "row_id": 269,
+    "pdam22_codepoint": "U+1B3B8",
+    "han_gloss": "葫芦",
+    "category": "18_trees_and_plants",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 270,
+    "pdam22_codepoint": "U+1B40A",
+    "han_gloss": "竹林",
+    "category": "18_trees_and_plants",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 271,
+    "pdam22_codepoint": "U+1B489",
+    "han_gloss": "米草",
+    "category": "18_trees_and_plants",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 272,
+    "pdam22_codepoint": "U+1B48A",
+    "han_gloss": "棉",
+    "category": "18_trees_and_plants",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 273,
+    "pdam22_codepoint": "U+1B4E5",
+    "han_gloss": "枝",
+    "category": "18_trees_and_plants",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3493,
+    "wsf_head_iou3": 0.3493,
+    "peer_scores": {
+      "WSF": 0.3493,
+      "Mojikyo": 0.1754,
+      "Mojikyo_g2": 0.2957
+    }
+  },
+  {
+    "row_id": 275,
+    "pdam22_codepoint": "U+1B367",
+    "han_gloss": "房屋",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4902,
+    "wsf_head_iou3": 0.4902,
+    "peer_scores": {
+      "WSF": 0.4902,
+      "WZL": 0.3938,
+      "WZL_g2": 0.4077
+    }
+  },
+  {
+    "row_id": 276,
+    "pdam22_codepoint": "U+1B4A8",
+    "han_gloss": "门",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.5386,
+    "wsf_head_iou3": 0.4895,
+    "peer_scores": {
+      "WSF": 0.4895,
+      "WZL": 0.436,
+      "WZL_g2": 0.3897,
+      "Mojikyo": 0.5386
+    }
+  },
+  {
+    "row_id": 277,
+    "pdam22_codepoint": "U+1B488",
+    "han_gloss": "窗子",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.455,
+    "wsf_head_iou3": 0.455,
+    "peer_scores": {
+      "WSF": 0.455,
+      "WZL": 0.3636
+    }
+  },
+  {
+    "row_id": 278,
+    "pdam22_codepoint": "U+1B47D",
+    "han_gloss": "粮仓",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5146,
+    "wsf_head_iou3": 0.5146,
+    "peer_scores": {
+      "WSF": 0.5146,
+      "WZL": 0.4718,
+      "Nishida": 0.3132
+    }
+  },
+  {
+    "row_id": 279,
+    "pdam22_codepoint": "U+1B319",
+    "han_gloss": "栏",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 280,
+    "pdam22_codepoint": "U+1B328",
+    "han_gloss": "篱笆",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 281,
+    "pdam22_codepoint": "U+1B32D",
+    "han_gloss": "宫殿",
+    "category": "19_buildings_structures",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 282,
+    "pdam22_codepoint": "U+1B32F",
+    "han_gloss": "宫（掌宫）",
+    "category": "19_buildings_structures",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 283,
+    "pdam22_codepoint": "U+1B390",
+    "han_gloss": "椽子",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 284,
+    "pdam22_codepoint": "U+1B3BE",
+    "han_gloss": "晒楼",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 285,
+    "pdam22_codepoint": "U+1B3FB",
+    "han_gloss": "衙门",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 286,
+    "pdam22_codepoint": "U+1B401",
+    "han_gloss": "城墙",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 287,
+    "pdam22_codepoint": "U+1B430",
+    "han_gloss": "桥",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5081,
+    "wsf_head_iou3": 0.5081,
+    "peer_scores": {
+      "WSF": 0.5081
+    }
+  },
+  {
+    "row_id": 288,
+    "pdam22_codepoint": "U+1B456",
+    "han_gloss": "寨子",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 289,
+    "pdam22_codepoint": "U+1B47B",
+    "han_gloss": "堂、坐堂",
+    "category": "19_buildings_structures",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 290,
+    "pdam22_codepoint": "U+1B4AE",
+    "han_gloss": "路",
+    "category": "19_buildings_structures",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 297,
+    "pdam22_codepoint": "U+1B3F2",
+    "han_gloss": "桌",
+    "category": "20_furniture",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.4485,
+    "wsf_head_iou3": 0.2449,
+    "peer_scores": {
+      "WSF": 0.2449,
+      "WZL": 0.2626,
+      "ZJR": 0.2678,
+      "Mojikyo": 0.4485
+    }
+  },
+  {
+    "row_id": 298,
+    "pdam22_codepoint": "U+1B3B3",
+    "han_gloss": "供桌",
+    "category": "20_furniture",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.6219,
+    "wsf_head_iou3": null,
+    "peer_scores": {
+      "WZL": 0.6219
+    }
+  },
+  {
+    "row_id": 299,
+    "pdam22_codepoint": "U+1B31F",
+    "han_gloss": "凳子",
+    "category": "20_furniture",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 300,
+    "pdam22_codepoint": "U+1B326",
+    "han_gloss": "椅子",
+    "category": "20_furniture",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 301,
+    "pdam22_codepoint": "U+1B428",
+    "han_gloss": "床",
+    "category": "20_furniture",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 302,
+    "pdam22_codepoint": "U+1B4A3",
+    "han_gloss": "架子",
+    "category": "20_furniture",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 304,
+    "pdam22_codepoint": "U+1B3F3",
+    "han_gloss": "马鞍",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 305,
+    "pdam22_codepoint": "U+1B397",
+    "han_gloss": "刀",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.3569,
+    "wsf_head_iou3": 0.2297,
+    "peer_scores": {
+      "WSF": 0.2297,
+      "WZL": 0.3569
+    }
+  },
+  {
+    "row_id": 306,
+    "pdam22_codepoint": "U+1B466",
+    "han_gloss": "斧",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.451,
+    "wsf_head_iou3": 0.34,
+    "peer_scores": {
+      "WSF": 0.34,
+      "WZL": 0.451
+    }
+  },
+  {
+    "row_id": 307,
+    "pdam22_codepoint": "U+1B310",
+    "han_gloss": "耙",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.6068,
+    "wsf_head_iou3": 0.5418,
+    "peer_scores": {
+      "WSF": 0.5418,
+      "WZL": 0.309,
+      "WZL_g2": 0.2464,
+      "WZL_g3": 0.3884,
+      "ZJR": 0.6068,
+      "Nishida": 0.3537,
+      "Mojikyo": 0.525
+    }
+  },
+  {
+    "row_id": 308,
+    "pdam22_codepoint": "U+1B43F",
+    "han_gloss": "扫帚",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3005,
+    "wsf_head_iou3": 0.3005,
+    "peer_scores": {
+      "WSF": 0.3005,
+      "WZL": 0.2018
+    }
+  },
+  {
+    "row_id": 309,
+    "pdam22_codepoint": "U+1B33C",
+    "han_gloss": "伞",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL_g3",
+    "best_peer_iou3": 0.5976,
+    "wsf_head_iou3": 0.3815,
+    "peer_scores": {
+      "WSF": 0.3815,
+      "WZL": 0.3998,
+      "WZL_g2": 0.3371,
+      "WZL_g3": 0.5976,
+      "Nishida": 0.3475
+    }
+  },
+  {
+    "row_id": 310,
+    "pdam22_codepoint": "U+1B382",
+    "han_gloss": "锣",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.7062,
+    "wsf_head_iou3": null,
+    "peer_scores": {
+      "WZL": 0.7062
+    }
+  },
+  {
+    "row_id": 311,
+    "pdam22_codepoint": "U+1B307",
+    "han_gloss": "孝旗伞",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 312,
+    "pdam22_codepoint": "U+1B31B",
+    "han_gloss": "槌",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.286,
+    "wsf_head_iou3": 0.286,
+    "peer_scores": {
+      "WSF": 0.286
+    }
+  },
+  {
+    "row_id": 313,
+    "pdam22_codepoint": "U+1B431",
+    "han_gloss": "锤",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 314,
+    "pdam22_codepoint": "U+1B31C",
+    "han_gloss": "箭",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4328,
+    "wsf_head_iou3": 0.3078,
+    "peer_scores": {
+      "WSF": 0.3078,
+      "WZL": 0.4328,
+      "WZL_g2": 0.2999
+    }
+  },
+  {
+    "row_id": 315,
+    "pdam22_codepoint": "U+1B334",
+    "han_gloss": "梯",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.418,
+    "wsf_head_iou3": 0.3436,
+    "peer_scores": {
+      "WSF": 0.3436,
+      "WZL": 0.3304,
+      "ZJR": 0.418,
+      "Nishida": 0.4156,
+      "Mojikyo": 0.3237
+    }
+  },
+  {
+    "row_id": 316,
+    "pdam22_codepoint": "U+1B34E",
+    "han_gloss": "纸",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 317,
+    "pdam22_codepoint": "U+1B350",
+    "han_gloss": "竹箧",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 318,
+    "pdam22_codepoint": "U+1B377",
+    "han_gloss": "勾",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 319,
+    "pdam22_codepoint": "U+1B380",
+    "han_gloss": "杈",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3565,
+    "wsf_head_iou3": 0.3565,
+    "peer_scores": {
+      "WSF": 0.3565,
+      "WZL": 0.2968
+    }
+  },
+  {
+    "row_id": 320,
+    "pdam22_codepoint": "U+1B396",
+    "han_gloss": "锅",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 321,
+    "pdam22_codepoint": "U+1B39B",
+    "han_gloss": "剪刀",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 322,
+    "pdam22_codepoint": "U+1B39D",
+    "han_gloss": "罗盘",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 323,
+    "pdam22_codepoint": "U+1B3A0",
+    "han_gloss": "铜盆",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 324,
+    "pdam22_codepoint": "U+1B3A1",
+    "han_gloss": "银包",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 325,
+    "pdam22_codepoint": "U+1B3A9",
+    "han_gloss": "瓢",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 326,
+    "pdam22_codepoint": "U+1B3AA",
+    "han_gloss": "铜鼓",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 327,
+    "pdam22_codepoint": "U+1B3AE",
+    "han_gloss": "碗",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3648,
+    "wsf_head_iou3": 0.3648,
+    "peer_scores": {
+      "WSF": 0.3648,
+      "Mojikyo": 0.3244
+    }
+  },
+  {
+    "row_id": 328,
+    "pdam22_codepoint": "U+1B3D4",
+    "han_gloss": "舂杵",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 329,
+    "pdam22_codepoint": "U+1B421",
+    "han_gloss": "船",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 330,
+    "pdam22_codepoint": "U+1B436",
+    "han_gloss": "旗",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3454,
+    "wsf_head_iou3": 0.3454,
+    "peer_scores": {
+      "WSF": 0.3454
+    }
+  },
+  {
+    "row_id": 331,
+    "pdam22_codepoint": "U+1B437",
+    "han_gloss": "纸幡",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 332,
+    "pdam22_codepoint": "U+1B45B",
+    "han_gloss": "木鞭",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 333,
+    "pdam22_codepoint": "U+1B45D",
+    "han_gloss": "钱",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 334,
+    "pdam22_codepoint": "U+1B47C",
+    "han_gloss": "倒鞍",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4567,
+    "wsf_head_iou3": 0.4567,
+    "peer_scores": {
+      "WSF": 0.4567,
+      "WZL": 0.4394
+    }
+  },
+  {
+    "row_id": 335,
+    "pdam22_codepoint": "U+1B48C",
+    "han_gloss": "梳子",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3711,
+    "wsf_head_iou3": 0.3711,
+    "peer_scores": {
+      "WSF": 0.3711
+    }
+  },
+  {
+    "row_id": 336,
+    "pdam22_codepoint": "U+1B4A5",
+    "han_gloss": "碓",
+    "category": "21_implements_tools_artefacts",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 355,
+    "pdam22_codepoint": "U+1B433",
+    "han_gloss": "项圈",
+    "category": "22_clothing",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4953,
+    "wsf_head_iou3": 0.4468,
+    "peer_scores": {
+      "WSF": 0.4468,
+      "WZL": 0.4953
+    }
+  },
+  {
+    "row_id": 359,
+    "pdam22_codepoint": "U+1B3AF",
+    "han_gloss": "糖",
+    "category": "23_food_and_drink",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3088,
+    "wsf_head_iou3": 0.3088,
+    "peer_scores": {
+      "WSF": 0.3088,
+      "WZL": 0.232
+    }
+  },
+  {
+    "row_id": 360,
+    "pdam22_codepoint": "U+1B3AB",
+    "han_gloss": "蛋",
+    "category": "23_food_and_drink",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 365,
+    "pdam22_codepoint": "U+1B402",
+    "han_gloss": "死",
+    "category": "24_death_funeral_burial",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.3745,
+    "wsf_head_iou3": 0.3692,
+    "peer_scores": {
+      "WSF": 0.3692,
+      "WZL": 0.3745
+    }
+  },
+  {
+    "row_id": 366,
+    "pdam22_codepoint": "U+1B4AB",
+    "han_gloss": "柩",
+    "category": "24_death_funeral_burial",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.679,
+    "wsf_head_iou3": 0.5059,
+    "peer_scores": {
+      "WSF": 0.5059,
+      "WZL": 0.6552,
+      "ZJR": 0.679,
+      "Nishida": 0.593,
+      "Mojikyo": 0.5217
+    }
+  },
+  {
+    "row_id": 368,
+    "pdam22_codepoint": "U+1B480",
+    "han_gloss": "地基",
+    "category": "24_death_funeral_burial",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 369,
+    "pdam22_codepoint": "U+1B4AD",
+    "han_gloss": "大重丧",
+    "category": "24_death_funeral_burial",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 373,
+    "pdam22_codepoint": "U+1B34F",
+    "han_gloss": "阴",
+    "category": "25_divination",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL_g3",
+    "best_peer_iou3": 0.4079,
+    "wsf_head_iou3": 0.4039,
+    "peer_scores": {
+      "WSF": 0.4039,
+      "WZL": 0.382,
+      "WZL_g2": 0.328,
+      "WZL_g3": 0.4079
+    }
+  },
+  {
+    "row_id": 374,
+    "pdam22_codepoint": "U+1B34D",
+    "han_gloss": "阳",
+    "category": "25_divination",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL_g3",
+    "best_peer_iou3": 0.3989,
+    "wsf_head_iou3": 0.3753,
+    "peer_scores": {
+      "WSF": 0.3753,
+      "WZL": 0.3446,
+      "WZL_g2": 0.3518,
+      "WZL_g3": 0.3989
+    }
+  },
+  {
+    "row_id": 380,
+    "pdam22_codepoint": "U+1B3D3",
+    "han_gloss": "吉",
+    "category": "25_divination",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4613,
+    "wsf_head_iou3": 0.4613,
+    "peer_scores": {
+      "WSF": 0.4613,
+      "WZL": 0.3948,
+      "WZL_g2": 0.3251,
+      "WZL_g3": 0.3694,
+      "ZJR": 0.3376,
+      "Mojikyo": 0.4023
+    }
+  },
+  {
+    "row_id": 381,
+    "pdam22_codepoint": "U+1B36E",
+    "han_gloss": "凶",
+    "category": "25_divination",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.5563,
+    "wsf_head_iou3": 0.3885,
+    "peer_scores": {
+      "WSF": 0.3885,
+      "WZL": 0.3224,
+      "WZL_g2": 0.244,
+      "ZJR": 0.5563,
+      "Mojikyo": 0.4211
+    }
+  },
+  {
+    "row_id": 382,
+    "pdam22_codepoint": "U+1B38D",
+    "han_gloss": "大凶",
+    "category": "25_divination",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 384,
+    "pdam22_codepoint": "U+1B47A",
+    "han_gloss": "忌",
+    "category": "25_divination",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.5101,
+    "wsf_head_iou3": 0.4104,
+    "peer_scores": {
+      "WSF": 0.4104,
+      "WZL": 0.4246,
+      "WZL_g2": 0.2545,
+      "ZJR": 0.5101,
+      "Mojikyo": 0.244
+    }
+  },
+  {
+    "row_id": 385,
+    "pdam22_codepoint": "U+1B43A",
+    "han_gloss": "挡",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 386,
+    "pdam22_codepoint": "U+1B423",
+    "han_gloss": "走",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3595,
+    "wsf_head_iou3": 0.3595,
+    "peer_scores": {
+      "WSF": 0.3595,
+      "WZL": 0.2551,
+      "Nishida": 0.2162
+    }
+  },
+  {
+    "row_id": 387,
+    "pdam22_codepoint": "U+1B392",
+    "han_gloss": "转",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4342,
+    "wsf_head_iou3": 0.4342,
+    "peer_scores": {
+      "WSF": 0.4342,
+      "WZL": 0.3927
+    }
+  },
+  {
+    "row_id": 388,
+    "pdam22_codepoint": "U+1B4A9",
+    "han_gloss": "问",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3705,
+    "wsf_head_iou3": 0.3705,
+    "peer_scores": {
+      "WSF": 0.3705,
+      "WZL": 0.3627,
+      "Mojikyo": 0.3015
+    }
+  },
+  {
+    "row_id": 389,
+    "pdam22_codepoint": "U+1B46A",
+    "han_gloss": "跟随",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3229,
+    "wsf_head_iou3": 0.3229,
+    "peer_scores": {
+      "WSF": 0.3229,
+      "WZL": 0.2974
+    }
+  },
+  {
+    "row_id": 390,
+    "pdam22_codepoint": "U+1B378",
+    "han_gloss": "并排",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 391,
+    "pdam22_codepoint": "U+1B3F4",
+    "han_gloss": "倒、败",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.3037,
+    "wsf_head_iou3": 0.2136,
+    "peer_scores": {
+      "WSF": 0.2136,
+      "WZL": 0.3037
+    }
+  },
+  {
+    "row_id": 392,
+    "pdam22_codepoint": "U+1B481",
+    "han_gloss": "要",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.5314,
+    "wsf_head_iou3": null,
+    "peer_scores": {
+      "WZL": 0.5314
+    }
+  },
+  {
+    "row_id": 393,
+    "pdam22_codepoint": "U+1B438",
+    "han_gloss": "等待",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3835,
+    "wsf_head_iou3": 0.3835,
+    "peer_scores": {
+      "WSF": 0.3835,
+      "WZL": 0.3032,
+      "Mojikyo": 0.2414
+    }
+  },
+  {
+    "row_id": 394,
+    "pdam22_codepoint": "U+1B30E",
+    "han_gloss": "管",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 395,
+    "pdam22_codepoint": "U+1B30F",
+    "han_gloss": "躲藏",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 396,
+    "pdam22_codepoint": "U+1B312",
+    "han_gloss": "了",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 397,
+    "pdam22_codepoint": "U+1B314",
+    "han_gloss": "收藏",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.463,
+    "wsf_head_iou3": 0.463,
+    "peer_scores": {
+      "WSF": 0.463
+    }
+  },
+  {
+    "row_id": 398,
+    "pdam22_codepoint": "U+1B31E",
+    "han_gloss": "喊去",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 399,
+    "pdam22_codepoint": "U+1B320",
+    "han_gloss": "砸",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 400,
+    "pdam22_codepoint": "U+1B325",
+    "han_gloss": "牵手",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 401,
+    "pdam22_codepoint": "U+1B329",
+    "han_gloss": "泪涌",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 402,
+    "pdam22_codepoint": "U+1B32B",
+    "han_gloss": "遭讦",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 403,
+    "pdam22_codepoint": "U+1B331",
+    "han_gloss": "坐落",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 404,
+    "pdam22_codepoint": "U+1B335",
+    "han_gloss": "安稳",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 405,
+    "pdam22_codepoint": "U+1B337",
+    "han_gloss": "丢下",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 406,
+    "pdam22_codepoint": "U+1B475",
+    "han_gloss": "留下",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 407,
+    "pdam22_codepoint": "U+1B339",
+    "han_gloss": "整齐",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 408,
+    "pdam22_codepoint": "U+1B33A",
+    "han_gloss": "将要",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 409,
+    "pdam22_codepoint": "U+1B33E",
+    "han_gloss": "劈",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 410,
+    "pdam22_codepoint": "U+1B33F",
+    "han_gloss": "对",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 411,
+    "pdam22_codepoint": "U+1B340",
+    "han_gloss": "没",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 412,
+    "pdam22_codepoint": "U+1B345",
+    "han_gloss": "架设",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 413,
+    "pdam22_codepoint": "U+1B347",
+    "han_gloss": "断",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 414,
+    "pdam22_codepoint": "U+1B351",
+    "han_gloss": "近",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 415,
+    "pdam22_codepoint": "U+1B355",
+    "han_gloss": "装",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 416,
+    "pdam22_codepoint": "U+1B356",
+    "han_gloss": "扶、撑",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 417,
+    "pdam22_codepoint": "U+1B357",
+    "han_gloss": "哭丧",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 418,
+    "pdam22_codepoint": "U+1B35C",
+    "han_gloss": "飞",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4112,
+    "wsf_head_iou3": 0.4112,
+    "peer_scores": {
+      "WSF": 0.4112
+    }
+  },
+  {
+    "row_id": 419,
+    "pdam22_codepoint": "U+1B35E",
+    "han_gloss": "砍",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 420,
+    "pdam22_codepoint": "U+1B375",
+    "han_gloss": "膨胀",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 421,
+    "pdam22_codepoint": "U+1B379",
+    "han_gloss": "跨",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2778,
+    "wsf_head_iou3": 0.2778,
+    "peer_scores": {
+      "WSF": 0.2778
+    }
+  },
+  {
+    "row_id": 422,
+    "pdam22_codepoint": "U+1B37B",
+    "han_gloss": "扑",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 423,
+    "pdam22_codepoint": "U+1B389",
+    "han_gloss": "劫杀",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 424,
+    "pdam22_codepoint": "U+1B38B",
+    "han_gloss": "倒",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 425,
+    "pdam22_codepoint": "U+1B38F",
+    "han_gloss": "涨",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 426,
+    "pdam22_codepoint": "U+1B391",
+    "han_gloss": "指向",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 427,
+    "pdam22_codepoint": "U+1B394",
+    "han_gloss": "闯越",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 428,
+    "pdam22_codepoint": "U+1B3A6",
+    "han_gloss": "送",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 429,
+    "pdam22_codepoint": "U+1B3A7",
+    "han_gloss": "虫咬",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 430,
+    "pdam22_codepoint": "U+1B3AC",
+    "han_gloss": "败财",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 431,
+    "pdam22_codepoint": "U+1B3B1",
+    "han_gloss": "乞讨",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 432,
+    "pdam22_codepoint": "U+1B3B2",
+    "han_gloss": "赶",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3681,
+    "wsf_head_iou3": 0.3681,
+    "peer_scores": {
+      "WSF": 0.3681
+    }
+  },
+  {
+    "row_id": 433,
+    "pdam22_codepoint": "U+1B3B5",
+    "han_gloss": "相克",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 434,
+    "pdam22_codepoint": "U+1B3B7",
+    "han_gloss": "放置",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4842,
+    "wsf_head_iou3": 0.4842,
+    "peer_scores": {
+      "WSF": 0.4842
+    }
+  },
+  {
+    "row_id": 435,
+    "pdam22_codepoint": "U+1B3BB",
+    "han_gloss": "剪断",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 436,
+    "pdam22_codepoint": "U+1B3C3",
+    "han_gloss": "养",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 437,
+    "pdam22_codepoint": "U+1B3C4",
+    "han_gloss": "属",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 438,
+    "pdam22_codepoint": "U+1B473",
+    "han_gloss": "熟",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 439,
+    "pdam22_codepoint": "U+1B3C7",
+    "han_gloss": "干活",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 440,
+    "pdam22_codepoint": "U+1B3C9",
+    "han_gloss": "落下",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 441,
+    "pdam22_codepoint": "U+1B3CB",
+    "han_gloss": "杀",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4082,
+    "wsf_head_iou3": 0.4082,
+    "peer_scores": {
+      "WSF": 0.4082
+    }
+  },
+  {
+    "row_id": 442,
+    "pdam22_codepoint": "U+1B3D2",
+    "han_gloss": "漫",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4331,
+    "wsf_head_iou3": 0.4331,
+    "peer_scores": {
+      "WSF": 0.4331
+    }
+  },
+  {
+    "row_id": 443,
+    "pdam22_codepoint": "U+1B3D5",
+    "han_gloss": "恨",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4095,
+    "wsf_head_iou3": 0.4095,
+    "peer_scores": {
+      "WSF": 0.4095
+    }
+  },
+  {
+    "row_id": 444,
+    "pdam22_codepoint": "U+1B3D6",
+    "han_gloss": "爬",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 445,
+    "pdam22_codepoint": "U+1B3D8",
+    "han_gloss": "伸",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 446,
+    "pdam22_codepoint": "U+1B3DF",
+    "han_gloss": "与",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 447,
+    "pdam22_codepoint": "U+1B3E0",
+    "han_gloss": "咀嚼",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 448,
+    "pdam22_codepoint": "U+1B3E5",
+    "han_gloss": "堵塞",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 449,
+    "pdam22_codepoint": "U+1B3E8",
+    "han_gloss": "吃",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 450,
+    "pdam22_codepoint": "U+1B3ED",
+    "han_gloss": "赚",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 451,
+    "pdam22_codepoint": "U+1B3EE",
+    "han_gloss": "抱",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 452,
+    "pdam22_codepoint": "U+1B3EF",
+    "han_gloss": "逝世",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3857,
+    "wsf_head_iou3": 0.3857,
+    "peer_scores": {
+      "WSF": 0.3857
+    }
+  },
+  {
+    "row_id": 453,
+    "pdam22_codepoint": "U+1B3F7",
+    "han_gloss": "选",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 454,
+    "pdam22_codepoint": "U+1B3F9",
+    "han_gloss": "散开",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 455,
+    "pdam22_codepoint": "U+1B3FC",
+    "han_gloss": "命",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 456,
+    "pdam22_codepoint": "U+1B3FF",
+    "han_gloss": "疯",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 457,
+    "pdam22_codepoint": "U+1B400",
+    "han_gloss": "得",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 458,
+    "pdam22_codepoint": "U+1B403",
+    "han_gloss": "生出",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 459,
+    "pdam22_codepoint": "U+1B405",
+    "han_gloss": "扛",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 460,
+    "pdam22_codepoint": "U+1B407",
+    "han_gloss": "缠绕",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 461,
+    "pdam22_codepoint": "U+1B40B",
+    "han_gloss": "声）",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 462,
+    "pdam22_codepoint": "U+1B411",
+    "han_gloss": "去",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3056,
+    "wsf_head_iou3": 0.3056,
+    "peer_scores": {
+      "WSF": 0.3056,
+      "WZL": 0.2393
+    }
+  },
+  {
+    "row_id": 463,
+    "pdam22_codepoint": "U+1B422",
+    "han_gloss": "翻",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 464,
+    "pdam22_codepoint": "U+1B427",
+    "han_gloss": "站",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 465,
+    "pdam22_codepoint": "U+1B42A",
+    "han_gloss": "吵架",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 466,
+    "pdam22_codepoint": "U+1B42C",
+    "han_gloss": "睡",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 467,
+    "pdam22_codepoint": "U+1B42F",
+    "han_gloss": "增殖",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 468,
+    "pdam22_codepoint": "U+1B434",
+    "han_gloss": "诬害",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4015,
+    "wsf_head_iou3": 0.4015,
+    "peer_scores": {
+      "WSF": 0.4015
+    }
+  },
+  {
+    "row_id": 469,
+    "pdam22_codepoint": "U+1B439",
+    "han_gloss": "散",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2554,
+    "wsf_head_iou3": 0.2554,
+    "peer_scores": {
+      "WSF": 0.2554
+    }
+  },
+  {
+    "row_id": 470,
+    "pdam22_codepoint": "U+1B43D",
+    "han_gloss": "攻讦",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 471,
+    "pdam22_codepoint": "U+1B444",
+    "han_gloss": "守",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 472,
+    "pdam22_codepoint": "U+1B447",
+    "han_gloss": "舂",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 473,
+    "pdam22_codepoint": "U+1B44B",
+    "han_gloss": "用",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 474,
+    "pdam22_codepoint": "U+1B44D",
+    "han_gloss": "集市",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 475,
+    "pdam22_codepoint": "U+1B44F",
+    "han_gloss": "挣钱",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 476,
+    "pdam22_codepoint": "U+1B457",
+    "han_gloss": "造；做",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 477,
+    "pdam22_codepoint": "U+1B458",
+    "han_gloss": "卖",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 478,
+    "pdam22_codepoint": "U+1B465",
+    "han_gloss": "撕开",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 479,
+    "pdam22_codepoint": "U+1B468",
+    "han_gloss": "过",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 480,
+    "pdam22_codepoint": "U+1B472",
+    "han_gloss": "回环",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 481,
+    "pdam22_codepoint": "U+1B474",
+    "han_gloss": "衰败",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 482,
+    "pdam22_codepoint": "U+1B476",
+    "han_gloss": "病",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 483,
+    "pdam22_codepoint": "U+1B477",
+    "han_gloss": "给",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 484,
+    "pdam22_codepoint": "U+1B479",
+    "han_gloss": "割",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 485,
+    "pdam22_codepoint": "U+1B47F",
+    "han_gloss": "哭",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3291,
+    "wsf_head_iou3": 0.3291,
+    "peer_scores": {
+      "WSF": 0.3291,
+      "Nishida": 0.2133
+    }
+  },
+  {
+    "row_id": 486,
+    "pdam22_codepoint": "U+1B484",
+    "han_gloss": "避开",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 487,
+    "pdam22_codepoint": "U+1B485",
+    "han_gloss": "挑",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 488,
+    "pdam22_codepoint": "U+1B486",
+    "han_gloss": "斜视",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 489,
+    "pdam22_codepoint": "U+1B48B",
+    "han_gloss": "剩",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 490,
+    "pdam22_codepoint": "U+1B48E",
+    "han_gloss": "烧",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 491,
+    "pdam22_codepoint": "U+1B48F",
+    "han_gloss": "出去",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 492,
+    "pdam22_codepoint": "U+1B490",
+    "han_gloss": "拿、捏",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 493,
+    "pdam22_codepoint": "U+1B493",
+    "han_gloss": "坐",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 494,
+    "pdam22_codepoint": "U+1B494",
+    "han_gloss": "融化",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 495,
+    "pdam22_codepoint": "U+1B497",
+    "han_gloss": "逃",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 496,
+    "pdam22_codepoint": "U+1B498",
+    "han_gloss": "积蓄",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 497,
+    "pdam22_codepoint": "U+1B499",
+    "han_gloss": "成",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 498,
+    "pdam22_codepoint": "U+1B49A",
+    "han_gloss": "出工",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 499,
+    "pdam22_codepoint": "U+1B49C",
+    "han_gloss": "来",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 500,
+    "pdam22_codepoint": "U+1B49D",
+    "han_gloss": "买",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 501,
+    "pdam22_codepoint": "U+1B49E",
+    "han_gloss": "出人才",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 502,
+    "pdam22_codepoint": "U+1B4A0",
+    "han_gloss": "四散",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 503,
+    "pdam22_codepoint": "U+1B4A1",
+    "han_gloss": "披",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 504,
+    "pdam22_codepoint": "U+1B4B1",
+    "han_gloss": "争嘴",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 505,
+    "pdam22_codepoint": "U+1B4B2",
+    "han_gloss": "往下走",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2027,
+    "wsf_head_iou3": 0.2027,
+    "peer_scores": {
+      "WSF": 0.2027
+    }
+  },
+  {
+    "row_id": 506,
+    "pdam22_codepoint": "U+1B4B4",
+    "han_gloss": "打项圈",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 507,
+    "pdam22_codepoint": "U+1B4BA",
+    "han_gloss": "戴项圈",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 508,
+    "pdam22_codepoint": "U+1B4BB",
+    "han_gloss": "击打",
+    "category": "26_verbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 509,
+    "pdam22_codepoint": "U+1B4BF",
+    "han_gloss": "作法",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 510,
+    "pdam22_codepoint": "U+1B4E1",
+    "han_gloss": "供鱼",
+    "category": "26_verbs",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 555,
+    "pdam22_codepoint": "U+1B3F6",
+    "han_gloss": "多",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3825,
+    "wsf_head_iou3": 0.3825,
+    "peer_scores": {
+      "WSF": 0.3825,
+      "WZL": 0.2902
+    }
+  },
+  {
+    "row_id": 556,
+    "pdam22_codepoint": "U+1B38C",
+    "han_gloss": "穷",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.3309,
+    "wsf_head_iou3": null,
+    "peer_scores": {
+      "WZL": 0.3309
+    }
+  },
+  {
+    "row_id": 557,
+    "pdam22_codepoint": "U+1B303",
+    "han_gloss": "大",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4673,
+    "wsf_head_iou3": 0.4673,
+    "peer_scores": {
+      "WSF": 0.4673
+    }
+  },
+  {
+    "row_id": 558,
+    "pdam22_codepoint": "U+1B323",
+    "han_gloss": "旺盛",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL_g4",
+    "best_peer_iou3": 0.4388,
+    "wsf_head_iou3": 0.2815,
+    "peer_scores": {
+      "WSF": 0.2815,
+      "WZL": 0.2341,
+      "WZL_g2": 0.2333,
+      "WZL_g3": 0.3514,
+      "WZL_g4": 0.4388,
+      "WZL_g5": 0.1222
+    }
+  },
+  {
+    "row_id": 559,
+    "pdam22_codepoint": "U+1B341",
+    "han_gloss": "紧",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 560,
+    "pdam22_codepoint": "U+1B346",
+    "han_gloss": "深",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3885,
+    "wsf_head_iou3": 0.3885,
+    "peer_scores": {
+      "WSF": 0.3885
+    }
+  },
+  {
+    "row_id": 561,
+    "pdam22_codepoint": "U+1B369",
+    "han_gloss": "聪明",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 562,
+    "pdam22_codepoint": "U+1B36A",
+    "han_gloss": "满足",
+    "category": "27_adjectives",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 563,
+    "pdam22_codepoint": "U+1B374",
+    "han_gloss": "满、盈",
+    "category": "27_adjectives",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 564,
+    "pdam22_codepoint": "U+1B41F",
+    "han_gloss": "满",
+    "category": "27_adjectives",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4712,
+    "wsf_head_iou3": 0.4712,
+    "peer_scores": {
+      "WSF": 0.4712
+    }
+  },
+  {
+    "row_id": 565,
+    "pdam22_codepoint": "U+1B370",
+    "han_gloss": "愚笨",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 566,
+    "pdam22_codepoint": "U+1B372",
+    "han_gloss": "顺",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 567,
+    "pdam22_codepoint": "U+1B3AD",
+    "han_gloss": "好",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4061,
+    "wsf_head_iou3": 0.4061,
+    "peer_scores": {
+      "WSF": 0.4061
+    }
+  },
+  {
+    "row_id": 568,
+    "pdam22_codepoint": "U+1B3B0",
+    "han_gloss": "美丽",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 569,
+    "pdam22_codepoint": "U+1B3C0",
+    "han_gloss": "先",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 570,
+    "pdam22_codepoint": "U+1B3C1",
+    "han_gloss": "完",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 571,
+    "pdam22_codepoint": "U+1B3CA",
+    "han_gloss": "白",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 572,
+    "pdam22_codepoint": "U+1B3CE",
+    "han_gloss": "低能",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 573,
+    "pdam22_codepoint": "U+1B3D1",
+    "han_gloss": "富",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 574,
+    "pdam22_codepoint": "U+1B3DA",
+    "han_gloss": "和睦、和好",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 575,
+    "pdam22_codepoint": "U+1B3FA",
+    "han_gloss": "凶恶",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4875,
+    "wsf_head_iou3": 0.4875,
+    "peer_scores": {
+      "WSF": 0.4875
+    }
+  },
+  {
+    "row_id": 576,
+    "pdam22_codepoint": "U+1B408",
+    "han_gloss": "冷",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 577,
+    "pdam22_codepoint": "U+1B409",
+    "han_gloss": "健康",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 578,
+    "pdam22_codepoint": "U+1B412",
+    "han_gloss": "平",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 579,
+    "pdam22_codepoint": "U+1B435",
+    "han_gloss": "假",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 580,
+    "pdam22_codepoint": "U+1B455",
+    "han_gloss": "苦",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 581,
+    "pdam22_codepoint": "U+1B45A",
+    "han_gloss": "清澈",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 582,
+    "pdam22_codepoint": "U+1B45C",
+    "han_gloss": "不团结",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 583,
+    "pdam22_codepoint": "U+1B45E",
+    "han_gloss": "齐全",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 584,
+    "pdam22_codepoint": "U+1B460",
+    "han_gloss": "高",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2515,
+    "wsf_head_iou3": 0.2515,
+    "peer_scores": {
+      "WSF": 0.2515
+    }
+  },
+  {
+    "row_id": 585,
+    "pdam22_codepoint": "U+1B46E",
+    "han_gloss": "短寿",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 586,
+    "pdam22_codepoint": "U+1B47E",
+    "han_gloss": "坏",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S5",
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 587,
+    "pdam22_codepoint": "U+1B483",
+    "han_gloss": "热",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 588,
+    "pdam22_codepoint": "U+1B487",
+    "han_gloss": "富贵",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 589,
+    "pdam22_codepoint": "U+1B491",
+    "han_gloss": "黄（黄饭花）",
+    "category": "27_adjectives",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 590,
+    "pdam22_codepoint": "U+1B4A2",
+    "han_gloss": "辛苦",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 591,
+    "pdam22_codepoint": "U+1B4A6",
+    "han_gloss": "肮脏",
+    "category": "27_adjectives",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 608,
+    "pdam22_codepoint": "U+1B3F5",
+    "han_gloss": "刚刚",
+    "category": "28_adverbs",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 611,
+    "pdam22_codepoint": "U+1B43E",
+    "han_gloss": "五槌",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "Mojikyo",
+    "best_peer_iou3": 0.5457,
+    "wsf_head_iou3": 0.3904,
+    "peer_scores": {
+      "WSF": 0.3904,
+      "Mojikyo": 0.5457
+    }
+  },
+  {
+    "row_id": 616,
+    "pdam22_codepoint": "U+1B469",
+    "han_gloss": "官印",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5737,
+    "wsf_head_iou3": 0.5737,
+    "peer_scores": {
+      "WSF": 0.5737,
+      "WZL": 0.4741,
+      "ZJR": 0.544,
+      "Mojikyo": 0.2924,
+      "Mojikyo_g2": 0.368
+    }
+  },
+  {
+    "row_id": 617,
+    "pdam22_codepoint": "U+1B4AC",
+    "han_gloss": "重丧",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.6653,
+    "wsf_head_iou3": 0.5631,
+    "peer_scores": {
+      "WSF": 0.5631,
+      "WZL": 0.6653
+    }
+  },
+  {
+    "row_id": 618,
+    "pdam22_codepoint": "U+1B32A",
+    "han_gloss": "灭门",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.5703,
+    "wsf_head_iou3": 0.5703,
+    "peer_scores": {
+      "WSF": 0.5703
+    }
+  },
+  {
+    "row_id": 619,
+    "pdam22_codepoint": "U+1B333",
+    "han_gloss": "灭",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2894,
+    "wsf_head_iou3": 0.2894,
+    "peer_scores": {
+      "WSF": 0.2894
+    }
+  },
+  {
+    "row_id": 620,
+    "pdam22_codepoint": "U+1B348",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 621,
+    "pdam22_codepoint": "U+1B359",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3371,
+    "wsf_head_iou3": 0.3371,
+    "peer_scores": {
+      "WSF": 0.3371,
+      "Mojikyo": 0.3234
+    }
+  },
+  {
+    "row_id": 622,
+    "pdam22_codepoint": "U+1B35F",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 623,
+    "pdam22_codepoint": "U+1B376",
+    "han_gloss": "抓；钩住",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "Mojikyo_g2",
+    "best_peer_iou3": 0.286,
+    "wsf_head_iou3": 0.2118,
+    "peer_scores": {
+      "WSF": 0.2118,
+      "Mojikyo": 0.1078,
+      "Mojikyo_g2": 0.286
+    }
+  },
+  {
+    "row_id": 624,
+    "pdam22_codepoint": "U+1B37C",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 625,
+    "pdam22_codepoint": "U+1B38A",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 626,
+    "pdam22_codepoint": "U+1B3FE",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2103,
+    "wsf_head_iou3": 0.2103,
+    "peer_scores": {
+      "WSF": 0.2103
+    }
+  },
+  {
+    "row_id": 627,
+    "pdam22_codepoint": "U+1B41A",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 628,
+    "pdam22_codepoint": "U+1B42E",
+    "han_gloss": "破散",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2145,
+    "wsf_head_iou3": 0.2145,
+    "peer_scores": {
+      "WSF": 0.2145
+    }
+  },
+  {
+    "row_id": 629,
+    "pdam22_codepoint": "U+1B46D",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2779,
+    "wsf_head_iou3": 0.2779,
+    "peer_scores": {
+      "WSF": 0.2779
+    }
+  },
+  {
+    "row_id": 630,
+    "pdam22_codepoint": "U+1B46F",
+    "han_gloss": "天罡",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4901,
+    "wsf_head_iou3": 0.4901,
+    "peer_scores": {
+      "WSF": 0.4901
+    }
+  },
+  {
+    "row_id": 631,
+    "pdam22_codepoint": "U+1B48D",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 632,
+    "pdam22_codepoint": "U+1B4A4",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4062,
+    "wsf_head_iou3": 0.4062,
+    "peer_scores": {
+      "WSF": 0.4062
+    }
+  },
+  {
+    "row_id": 633,
+    "pdam22_codepoint": "U+1B4B5",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 634,
+    "pdam22_codepoint": "U+1B4B6",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 690,
+    "pdam22_codepoint": "U+1B387",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "ZJR",
+    "best_peer_iou3": 0.4699,
+    "wsf_head_iou3": 0.3853,
+    "peer_scores": {
+      "WSF": 0.3853,
+      "ZJR": 0.4699,
+      "Mojikyo": 0.3521
+    }
+  },
+  {
+    "row_id": 691,
+    "pdam22_codepoint": "U+1B358",
+    "han_gloss": "称）",
+    "category": "29_time_direction_headings",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.3611,
+    "wsf_head_iou3": 0.3611,
+    "peer_scores": {
+      "WSF": 0.3611
+    }
+  },
+  {
+    "row_id": 697,
+    "pdam22_codepoint": "U+1B46B",
+    "han_gloss": "在",
+    "category": "30_miscellaneous",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4723,
+    "wsf_head_iou3": 0.4723,
+    "peer_scores": {
+      "WSF": 0.4723,
+      "WZL": 0.4003,
+      "Mojikyo": 0.3639
+    }
+  },
+  {
+    "row_id": 698,
+    "pdam22_codepoint": "U+1B30A",
+    "han_gloss": "或是",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_B_SECONDARY_SOURCE_ALLOGRAPH",
+    "best_peer_source": "WZL",
+    "best_peer_iou3": 0.4664,
+    "wsf_head_iou3": null,
+    "peer_scores": {
+      "WZL": 0.4664
+    }
+  },
+  {
+    "row_id": 699,
+    "pdam22_codepoint": "U+1B302",
+    "han_gloss": "冷清",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 700,
+    "pdam22_codepoint": "U+1B304",
+    "han_gloss": "麻风病",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 701,
+    "pdam22_codepoint": "U+1B305",
+    "han_gloss": "遍布",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 702,
+    "pdam22_codepoint": "U+1B317",
+    "han_gloss": "代",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 703,
+    "pdam22_codepoint": "U+1B318",
+    "han_gloss": "树桩",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 704,
+    "pdam22_codepoint": "U+1B324",
+    "han_gloss": "人才",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 705,
+    "pdam22_codepoint": "U+1B32C",
+    "han_gloss": "疏",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 706,
+    "pdam22_codepoint": "U+1B32E",
+    "han_gloss": "全部",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 707,
+    "pdam22_codepoint": "U+1B332",
+    "han_gloss": "自",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 708,
+    "pdam22_codepoint": "U+1B35A",
+    "han_gloss": "人丁发达",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 709,
+    "pdam22_codepoint": "U+1B35D",
+    "han_gloss": "绕凶",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 710,
+    "pdam22_codepoint": "U+1B366",
+    "han_gloss": "荫",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 711,
+    "pdam22_codepoint": "U+1B36B",
+    "han_gloss": "程度",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 712,
+    "pdam22_codepoint": "U+1B36D",
+    "han_gloss": "本",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 713,
+    "pdam22_codepoint": "U+1B37F",
+    "han_gloss": "翻转",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 714,
+    "pdam22_codepoint": "U+1B385",
+    "han_gloss": "他",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 715,
+    "pdam22_codepoint": "U+1B386",
+    "han_gloss": "家产破败",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 716,
+    "pdam22_codepoint": "U+1B38E",
+    "han_gloss": "鬼转家",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 717,
+    "pdam22_codepoint": "U+1B39A",
+    "han_gloss": "个",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S7"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 718,
+    "pdam22_codepoint": "U+1B39E",
+    "han_gloss": "绝路",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 719,
+    "pdam22_codepoint": "U+1B3A3",
+    "han_gloss": "层",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_C_TRUE_ORPHAN_REPRESENTATIVE_GLYPH",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.2975,
+    "wsf_head_iou3": 0.2975,
+    "peer_scores": {
+      "WSF": 0.2975
+    }
+  },
+  {
+    "row_id": 720,
+    "pdam22_codepoint": "U+1B3B4",
+    "han_gloss": "财满屋",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 721,
+    "pdam22_codepoint": "U+1B3C5",
+    "han_gloss": "声音",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 722,
+    "pdam22_codepoint": "U+1B3D7",
+    "han_gloss": "连",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.4897,
+    "wsf_head_iou3": 0.4897,
+    "peer_scores": {
+      "WSF": 0.4897
+    }
+  },
+  {
+    "row_id": 723,
+    "pdam22_codepoint": "U+1B3D9",
+    "han_gloss": "孵",
+    "category": "30_miscellaneous",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 724,
+    "pdam22_codepoint": "U+1B3E6",
+    "han_gloss": "接连不断之吉",
+    "category": "30_miscellaneous",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 725,
+    "pdam22_codepoint": "U+1B3E9",
+    "han_gloss": "领队",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 726,
+    "pdam22_codepoint": "U+1B3F0",
+    "han_gloss": "灵前供盘",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 727,
+    "pdam22_codepoint": "U+1B3F1",
+    "han_gloss": "米天罡",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 728,
+    "pdam22_codepoint": "U+1B3FD",
+    "han_gloss": "排纱线",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 729,
+    "pdam22_codepoint": "U+1B40F",
+    "han_gloss": "煞",
+    "category": "30_miscellaneous",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 730,
+    "pdam22_codepoint": "U+1B413",
+    "han_gloss": "泪干",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 731,
+    "pdam22_codepoint": "U+1B415",
+    "han_gloss": "边",
+    "category": "30_miscellaneous",
+    "n4758_sources": [],
+    "class_tier": "CLASS_A_WSF_HEAD_COGNATE",
+    "best_peer_source": "WSF",
+    "best_peer_iou3": 0.383,
+    "wsf_head_iou3": 0.383,
+    "peer_scores": {
+      "WSF": 0.383
+    }
+  },
+  {
+    "row_id": 732,
+    "pdam22_codepoint": "U+1B417",
+    "han_gloss": "刚刚过山坳",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 733,
+    "pdam22_codepoint": "U+1B419",
+    "han_gloss": "平坦、平安",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 734,
+    "pdam22_codepoint": "U+1B41B",
+    "han_gloss": "几",
+    "category": "30_miscellaneous",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 735,
+    "pdam22_codepoint": "U+1B41C",
+    "han_gloss": "大煞",
+    "category": "30_miscellaneous",
+    "n4758_sources": [],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 736,
+    "pdam22_codepoint": "U+1B41E",
+    "han_gloss": "腊忙",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S1"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 737,
+    "pdam22_codepoint": "U+1B425",
+    "han_gloss": "满屋",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 738,
+    "pdam22_codepoint": "U+1B452",
+    "han_gloss": "共同",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 739,
+    "pdam22_codepoint": "U+1B45F",
+    "han_gloss": "根本",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 740,
+    "pdam22_codepoint": "U+1B464",
+    "han_gloss": "六畜兴旺",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S8"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 741,
+    "pdam22_codepoint": "U+1B49B",
+    "han_gloss": "成活",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S3"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 742,
+    "pdam22_codepoint": "U+1B4AA",
+    "han_gloss": "火籽",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S6"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 743,
+    "pdam22_codepoint": "U+1B4AF",
+    "han_gloss": "队伍慢步移动",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S5"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 744,
+    "pdam22_codepoint": "U+1B4C4",
+    "han_gloss": "饥饿如马",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 745,
+    "pdam22_codepoint": "U+1B4C8",
+    "han_gloss": "饥饿如猪",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  },
+  {
+    "row_id": 746,
+    "pdam22_codepoint": "U+1B4D4",
+    "han_gloss": "饥饿如鸡",
+    "category": "30_miscellaneous",
+    "n4758_sources": [
+      "S4"
+    ],
+    "class_tier": "CLASS_D_LEXICALLY_UNATTESTED_273",
+    "best_peer_source": "NONE",
+    "best_peer_iou3": 0.0,
+    "wsf_head_iou3": null,
+    "peer_scores": {}
+  }
+]

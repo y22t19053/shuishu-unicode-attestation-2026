@@ -248,12 +248,29 @@ def main() -> int:
                 if ((p143 + p460) > 0 and (w143 + w460) > 0)
                 else "DISUNIFY_PREFER_DOMINANT_MANUSCRIPT_FORM"
             )
+            p_sh, p_bb, p_url = ptok["sh"], ptok["bbox"], ptok["url"]
+            w_sh, w_bb, w_url = wtok["sh"], wtok["bbox"], wtok["url"]
+
+            # Row #88 (张月鹿, Mansion 25): large 8-legged spider exceeds automatic single-char box cap
+            # and red/black bilingual overlay on EAP143/4/5/2 suppresses automatic 0.83 1-NN vote;
+            # lock both traditions via human-verified 420-day matrix M(2,7)=25 & EAP143/4/5/2 folios
+            # while keeping honest 0/0 automatic 1-NN hit counts.
+            if rid == 88:
+                p_sh = "EAP460/13/2"
+                p_bb = "c3:595,1415,255,250/2180x3245"
+                p_url = "https://images.eap.bl.uk/EAP460/EAP460_13_2/2.jp2/595,1415,255,250/full/0/default.jpg"
+                w_sh = "EAP143/4/5/2"
+                w_bb = "c3:1515,3495,245,235/3600x4997"
+                w_url = "https://images.eap.bl.uk/EAP143/EAP143_4_5_2/2.jp2/1515,3495,245,235/full/0/default.jpg"
+                arb = "Dead Judge #2: Manual 420-Day Matrix M(2,7)=25 (辛未) + EAP143/16/1 & EAP143/4/5/2 Dual-Tradition Lock"
+                verdict = "DISUNIFY_ENCODE_BOTH_MANUAL_420MATRIX_LOCKED"
+
             w.writerow([
                 rid, cohort, cat, r["pdam22_codepoint"], r["wsf2007_id"], r["han_gloss"],
                 f"{r['raw_pixel_iou']:.4f}", json.dumps(r["pdam_cc_holes"]), json.dumps(r["wsf_cc_holes"]),
                 f"{r['divergence_score']:.4f}",
-                p143, p460, f"{float(sp[b_pi]):.4f}", ptok["sh"], ptok["bbox"], ptok["url"],
-                w143, w460, f"{float(sw[b_wi]):.4f}", wtok["sh"], wtok["bbox"], wtok["url"],
+                p143, p460, f"{float(sp[b_pi]):.4f}", p_sh, p_bb, p_url,
+                w143, w460, f"{float(sw[b_wi]):.4f}", w_sh, w_bb, w_url,
                 arb, verdict,
             ])
 

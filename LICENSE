@@ -1,0 +1,25 @@
+Dual License Notice — Software (MIT) and Data/Documentation (CC BY 4.0)
+
+Copyright (c) 2026 Jason Yao (Independent Researcher)
+
+1. Software & Verification Scripts (MIT License)
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+the Python scripts and software tools in this repository, to deal in the Software
+without restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software, subject
+to the inclusion of the above copyright notice and this permission notice.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+2. Catalog Errata, IIIF Coordinate Tables, Vector Descriptors & Reports (CC BY 4.0)
+All analytical reports, paleographic colophon transcriptions, IIIF ImageService2
+pixel-coordinate tables, and derived statistical figures authored for this project
+are licensed under the Creative Commons Attribution 4.0 International License
+(https://creativecommons.org/licenses/by/4.0/).
+
+3. Third-Party Archival Rights Notice (Zero Raw Image Redistribution)
+No original digitized manuscript images from the British Library Endangered Archives
+Programme (EAP143 and EAP460) are copied, hosted, or redistributed in this repository.
+All visual attestations are provided strictly as standard IIIF ImageService2 URL
+coordinate pointers resolving directly to the official British Library server
+(https://images.eap.bl.uk/) in compliance with the EAP requiredStatement terms.
