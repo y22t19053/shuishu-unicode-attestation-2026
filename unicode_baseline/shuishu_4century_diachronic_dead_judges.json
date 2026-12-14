@@ -1,0 +1,97 @@
+{
+  "corpus_reconciliation_note": {
+    "n4956_appendix_vi_quoted_total": 1021,
+    "live_bl_iiif_v3_item_manifests": 852,
+    "eap143_breakdown": "662 total BL catalog hierarchy records = 16 Fonds + 10 Series + 636 live item-level IIIF v3 manuscripts (explaining why 662 - 16 = 646 was previously misquoted as item count).",
+    "eap460_breakdown": "38 private Fonds + 216 officially accessioned live item-level IIIF v3 manuscripts (636 + 216 = 852 live item manifests)."
+  },
+  "four_century_diachronic_laws": [
+    {
+      "era": "16th Century (Ming Dynasty)",
+      "shelfmark": "EAP143/1/1/43",
+      "title_zh": "擇日曆算書 (Zeri lisuan shu)",
+      "iiif_manifest": "https://eap.bl.uk/archive-file/EAP143-1-1-43/manifest",
+      "canvases_total": 80,
+      "verified_canvases": [
+        "2.jp2",
+        "18.jp2"
+      ],
+      "dead_judge_3a_mod3_seasonal_cayley_law": {
+        "month_quartets_mod3": [
+          [
+            1,
+            4,
+            7,
+            10
+          ],
+          [
+            2,
+            5,
+            8,
+            11
+          ],
+          [
+            3,
+            6,
+            9,
+            12
+          ]
+        ],
+        "branch_quartets_mod3": [
+          [
+            "子",
+            "午",
+            "卯",
+            "酉"
+          ],
+          [
+            "寅",
+            "申",
+            "巳",
+            "亥"
+          ],
+          [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ]
+        ],
+        "paleographic_finding": "Proves that 16th-century Ming Libo manuscripts already combine archaic linear Stems/Branches (inverted triangle 甲, double-triangle 卯, 工-shaped 丁) with full animal/talismanic pictographs (ox, boar, turtle, bird, 12-dot solar wheel) on the exact same folios."
+      }
+    },
+    {
+      "era": "19th Century (Qing Dynasty)",
+      "shelfmark": "EAP143/1/1/1",
+      "title_zh": "正七綱要 (Zheng qi gang yao)",
+      "iiif_manifest": "https://eap.bl.uk/archive-file/EAP143-1-1-1/manifest",
+      "canvases_total": 17,
+      "verified_canvases": [
+        "2.jp2"
+      ],
+      "dead_judge_3b_mod4_sanhe_and_retrograde_bijection": {
+        "forward_mod4_homomorphism": "B(m) = 3*(m - 1) mod 12: {1,5,9}->子(0), {2,6,10}->卯(3), {3,7,11}->午(6), {4,8,12}->酉(9)",
+        "retrograde_12month_bijection": "B_ret(m) = (3 - m) mod 12: Month 1->寅(2), 2->丑(1), 3->子(0), 4->亥(11), ..., 12->卯(3)"
+      }
+    },
+    {
+      "era": "1908 (Late Qing / Guangxu 34)",
+      "shelfmark": "EAP460/33/1",
+      "title_zh": "當大旺 (Dang da wang)",
+      "iiif_manifest": "https://eap.bl.uk/archive-file/EAP460-33-1/manifest",
+      "canvases_total": 21,
+      "verified_canvases": [
+        "2.jp2"
+      ],
+      "bilingual_gloss_discovery": "Contains contemporary interlinear Han glosses beside inline Sui animal pictographs: horned quadruped glossed '母狗' (female dog) and winged bee/insect pictograph glossed '人来寨 / 人多' (crowds arriving at village), demonstrating polysemous auspicious omen usage outside the 28-mansion table."
+    },
+    {
+      "era": "1980–1982 (Modern Rongjiang Living Tradition)",
+      "shelfmarks": [
+        "EAP460/13/1",
+        "EAP460/13/2"
+      ],
+      "verified_laws": "420-day Qi-Yuan Jiazi shifted matrix M(k,d) = (10 + 4k + d) mod 28 & rescue of BL 'Unrecognizible' Ba shan ji shan long."
+    }
+  ]
+}

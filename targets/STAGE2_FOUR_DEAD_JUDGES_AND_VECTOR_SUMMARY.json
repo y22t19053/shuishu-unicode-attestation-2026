@@ -1,0 +1,78 @@
+{
+  "campaign": "Stage-2 Four Mathematical Dead-Judge Verification & 852-Volume Vector Attestation",
+  "author": "Jason Yao (Independent Researcher)",
+  "judges_verified": {
+    "judge_1_sexagenary_parity_lock": {
+      "formula": "stem_idx(d) mod 2 == branch_idx(d) mod 2 for all d in 0..59",
+      "valid_pairs": 60,
+      "forbidden_odd_even_pairs_rejected": 60,
+      "anchor_manuscripts": [
+        "EAP460/13/1",
+        "EAP460/34/1",
+        "EAP460/11/4",
+        "EAP143/1/1/145"
+      ],
+      "status": "PASS"
+    },
+    "judge_2_qiyuan_420_mansion_matrix": {
+      "formula": "M(k, d) = (10 + 4*k + d) mod 28 (k in 0..6, d in 0..59, lcm(60,28)=420)",
+      "diagonal_shift_invariant": "M(k-1, d+4) == M(k, d) verified across all 336 interior shift pairs",
+      "uniform_distribution_per_mansion": "15/420 exact appearances for every Mansion 0..27",
+      "anchor_manuscripts": [
+        "EAP460/13/2",
+        "EAP143/16/1",
+        "EAP143/1/1/110",
+        "EAP460/7/12"
+      ],
+      "status": "PASS"
+    },
+    "judge_3_ming16c_mod3_seasonal_cayley": {
+      "formula": "Month cosets m mod 3 in {{1,4,7,10},{2,5,8,11},{3,6,9,12}} <-> Branch quartets",
+      "anchor_manuscripts": [
+        "EAP143/1/1/43 (16th-c. Ming, 2.jp2 & 18.jp2)",
+        "EAP460/11/4",
+        "EAP460/31/3"
+      ],
+      "status": "PASS"
+    },
+    "judge_4_qing19c_mod4_sanhe_and_retrograde12": {
+      "formula": "B(m) = 3*(m-1) mod 12 (kernel period 4) & B_ret(m) = (3-m) mod 12 (bijection)",
+      "anchor_manuscripts": [
+        "EAP143/1/1/1 (2.jp2)",
+        "EAP143/1/1/78 (1806)",
+        "EAP460/33/1 (1908)"
+      ],
+      "status": "PASS"
+    }
+  },
+  "empirical_vector_audit_summary": {
+    "sampled_folios": 363,
+    "sampled_volumes": 105,
+    "sampled_subfonds": 54,
+    "total_tokens": 48575,
+    "eap143_tokens": 16869,
+    "eap460_tokens": 31706,
+    "voronoi_strict_cosine_threshold": 0.83,
+    "voronoi_assigned_high_confidence_tokens": 23964,
+    "disunification_audit_pairs_total": 49,
+    "disunification_all49_dual_tradition_attested": 39,
+    "disunification_core29_dual_tradition_attested": 26,
+    "pdam22_273_unattested_tiers": {
+      "TIER_A_RETAIN_MANUSCRIPT_VERIFIED": 75,
+      "TIER_B_PROVISIONAL_REGIONAL_VARIANT_REVIEW": 100,
+      "TIER_C_DEFER_UNCORROBORATED_ZERO_1NN": 98
+    },
+    "pdam22_273_verbs_tier_breakdown": [
+      25,
+      42,
+      38
+    ],
+    "dict_286_wsf_vector_detected_out_of_264": 198,
+    "dict_286_cat29_clause_headings_detected": 51,
+    "dict_286_missing_priorities": {
+      "PRIORITY_1_IMMEDIATE_ADD_CLAUSE_HEADING_OR_MULTI_DICT_ATTESTED": 173,
+      "PRIORITY_2_ADD_SINGLE_DICT_MANUSCRIPT_ATTESTED": 74,
+      "PRIORITY_3_RESERVE_LEXICAL_SUPPLEMENT": 39
+    }
+  }
+}

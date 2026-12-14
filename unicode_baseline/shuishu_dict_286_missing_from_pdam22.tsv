@@ -1,0 +1,287 @@
+row_id	category	n4956_page	pdam22_codepoint	pdam22_name	pdam22_han_gloss	wsf2007_id	wsf2007_gloss	wsf2007_has_variants	wzl2011_id	zjr1980_id	nishida2001_id	mojikyo_id	attested_in_any_5	attested_in_4_academic
+99	08_time_and_seasons	49				335	岁数	False	206				True	True
+100	08_time_and_seasons	49				344	月数	False	207				True	True
+101	08_time_and_seasons	49				336	天数	False	208				True	True
+107	08_time_and_seasons	51				111	正卯时	False	276				True	True
+108	08_time_and_seasons	51				337	元	False	179				True	True
+110	08_time_and_seasons	52				434	久	False					True	True
+111	08_time_and_seasons	52						False	180				True	True
+112	08_time_and_seasons	52						False	278				True	True
+113	08_time_and_seasons	52						False	286				True	True
+114	08_time_and_seasons	52						False	243, 284				True	True
+115	08_time_and_seasons	53						False	244				True	True
+116	09_direction_and_location	53				136	东	False	5, 140		43		True	True
+117	09_direction_and_location	53				165	南、罗盘	False	6		44		True	True
+118	09_direction_and_location	53				219	西	False	7		45		True	True
+119	09_direction_and_location	53				17	北	False	8		46		True	True
+120	09_direction_and_location	54				217	左	False	69				True	True
+121	09_direction_and_location	54				63	右	False	70				True	True
+124	09_direction_and_location	55				107	下；下、出生	False	11				True	True
+134	10_sky_and_heavens	57				321	天狗	False					True	True
+137	11_weather	58				64	云	False	46				True	True
+138	11_weather	58				85	雨	False	44				True	True
+139	11_weather	58				374	雷	False	45, 268				True	True
+140	12_earth_and_geography	59				98	地、代；土地	False	68		38	M069837	True	True
+143	12_earth_and_geography	59				448	川；原野	False	74, 264				True	True
+144	12_earth_and_geography	60				447	河	False	75		70		True	True
+145	12_earth_and_geography	60				213	泉	False	76		72		True	True
+161	12_earth_and_geography	64				27	塘、堂	False	158				True	True
+162	12_earth_and_geography	64				39	井、脶穴	False	157		71		True	True
+163	12_earth_and_geography	64				212	坑、穴；墓穴	False	159				True	True
+164	12_earth_and_geography	65				214	坳	False				M069950	True	True
+165	12_earth_and_geography	65				339	源	False					True	True
+166	12_earth_and_geography	65						False	248				True	True
+167	12_earth_and_geography	65						False	266				True	True
+168	13_supernatural_beings	65				52	神	False	81, 289				True	True
+170	13_supernatural_beings	66						False				M069946	True	False
+172	13_supernatural_beings	66				467	霞	False			74		True	True
+191	14_people	71				124	众、群	False					True	True
+192	14_people	72				271	群	False					True	True
+193	14_people	72				97	一群人	False				M069949	True	True
+194	14_people	72				401	三人行	False	226				True	True
+195	15_kinship_terms	72				380	祖	False	84		63		True	True
+198	15_kinship_terms	73				162	妇	False	88				True	True
+199	15_kinship_terms	73				181	儿	False	89		65		True	True
+200	15_kinship_terms	74				402	孙	False	90		66		True	True
+201	15_kinship_terms	74				67	兄	False	91				True	True
+202	15_kinship_terms	74				170	弟	False	92				True	True
+203	15_kinship_terms	74				61	姐	False	93		67		True	True
+204	15_kinship_terms	74				171	妹	False	94				True	True
+205	15_kinship_terms	75				26	叔	False	95				True	True
+206	15_kinship_terms	75				196	伯	False	96				True	True
+207	15_kinship_terms	75				6	姑	False	71		77		True	True
+208	15_kinship_terms	75				62	嫂	False	72				True	True
+209	15_kinship_terms	75				211	舅	False	109				True	True
+210	15_kinship_terms	76				403	甥	False	110				True	True
+211	15_kinship_terms	76				381	岳父	False	111				True	True
+212	15_kinship_terms	76				399	婿	False	112				True	True
+214	15_kinship_terms	77				362	夫	False	87				True	True
+215	15_kinship_terms	77				379	公	False					True	True
+222	16_body_parts	79				16	、把	False	132, 222			M069867	True	True
+223	16_body_parts	79				151	腰	False	164				True	True
+224	16_body_parts	79				174	脸	False	136				True	True
+225	16_body_parts	79				176	鼻	False	133				True	True
+226	16_body_parts	80				340	人头	False					True	True
+227	16_body_parts	80				383	耳	False	130				True	True
+228	16_body_parts	80				396	子	False					True	True
+229	16_body_parts	80				426	手	False	129				True	True
+230	16_body_parts	81						False	131				True	True
+231	17_animals_birds_bugs	81				166	兽	False	113				True	True
+244	17_animals_birds_bugs	84				3	豹	False	126				True	True
+245	17_animals_birds_bugs	84				40	、戌	False	124		49		True	True
+246	17_animals_birds_bugs	85				43	豕、猪	False			51		True	True
+247	17_animals_birds_bugs	85				59	虎、寅	False	125				True	True
+248	17_animals_birds_bugs	85				88	翅膀；羽	False					True	True
+249	17_animals_birds_bugs	85				164	竹鼬	False					True	True
+250	17_animals_birds_bugs	85				168	鸟	False		51			True	True
+251	17_animals_birds_bugs	86				172	虫	False	114				True	True
+252	17_animals_birds_bugs	86				180	狼、凶	False					True	True
+253	17_animals_birds_bugs	86				284	虾	False					True	True
+254	17_animals_birds_bugs	86				311	鹞子	False					True	True
+255	17_animals_birds_bugs	86				318	鲇鱼	False					True	True
+256	17_animals_birds_bugs	87				331	凤	False					True	True
+257	17_animals_birds_bugs	87				353	天鹅	False					True	True
+258	17_animals_birds_bugs	87				360	蜘蛛	False	117				True	True
+259	17_animals_birds_bugs	87				367	鸦	False					True	True
+260	17_animals_birds_bugs	87				368	鸡	False			48		True	True
+261	17_animals_birds_bugs	88				386	螺	False					True	True
+262	17_animals_birds_bugs	88				408	蚯蚓	False			55		True	True
+263	17_animals_birds_bugs	88				412	蛇	False	122		54		True	True
+264	17_animals_birds_bugs	88				428	鲫	False					True	True
+265	17_animals_birds_bugs	88				464	水虿	False					True	True
+267	18_trees_and_plants	89				314	草	False	78				True	True
+274	18_trees_and_plants	91				185	果	False	173				True	True
+291	19_buildings_structures	95				87	空房	False				M069936	True	True
+292	19_buildings_structures	95				130	寨门	False	154			M069934	True	True
+293	19_buildings_structures	95				183	涵洞、相通	False					True	True
+294	19_buildings_structures	96				413	房间	False	149				True	True
+295	19_buildings_structures	96						False	235				True	True
+296	19_buildings_structures	96						False	281				True	True
+303	20_furniture	98				286	衙门桌	False	167			M069937	True	True
+337	21_implements_tools_artefacts	106				71	线	False	216				True	True
+338	21_implements_tools_artefacts	106				125	鼓	False					True	True
+339	21_implements_tools_artefacts	107				160	弓	False	143				True	True
+340	21_implements_tools_artefacts	107				177	犁	False					True	True
+341	21_implements_tools_artefacts	107				189	箩	False					True	True
+342	21_implements_tools_artefacts	107				236	篦子	False					True	True
+343	21_implements_tools_artefacts	107				238	针	False	215				True	True
+344	21_implements_tools_artefacts	108				263	锯	False					True	True
+345	21_implements_tools_artefacts	108				289	凿子、挖凿	False					True	True
+346	21_implements_tools_artefacts	108				303	轩	False					True	True
+347	21_implements_tools_artefacts	108				312	竹蒸笼	False					True	True
+348	21_implements_tools_artefacts	108				346	铃铛	False					True	True
+349	21_implements_tools_artefacts	109				370	梭标	False					True	True
+350	21_implements_tools_artefacts	109				416	笔	False	145				True	True
+351	21_implements_tools_artefacts	109				422	壶	False				M069890	True	True
+352	21_implements_tools_artefacts	109				451	镰刀	False	147		60		True	True
+353	21_implements_tools_artefacts	109				461	水槽	False				M069952	True	True
+354	21_implements_tools_artefacts	110						False	249				True	True
+356	22_clothing	110				159	衣	False	175				True	True
+357	22_clothing	110				205	草鞋	False					True	True
+358	22_clothing	110				310	裳	False	176				True	True
+361	23_food_and_drink	111				133	滴酒	False				M069953	True	True
+362	23_food_and_drink	111				366	粥	False	174				True	True
+363	23_food_and_drink	112				392	谷	False	169		79		True	True
+364	23_food_and_drink	112				398	酒	False					True	True
+367	24_death_funeral_burial	113				395	骸	False					True	True
+370	24_death_funeral_burial	113				225	丧	False	203				True	True
+371	24_death_funeral_burial	114						False	263				True	True
+372	24_death_funeral_burial	114						False	288				True	True
+375	25_divination	115				15	八本宫	False					True	True
+376	25_divination	115				20	凶事	False					True	True
+377	25_divination	115				82	符	False	104, 265	63			True	True
+378	25_divination	115				299	爻	False	48				True	True
+379	25_divination	116				424	卦	False	47				True	True
+383	25_divination	117						False				M069921	True	False
+511	26_verbs	149				2	盘	False					True	True
+512	26_verbs	149				8	进	False	191				True	True
+513	26_verbs	149				10	败	False	232				True	True
+514	26_verbs	149				24	补	False					True	True
+515	26_verbs	150				29	和	False					True	True
+516	26_verbs	150				53	喜欢	False					True	True
+517	26_verbs	150				65	计	False	214				True	True
+518	26_verbs	150				74	劝	False					True	True
+519	26_verbs	151				75	绍	False	97				True	True
+520	26_verbs	151				78	闭	False					True	True
+521	26_verbs	151				80	逢	False	193			M069875	True	True
+522	26_verbs	151				103	跳跃；活跃	False					True	True
+523	26_verbs	152				118	洗	False					True	True
+524	26_verbs	152				119	踢、排挤	False	195, 196			M069872	True	True
+525	26_verbs	152				137	动	False					True	True
+526	26_verbs	153				122	看	False					True	True
+527	26_verbs	153				126	气	False					True	True
+528	26_verbs	153				148	上吊	False					True	True
+529	26_verbs	153				150	抽、长出	False				M069887	True	True
+530	26_verbs	154				155	获得	False					True	True
+531	26_verbs	154				179	换	False					True	True
+532	26_verbs	154				186	望	False					True	True
+533	26_verbs	154				194	下山	False	234				True	True
+534	26_verbs	155				201	用力撑	False					True	True
+535	26_verbs	155				220	、锄	False					True	True
+536	26_verbs	155				231	错	False					True	True
+537	26_verbs	155				252	夹住	False					True	True
+538	26_verbs	156				264	选中	False					True	True
+539	26_verbs	156				273	议论	False				M069938	True	True
+540	26_verbs	156				274	跃	False					True	True
+541	26_verbs	156				302	屠	False					True	True
+542	26_verbs	157				305	跟	False					True	True
+543	26_verbs	157				317	出	False	185				True	True
+544	26_verbs	157				330	从	False					True	True
+545	26_verbs	157				348	开	False					True	True
+546	26_verbs	157				361	退	False					True	True
+547	26_verbs	158				406	葬	False			75		True	True
+548	26_verbs	158				430	祭	False	198				True	True
+549	26_verbs	158				431	扫	False					True	True
+550	26_verbs	158				437	抬凶死者	False				M069956	True	True
+551	26_verbs	158				450	闪烁	False					True	True
+552	26_verbs	159						False	194				True	True
+553	26_verbs	159						False	241				True	True
+554	26_verbs	159						False	275				True	True
+592	27_adjectives	168				73	宽	False	218				True	True
+593	27_adjectives	169				96	小	False	178				True	True
+594	27_adjectives	169				134	最	False	220				True	True
+595	27_adjectives	169				143	浓	False	217				True	True
+596	27_adjectives	169				154	宜	False	162				True	True
+597	27_adjectives	169				158	寿	False					True	True
+598	27_adjectives	170				256	瘦	False					True	True
+599	27_adjectives	170				290	兴；兴旺	False	161, 299				True	True
+600	27_adjectives	170				298	乖	False	177				True	True
+601	27_adjectives	170				306	绿	False	211				True	True
+602	27_adjectives	170				334	瞎眼	False	295				True	True
+603	27_adjectives	171				349	晕	False					True	True
+604	27_adjectives	171				364	长	False					True	True
+605	27_adjectives	171				388	潮	False					True	True
+606	27_adjectives	171				435	醉	False	230				True	True
+607	27_adjectives	172				443	滑	False					True	True
+609	28_adverbs	172				34	纷纷	False					True	True
+610	28_adverbs	172				69	慢	False	219				True	True
+612	29_time_direction_headings	173				117	堂扶	False				M069924	True	True
+613	29_time_direction_headings	173				200	占	False				M069931	True	True
+614	29_time_direction_headings	173				325	涌恒	False					True	True
+615	29_time_direction_headings	174				326	引腊	False					True	True
+635	29_time_direction_headings	180				12	半用	False					True	True
+636	29_time_direction_headings	180				22	辅苦	False					True	True
+637	29_time_direction_headings	180				23	傍堂	False	301				True	True
+638	29_time_direction_headings	181				28	白木	False					True	True
+639	29_time_direction_headings	181				57	墓木	False					True	True
+640	29_time_direction_headings	181				58	墓玄	False					True	True
+641	29_time_direction_headings	181				68	犯	False	201				True	True
+642	29_time_direction_headings	181				77	欢	False					True	True
+643	29_time_direction_headings	182				90	湾	False					True	True
+644	29_time_direction_headings	182				102	地转	False					True	True
+645	29_time_direction_headings	182				108	大皇	False					True	True
+646	29_time_direction_headings	182				109	歹耿	False					True	True
+647	29_time_direction_headings	182				112	歹瓦	False					True	True
+648	29_time_direction_headings	183				115	歹棒	False					True	True
+649	29_time_direction_headings	183				120	代牙	False					True	True
+650	29_time_direction_headings	183				131	退逃	False	192				True	True
+651	29_time_direction_headings	183				138	队别连	False					True	True
+652	29_time_direction_headings	184				139	都居	False					True	True
+653	29_time_direction_headings	184				141	斗	False					True	True
+654	29_time_direction_headings	184				182	腊血	False				M069923	True	True
+655	29_time_direction_headings	184				192	鲁封	False					True	True
+656	29_time_direction_headings	184				228	撒晒	False					True	True
+657	29_time_direction_headings	185				229	撒象	False					True	True
+658	29_time_direction_headings	185				232	梭项	False				M069922	True	True
+659	29_time_direction_headings	185				237	水伤	False					True	True
+660	29_time_direction_headings	185				259	九己	False					True	True
+661	29_time_direction_headings	185				261	九火	False					True	True
+662	29_time_direction_headings	186				267	举银	False					True	True
+663	29_time_direction_headings	186				269	金醒	False					True	True
+664	29_time_direction_headings	186				270	金果笔	False					True	True
+665	29_time_direction_headings	186				279	牛洼	False					True	True
+666	29_time_direction_headings	187				295	绝体	False					True	True
+667	29_time_direction_headings	187				329	空濛	False					True	True
+668	29_time_direction_headings	187				338	孤铎	False					True	True
+669	29_time_direction_headings	187				341	姑秀	False					True	True
+670	29_time_direction_headings	187				342	姑又	False				M069927	True	True
+671	29_time_direction_headings	188				355	俄居	False					True	True
+672	29_time_direction_headings	188				373	勾捏	False					True	True
+673	29_time_direction_headings	188				378	各木	False					True	True
+674	29_time_direction_headings	188				385	翻梯	False					True	True
+675	29_time_direction_headings	188				389	风溶	False					True	True
+676	29_time_direction_headings	189				390	阿挠	False					True	True
+677	29_time_direction_headings	189				411	虎兔	False					True	True
+678	29_time_direction_headings	189				421	排四引	False					True	True
+679	29_time_direction_headings	189				438	典地	False					True	True
+680	29_time_direction_headings	190				439	天嘴鸡	False				M069955	True	True
+681	29_time_direction_headings	190				440	天翻	False					True	True
+682	29_time_direction_headings	190				445	念友	False					True	True
+683	29_time_direction_headings	190				453	龙犬	False					True	True
+684	29_time_direction_headings	191				455	六顽	False					True	True
+685	29_time_direction_headings	191				457	六朵	False				M069933	True	True
+686	29_time_direction_headings	191				459	六连	False					True	True
+687	29_time_direction_headings	191				460	鲁骸	False					True	True
+688	29_time_direction_headings	191				463	则列	False					True	True
+689	29_time_direction_headings	192				198	忌打项圈	False				M069957	True	True
+692	29_time_direction_headings	192				195	吕墩	False					True	True
+693	29_time_direction_headings	193				327	引贯	False	293			M069925	True	True
+694	29_time_direction_headings	193				372	勾夹	False					True	True
+695	29_time_direction_headings	193				420	岜负	False					True	True
+696	29_time_direction_headings	193				442	天罡缺	False					True	True
+747	30_miscellaneous	206				32	规矩、体统	False	294				True	True
+748	30_miscellaneous	206				81	胡	False					True	True
+749	30_miscellaneous	207				89	柏枝叶	False					True	True
+750	30_miscellaneous	207				101	元始	False					True	True
+751	30_miscellaneous	207				105	石碑	False					True	True
+752	30_miscellaneous	207				140	殴打状	False				M069954	True	True
+753	30_miscellaneous	208				202	那	False					True	True
+754	30_miscellaneous	208				209	那种	False					True	True
+755	30_miscellaneous	208				227	撒家	False					True	True
+756	30_miscellaneous	208				253	财产	False					True	True
+757	30_miscellaneous	208				260	九架	False					True	True
+758	30_miscellaneous	209				277	银	False					True	True
+759	30_miscellaneous	209				294	千金	False	127				True	True
+760	30_miscellaneous	209				296	香	False					True	True
+761	30_miscellaneous	209				313	迹	False					True	True
+762	30_miscellaneous	210				319	位	False				M069885	True	True
+763	30_miscellaneous	210				350	天旋地转	False				M069947	True	True
+764	30_miscellaneous	210				405	根	False					True	True
+765	30_miscellaneous	210				433	的火把	False					True	True
+766	30_miscellaneous	211				456	六铎	False					True	True
+767	30_miscellaneous	211				462	力	False	213				True	True
+768	30_miscellaneous	211				466	伤；负伤	False					True	True
+769	30_miscellaneous	211						False	212			M069935	True	True
+770	30_miscellaneous	211						False	224, 227			M069866	True	True
+771	30_miscellaneous	212						False				M069958	True	False
+772	30_miscellaneous	212						False			80		True	True

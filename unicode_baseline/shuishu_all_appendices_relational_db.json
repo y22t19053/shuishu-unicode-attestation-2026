@@ -1,0 +1,8278 @@
+{
+  "summary_counts": {
+    "zjr_1980": 67,
+    "nishida_2001": 80,
+    "wsf_2007": 471,
+    "wzl_2011_glossary": 231,
+    "mojikyo_font": 145,
+    "core90_vector_templates": 90
+  },
+  "zjr_1980": [
+    {
+      "zjr_id": 1,
+      "han_gloss": "甲",
+      "english_gloss": "jia (1st heavenly stem)",
+      "ipa_reading": "ȶaːp⁷",
+      "pdam22_codepoint": "U+1B362"
+    },
+    {
+      "zjr_id": 2,
+      "han_gloss": "乙",
+      "english_gloss": "yi (2nd heavenly stem)",
+      "ipa_reading": "ʔjət⁷",
+      "pdam22_codepoint": "U+1B352"
+    },
+    {
+      "zjr_id": 3,
+      "han_gloss": "丙",
+      "english_gloss": "bing (3rd heavenly stem)",
+      "ipa_reading": "pjeŋ³",
+      "pdam22_codepoint": "U+1B301"
+    },
+    {
+      "zjr_id": 4,
+      "han_gloss": "丁",
+      "english_gloss": "ding (4th heavenly stem)",
+      "ipa_reading": "tjeŋ¹",
+      "pdam22_codepoint": "U+1B3C6"
+    },
+    {
+      "zjr_id": 5,
+      "han_gloss": "戊",
+      "english_gloss": "wu (5th heavenly stem)",
+      "ipa_reading": "mo⁶",
+      "pdam22_codepoint": "U+1B3E7"
+    },
+    {
+      "zjr_id": 6,
+      "han_gloss": "己",
+      "english_gloss": "ji (6th heavenly stem)",
+      "ipa_reading": "ȶi¹",
+      "pdam22_codepoint": "U+1B37D"
+    },
+    {
+      "zjr_id": 7,
+      "han_gloss": "庚",
+      "english_gloss": "geng (7th heavenly stem)",
+      "ipa_reading": "qeŋ¹",
+      "pdam22_codepoint": "U+1B450"
+    },
+    {
+      "zjr_id": 8,
+      "han_gloss": "辛",
+      "english_gloss": "xin (8th heavenly stem)",
+      "ipa_reading": "ɕin¹",
+      "pdam22_codepoint": "U+1B321"
+    },
+    {
+      "zjr_id": 9,
+      "han_gloss": "壬",
+      "english_gloss": "ren (9th heavenly stem)",
+      "ipa_reading": "ȵim²",
+      "pdam22_codepoint": "U+1B383"
+    },
+    {
+      "zjr_id": 10,
+      "han_gloss": "癸",
+      "english_gloss": "gui (10th heavenly stem)",
+      "ipa_reading": "ȶui⁵",
+      "pdam22_codepoint": "U+1B34B"
+    },
+    {
+      "zjr_id": 11,
+      "han_gloss": "子",
+      "english_gloss": "zi (1st earthly branch)",
+      "ipa_reading": "ɕi³",
+      "pdam22_codepoint": "U+1B3EB"
+    },
+    {
+      "zjr_id": 12,
+      "han_gloss": "丑",
+      "english_gloss": "chou (2nd earthly branch)",
+      "ipa_reading": "su³",
+      "pdam22_codepoint": "U+1B3EC"
+    },
+    {
+      "zjr_id": 13,
+      "han_gloss": "寅",
+      "english_gloss": "yin (3rd earthly branch)",
+      "ipa_reading": "ji²",
+      "pdam22_codepoint": "U+1B420"
+    },
+    {
+      "zjr_id": 14,
+      "han_gloss": "卯",
+      "english_gloss": "mao (4th earthly branch)",
+      "ipa_reading": "maːu⁴",
+      "pdam22_codepoint": "U+1B364"
+    },
+    {
+      "zjr_id": 15,
+      "han_gloss": "辰",
+      "english_gloss": "chen (5th earthly branch)",
+      "ipa_reading": "sən²",
+      "pdam22_codepoint": "U+1B44C"
+    },
+    {
+      "zjr_id": 16,
+      "han_gloss": "巳",
+      "english_gloss": "si (6th earthly branch)",
+      "ipa_reading": "ɕi⁴",
+      "pdam22_codepoint": "U+1B3EA"
+    },
+    {
+      "zjr_id": 17,
+      "han_gloss": "午",
+      "english_gloss": "wu (7th earthly branch)",
+      "ipa_reading": "ŋo²",
+      "pdam22_codepoint": "U+1B3E2"
+    },
+    {
+      "zjr_id": 18,
+      "han_gloss": "未",
+      "english_gloss": "wei (8th earthly branch)",
+      "ipa_reading": "mi⁶",
+      "pdam22_codepoint": "U+1B44A"
+    },
+    {
+      "zjr_id": 19,
+      "han_gloss": "申",
+      "english_gloss": "shen (9th earthly branch)",
+      "ipa_reading": "sən¹",
+      "pdam22_codepoint": "U+1B3BA"
+    },
+    {
+      "zjr_id": 20,
+      "han_gloss": "酉",
+      "english_gloss": "you (10th earthly branch)",
+      "ipa_reading": "ju⁴",
+      "pdam22_codepoint": "U+1B308"
+    },
+    {
+      "zjr_id": 21,
+      "han_gloss": "戌",
+      "english_gloss": "xu (11th earthly branch)",
+      "ipa_reading": "hət⁷",
+      "pdam22_codepoint": "U+1B309"
+    },
+    {
+      "zjr_id": 22,
+      "han_gloss": "亥",
+      "english_gloss": "hai (12th earthly branch)",
+      "ipa_reading": "ʁaːi³",
+      "pdam22_codepoint": "U+1B336"
+    },
+    {
+      "zjr_id": 23,
+      "han_gloss": "金",
+      "english_gloss": "gold (5 elements)",
+      "ipa_reading": "ȶum¹",
+      "pdam22_codepoint": "U+1B414"
+    },
+    {
+      "zjr_id": 24,
+      "han_gloss": "木",
+      "english_gloss": "wood (5 elements)",
+      "ipa_reading": "mok⁸",
+      "pdam22_codepoint": "U+1B30C"
+    },
+    {
+      "zjr_id": 25,
+      "han_gloss": "水",
+      "english_gloss": "water (5 elements)",
+      "ipa_reading": "sui³",
+      "pdam22_codepoint": "U+1B384"
+    },
+    {
+      "zjr_id": 26,
+      "han_gloss": "火",
+      "english_gloss": "fire (5 elements)",
+      "ipa_reading": "fa³",
+      "pdam22_codepoint": "U+1B42B"
+    },
+    {
+      "zjr_id": 27,
+      "han_gloss": "年",
+      "english_gloss": "year",
+      "ipa_reading": "njen²",
+      "pdam22_codepoint": "U+1B330"
+    },
+    {
+      "zjr_id": 28,
+      "han_gloss": "月",
+      "english_gloss": "month",
+      "ipa_reading": "ŋwet⁸",
+      "pdam22_codepoint": "U+1B34C"
+    },
+    {
+      "zjr_id": 29,
+      "han_gloss": "日",
+      "english_gloss": "day",
+      "ipa_reading": "ȵit⁸",
+      "pdam22_codepoint": "U+1B3A2"
+    },
+    {
+      "zjr_id": 30,
+      "han_gloss": "时",
+      "english_gloss": "hour",
+      "ipa_reading": "si²",
+      "pdam22_codepoint": "U+1B3CF"
+    },
+    {
+      "zjr_id": 31,
+      "han_gloss": "春",
+      "english_gloss": "spring",
+      "ipa_reading": "sən¹",
+      "pdam22_codepoint": "U+1B404"
+    },
+    {
+      "zjr_id": 32,
+      "han_gloss": "夏",
+      "english_gloss": "summer",
+      "ipa_reading": "ja³",
+      "pdam22_codepoint": "U+1B3C8"
+    },
+    {
+      "zjr_id": 33,
+      "han_gloss": "秋",
+      "english_gloss": "autumn",
+      "ipa_reading": "ɕu¹",
+      "pdam22_codepoint": "U+1B426"
+    },
+    {
+      "zjr_id": 34,
+      "han_gloss": "冬",
+      "english_gloss": "winter",
+      "ipa_reading": "toŋ¹",
+      "pdam22_codepoint": "U+1B410"
+    },
+    {
+      "zjr_id": 35,
+      "han_gloss": "方",
+      "english_gloss": "direction",
+      "ipa_reading": "faːŋ¹",
+      "pdam22_codepoint": "U+1B34A"
+    },
+    {
+      "zjr_id": 36,
+      "han_gloss": "忌",
+      "english_gloss": "taboo",
+      "ipa_reading": "tsi⁶",
+      "pdam22_codepoint": "U+1B47A"
+    },
+    {
+      "zjr_id": 37,
+      "han_gloss": "吉",
+      "english_gloss": "auspicious",
+      "ipa_reading": "ȶit⁷",
+      "pdam22_codepoint": "U+1B3D3"
+    },
+    {
+      "zjr_id": 38,
+      "han_gloss": "凶",
+      "english_gloss": "inauspicious",
+      "ipa_reading": "ɕoŋ¹",
+      "pdam22_codepoint": "U+1B36E"
+    },
+    {
+      "zjr_id": 39,
+      "han_gloss": "正",
+      "english_gloss": "first (month)",
+      "ipa_reading": "tsjeŋ¹",
+      "pdam22_codepoint": "U+1B443"
+    },
+    {
+      "zjr_id": 40,
+      "han_gloss": "二",
+      "english_gloss": "two",
+      "ipa_reading": "ȵi⁶",
+      "pdam22_codepoint": "U+1B31A"
+    },
+    {
+      "zjr_id": 41,
+      "han_gloss": "三",
+      "english_gloss": "three",
+      "ipa_reading": "haːm¹",
+      "pdam22_codepoint": "U+1B31D"
+    },
+    {
+      "zjr_id": 42,
+      "han_gloss": "四",
+      "english_gloss": "four",
+      "ipa_reading": "ɕi⁵",
+      "pdam22_codepoint": "U+1B49F"
+    },
+    {
+      "zjr_id": 43,
+      "han_gloss": "五",
+      "english_gloss": "five",
+      "ipa_reading": "ŋo⁴",
+      "pdam22_codepoint": "U+1B442"
+    },
+    {
+      "zjr_id": 44,
+      "han_gloss": "六",
+      "english_gloss": "six",
+      "ipa_reading": "ljok⁸",
+      "pdam22_codepoint": "U+1B41D"
+    },
+    {
+      "zjr_id": 45,
+      "han_gloss": "七",
+      "english_gloss": "seven",
+      "ipa_reading": "ɕət⁷",
+      "pdam22_codepoint": "U+1B3DD"
+    },
+    {
+      "zjr_id": 46,
+      "han_gloss": "八",
+      "english_gloss": "eight",
+      "ipa_reading": "paːt⁷",
+      "pdam22_codepoint": "U+1B429"
+    },
+    {
+      "zjr_id": 47,
+      "han_gloss": "九",
+      "english_gloss": "nine",
+      "ipa_reading": "ȶu³",
+      "pdam22_codepoint": "U+1B3E1"
+    },
+    {
+      "zjr_id": 48,
+      "han_gloss": "十",
+      "english_gloss": "ten",
+      "ipa_reading": "sup⁸",
+      "pdam22_codepoint": "U+1B3DC"
+    },
+    {
+      "zjr_id": 49,
+      "han_gloss": "十一",
+      "english_gloss": "eleven",
+      "ipa_reading": "sup⁸ʔjət⁷",
+      "pdam22_codepoint": "U+1B3DE"
+    },
+    {
+      "zjr_id": 50,
+      "han_gloss": "十二",
+      "english_gloss": "twelve",
+      "ipa_reading": "sup⁸ȵi⁶",
+      "pdam22_codepoint": "U+1B3E4"
+    },
+    {
+      "zjr_id": 51,
+      "han_gloss": "鸟",
+      "english_gloss": "bird",
+      "ipa_reading": "nok⁸",
+      "pdam22_codepoint": ""
+    },
+    {
+      "zjr_id": 52,
+      "han_gloss": "燕",
+      "english_gloss": "swallow",
+      "ipa_reading": "in⁵",
+      "pdam22_codepoint": "U+1B4D7"
+    },
+    {
+      "zjr_id": 53,
+      "han_gloss": "虎",
+      "english_gloss": "tiger",
+      "ipa_reading": "ŋo⁴fu³",
+      "pdam22_codepoint": "U+1B387"
+    },
+    {
+      "zjr_id": 54,
+      "han_gloss": "棺",
+      "english_gloss": "coffin",
+      "ipa_reading": "haːi²",
+      "pdam22_codepoint": "U+1B4AB"
+    },
+    {
+      "zjr_id": 55,
+      "han_gloss": "鬼",
+      "english_gloss": "ghost",
+      "ipa_reading": "ȶui³",
+      "pdam22_codepoint": "U+1B4B8"
+    },
+    {
+      "zjr_id": 56,
+      "han_gloss": "梯",
+      "english_gloss": "ladder",
+      "ipa_reading": "de³",
+      "pdam22_codepoint": "U+1B334"
+    },
+    {
+      "zjr_id": 57,
+      "han_gloss": "桌子",
+      "english_gloss": "table",
+      "ipa_reading": "ɕi³",
+      "pdam22_codepoint": "U+1B3F2"
+    },
+    {
+      "zjr_id": 58,
+      "han_gloss": "耙",
+      "english_gloss": "rake",
+      "ipa_reading": "pa²",
+      "pdam22_codepoint": "U+1B310"
+    },
+    {
+      "zjr_id": 59,
+      "han_gloss": "鱼",
+      "english_gloss": "fish",
+      "ipa_reading": "mom⁶",
+      "pdam22_codepoint": "U+1B4E0"
+    },
+    {
+      "zjr_id": 60,
+      "han_gloss": "螺",
+      "english_gloss": "snail",
+      "ipa_reading": "qhu¹",
+      "pdam22_codepoint": "U+1B3B9"
+    },
+    {
+      "zjr_id": 61,
+      "han_gloss": "贪",
+      "english_gloss": "greedy",
+      "ipa_reading": "thaːm¹",
+      "pdam22_codepoint": "U+1B3BD"
+    },
+    {
+      "zjr_id": 62,
+      "han_gloss": "横",
+      "english_gloss": "horizontal",
+      "ipa_reading": "fan²",
+      "pdam22_codepoint": "U+1B381"
+    },
+    {
+      "zjr_id": 63,
+      "han_gloss": "胡",
+      "english_gloss": "foreign",
+      "ipa_reading": "fu⁴",
+      "pdam22_codepoint": ""
+    },
+    {
+      "zjr_id": 64,
+      "han_gloss": "辅",
+      "english_gloss": "left assistant",
+      "ipa_reading": "po²",
+      "pdam22_codepoint": "U+1B4B3"
+    },
+    {
+      "zjr_id": 65,
+      "han_gloss": "破",
+      "english_gloss": "break",
+      "ipa_reading": "pha⁵",
+      "pdam22_codepoint": "U+1B4B0"
+    },
+    {
+      "zjr_id": 66,
+      "han_gloss": "弼",
+      "english_gloss": "right assistant",
+      "ipa_reading": "pit⁸",
+      "pdam22_codepoint": "U+1B418"
+    },
+    {
+      "zjr_id": 67,
+      "han_gloss": "官印",
+      "english_gloss": "official seal",
+      "ipa_reading": "kwaːn³in⁵",
+      "pdam22_codepoint": "U+1B469"
+    }
+  ],
+  "nishida_2001": [
+    {
+      "nishida_id": 1,
+      "meaning_bilingual": "二 two",
+      "ipa_reading": "ȵi⁶",
+      "pdam22_codepoint": "U+1B31A",
+      "wsf2007_id": 275
+    },
+    {
+      "nishida_id": 2,
+      "meaning_bilingual": "三 three",
+      "ipa_reading": "haːm¹",
+      "pdam22_codepoint": "U+1B31D",
+      "wsf2007_id": 400
+    },
+    {
+      "nishida_id": 3,
+      "meaning_bilingual": "四 four",
+      "ipa_reading": "ɕi⁵",
+      "pdam22_codepoint": "U+1B49F",
+      "wsf2007_id": 288
+    },
+    {
+      "nishida_id": 4,
+      "meaning_bilingual": "五 five",
+      "ipa_reading": "ŋo⁴",
+      "pdam22_codepoint": "U+1B442",
+      "wsf2007_id": 354
+    },
+    {
+      "nishida_id": 5,
+      "meaning_bilingual": "六 six",
+      "ipa_reading": "ljok⁸",
+      "pdam22_codepoint": "U+1B41D",
+      "wsf2007_id": 454
+    },
+    {
+      "nishida_id": 6,
+      "meaning_bilingual": "七 seven",
+      "ipa_reading": "ɕət⁷",
+      "pdam22_codepoint": "U+1B3DD",
+      "wsf2007_id": 291
+    },
+    {
+      "nishida_id": 7,
+      "meaning_bilingual": "八 eight",
+      "ipa_reading": "paːt⁷",
+      "pdam22_codepoint": "U+1B429",
+      "wsf2007_id": 13
+    },
+    {
+      "nishida_id": 8,
+      "meaning_bilingual": "九 nine",
+      "ipa_reading": "ȶu³",
+      "pdam22_codepoint": "U+1B3E1",
+      "wsf2007_id": 258
+    },
+    {
+      "nishida_id": 9,
+      "meaning_bilingual": "十 ten",
+      "ipa_reading": "sup⁸",
+      "pdam22_codepoint": "U+1B3DC",
+      "wsf2007_id": 239
+    },
+    {
+      "nishida_id": 10,
+      "meaning_bilingual": "十一 eleven",
+      "ipa_reading": "sup⁸ʔjət⁷",
+      "pdam22_codepoint": "U+1B3DE",
+      "wsf2007_id": 241
+    },
+    {
+      "nishida_id": 11,
+      "meaning_bilingual": "十二 twelve",
+      "ipa_reading": "sup⁸ȵi⁶",
+      "pdam22_codepoint": "U+1B3E4",
+      "wsf2007_id": 240
+    },
+    {
+      "nishida_id": 12,
+      "meaning_bilingual": "甲 jia",
+      "ipa_reading": "ȶaːp⁷",
+      "pdam22_codepoint": "U+1B362",
+      "wsf2007_id": 255
+    },
+    {
+      "nishida_id": 13,
+      "meaning_bilingual": "乙 yi",
+      "ipa_reading": "ʔjət⁷",
+      "pdam22_codepoint": "U+1B352",
+      "wsf2007_id": 322
+    },
+    {
+      "nishida_id": 14,
+      "meaning_bilingual": "丙 bing",
+      "ipa_reading": "pjeŋ³",
+      "pdam22_codepoint": "U+1B301",
+      "wsf2007_id": 418
+    },
+    {
+      "nishida_id": 15,
+      "meaning_bilingual": "丁 ding",
+      "ipa_reading": "tjeŋ¹",
+      "pdam22_codepoint": "U+1B3C6",
+      "wsf2007_id": 432
+    },
+    {
+      "nishida_id": 16,
+      "meaning_bilingual": "戊 wu",
+      "ipa_reading": "mo⁶",
+      "pdam22_codepoint": "U+1B3E7",
+      "wsf2007_id": 56
+    },
+    {
+      "nishida_id": 17,
+      "meaning_bilingual": "己 ji",
+      "ipa_reading": "ȶi¹",
+      "pdam22_codepoint": "U+1B37D",
+      "wsf2007_id": 248
+    },
+    {
+      "nishida_id": 18,
+      "meaning_bilingual": "庚 geng",
+      "ipa_reading": "qeŋ¹",
+      "pdam22_codepoint": "U+1B450",
+      "wsf2007_id": 365
+    },
+    {
+      "nishida_id": 19,
+      "meaning_bilingual": "辛 xin",
+      "ipa_reading": "ɕin¹",
+      "pdam22_codepoint": "U+1B321",
+      "wsf2007_id": 309
+    },
+    {
+      "nishida_id": 20,
+      "meaning_bilingual": "壬 ren",
+      "ipa_reading": "ȵim²",
+      "pdam22_codepoint": "U+1B383",
+      "wsf2007_id": 281
+    },
+    {
+      "nishida_id": 21,
+      "meaning_bilingual": "癸 gui",
+      "ipa_reading": "ȶui⁵",
+      "pdam22_codepoint": "U+1B34B",
+      "wsf2007_id": 266
+    },
+    {
+      "nishida_id": 22,
+      "meaning_bilingual": "子 zi",
+      "ipa_reading": "ɕi³",
+      "pdam22_codepoint": "U+1B3EB",
+      "wsf2007_id": 235
+    },
+    {
+      "nishida_id": 23,
+      "meaning_bilingual": "丑 chou",
+      "ipa_reading": "su³",
+      "pdam22_codepoint": "U+1B3EC",
+      "wsf2007_id": 234
+    },
+    {
+      "nishida_id": 24,
+      "meaning_bilingual": "寅 yin",
+      "ipa_reading": "ji²",
+      "pdam22_codepoint": "U+1B420",
+      "wsf2007_id": 208
+    },
+    {
+      "nishida_id": 25,
+      "meaning_bilingual": "卯 mao",
+      "ipa_reading": "maːu⁴",
+      "pdam22_codepoint": "U+1B364",
+      "wsf2007_id": 51
+    },
+    {
+      "nishida_id": 26,
+      "meaning_bilingual": "辰 chen",
+      "ipa_reading": "sən²",
+      "pdam22_codepoint": "U+1B44C",
+      "wsf2007_id": 244
+    },
+    {
+      "nishida_id": 27,
+      "meaning_bilingual": "巳 si",
+      "ipa_reading": "ɕi⁴",
+      "pdam22_codepoint": "U+1B3EA",
+      "wsf2007_id": 287
+    },
+    {
+      "nishida_id": 28,
+      "meaning_bilingual": "午 wu",
+      "ipa_reading": "ŋo²",
+      "pdam22_codepoint": "U+1B3E2",
+      "wsf2007_id": 47
+    },
+    {
+      "nishida_id": 29,
+      "meaning_bilingual": "未 wei",
+      "ipa_reading": "mi⁶",
+      "pdam22_codepoint": "U+1B44A",
+      "wsf2007_id": 44
+    },
+    {
+      "nishida_id": 30,
+      "meaning_bilingual": "申 shen",
+      "ipa_reading": "sən¹",
+      "pdam22_codepoint": "U+1B3BA",
+      "wsf2007_id": 242
+    },
+    {
+      "nishida_id": 31,
+      "meaning_bilingual": "酉 you",
+      "ipa_reading": "ju⁴",
+      "pdam22_codepoint": "U+1B308",
+      "wsf2007_id": 249
+    },
+    {
+      "nishida_id": 32,
+      "meaning_bilingual": "戌 xu",
+      "ipa_reading": "hət⁷",
+      "pdam22_codepoint": "U+1B309",
+      "wsf2007_id": 41
+    },
+    {
+      "nishida_id": 33,
+      "meaning_bilingual": "亥 hai",
+      "ipa_reading": "ʁaːi³",
+      "pdam22_codepoint": "U+1B336",
+      "wsf2007_id": 210
+    },
+    {
+      "nishida_id": 34,
+      "meaning_bilingual": "金 gold",
+      "ipa_reading": "ȶum¹",
+      "pdam22_codepoint": "U+1B414",
+      "wsf2007_id": 268
+    },
+    {
+      "nishida_id": 35,
+      "meaning_bilingual": "木 wood",
+      "ipa_reading": "mok⁸",
+      "pdam22_codepoint": "U+1B30C",
+      "wsf2007_id": 48
+    },
+    {
+      "nishida_id": 36,
+      "meaning_bilingual": "水 water",
+      "ipa_reading": "sui³",
+      "pdam22_codepoint": "U+1B384",
+      "wsf2007_id": 167
+    },
+    {
+      "nishida_id": 37,
+      "meaning_bilingual": "火 fire",
+      "ipa_reading": "fa³",
+      "pdam22_codepoint": "U+1B42B",
+      "wsf2007_id": 66
+    },
+    {
+      "nishida_id": 38,
+      "meaning_bilingual": "土 earth",
+      "ipa_reading": "hum⁵",
+      "pdam22_codepoint": "U+1B306",
+      "wsf2007_id": 98
+    },
+    {
+      "nishida_id": 39,
+      "meaning_bilingual": "春 spring",
+      "ipa_reading": "sən¹",
+      "pdam22_codepoint": "U+1B404",
+      "wsf2007_id": 243
+    },
+    {
+      "nishida_id": 40,
+      "meaning_bilingual": "夏 summer",
+      "ipa_reading": "ja³",
+      "pdam22_codepoint": "U+1B3C8",
+      "wsf2007_id": 315
+    },
+    {
+      "nishida_id": 41,
+      "meaning_bilingual": "秋 autumn",
+      "ipa_reading": "ɕu¹",
+      "pdam22_codepoint": "U+1B426",
+      "wsf2007_id": 307
+    },
+    {
+      "nishida_id": 42,
+      "meaning_bilingual": "冬 winter",
+      "ipa_reading": "toŋ¹",
+      "pdam22_codepoint": "U+1B410",
+      "wsf2007_id": 135
+    },
+    {
+      "nishida_id": 43,
+      "meaning_bilingual": "东 east",
+      "ipa_reading": "tuŋ³",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 135
+    },
+    {
+      "nishida_id": 44,
+      "meaning_bilingual": "南 south",
+      "ipa_reading": "naːn⁴",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 165
+    },
+    {
+      "nishida_id": 45,
+      "meaning_bilingual": "西 west",
+      "ipa_reading": "si³",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 219
+    },
+    {
+      "nishida_id": 46,
+      "meaning_bilingual": "北 north",
+      "ipa_reading": "pə²",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 17
+    },
+    {
+      "nishida_id": 47,
+      "meaning_bilingual": "人 person",
+      "ipa_reading": "zən¹",
+      "pdam22_codepoint": "U+1B4B9",
+      "wsf2007_id": 246
+    },
+    {
+      "nishida_id": 48,
+      "meaning_bilingual": "鶏 rooster",
+      "ipa_reading": "qaːi⁵",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 368
+    },
+    {
+      "nishida_id": 49,
+      "meaning_bilingual": "犬 dog",
+      "ipa_reading": "m̥ a¹",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 40
+    },
+    {
+      "nishida_id": 50,
+      "meaning_bilingual": "水牛 water buffalo",
+      "ipa_reading": "kui²",
+      "pdam22_codepoint": "U+1B4C7",
+      "wsf2007_id": 345
+    },
+    {
+      "nishida_id": 51,
+      "meaning_bilingual": "豚 pig",
+      "ipa_reading": "m̥ u⁵",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 43
+    },
+    {
+      "nishida_id": 52,
+      "meaning_bilingual": "燕 swallow",
+      "ipa_reading": "in⁵",
+      "pdam22_codepoint": "U+1B4D7",
+      "wsf2007_id": 446
+    },
+    {
+      "nishida_id": 53,
+      "meaning_bilingual": "龍 dragon",
+      "ipa_reading": "ka¹",
+      "pdam22_codepoint": "U+1B360",
+      "wsf2007_id": 297
+    },
+    {
+      "nishida_id": 54,
+      "meaning_bilingual": "蛇 snake",
+      "ipa_reading": "hui²",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 412
+    },
+    {
+      "nishida_id": 55,
+      "meaning_bilingual": "みみず worm",
+      "ipa_reading": "han⁴",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 408
+    },
+    {
+      "nishida_id": 56,
+      "meaning_bilingual": "魚 fish",
+      "ipa_reading": "mom⁶",
+      "pdam22_codepoint": "U+1B4E0",
+      "wsf2007_id": 54
+    },
+    {
+      "nishida_id": 57,
+      "meaning_bilingual": "穀物倉 granary",
+      "ipa_reading": "lok⁷",
+      "pdam22_codepoint": "U+1B47D",
+      "wsf2007_id": 190
+    },
+    {
+      "nishida_id": 58,
+      "meaning_bilingual": "梯子 ladder",
+      "ipa_reading": "de³",
+      "pdam22_codepoint": "U+1B334",
+      "wsf2007_id": 152
+    },
+    {
+      "nishida_id": 59,
+      "meaning_bilingual": "傘 parasol",
+      "ipa_reading": "tjum¹",
+      "pdam22_codepoint": "U+1B33C",
+      "wsf2007_id": 436
+    },
+    {
+      "nishida_id": 60,
+      "meaning_bilingual": "鎌 sickle",
+      "ipa_reading": "ljem⁴",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 451
+    },
+    {
+      "nishida_id": 61,
+      "meaning_bilingual": "耙 rake",
+      "ipa_reading": "pa²",
+      "pdam22_codepoint": "U+1B310",
+      "wsf2007_id": 5
+    },
+    {
+      "nishida_id": 62,
+      "meaning_bilingual": "泣く to cry",
+      "ipa_reading": "ȵe³",
+      "pdam22_codepoint": "U+1B47F",
+      "wsf2007_id": 358
+    },
+    {
+      "nishida_id": 63,
+      "meaning_bilingual": "祖 ancestor",
+      "ipa_reading": "qoŋ⁵",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 380
+    },
+    {
+      "nishida_id": 64,
+      "meaning_bilingual": "父 father",
+      "ipa_reading": "pu⁴",
+      "pdam22_codepoint": "U+1B40C",
+      "wsf2007_id": 25
+    },
+    {
+      "nishida_id": 65,
+      "meaning_bilingual": "子供 child",
+      "ipa_reading": "laːk⁸",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 181
+    },
+    {
+      "nishida_id": 66,
+      "meaning_bilingual": "孫 grandchild",
+      "ipa_reading": "haːn¹",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 402
+    },
+    {
+      "nishida_id": 67,
+      "meaning_bilingual": "女の子 girl",
+      "ipa_reading": "laːk⁸bjaːk⁷",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 61
+    },
+    {
+      "nishida_id": 68,
+      "meaning_bilingual": "水 water",
+      "ipa_reading": "nam³",
+      "pdam22_codepoint": "U+1B384",
+      "wsf2007_id": 167
+    },
+    {
+      "nishida_id": 69,
+      "meaning_bilingual": "火 fire",
+      "ipa_reading": "fa³",
+      "pdam22_codepoint": "U+1B42B",
+      "wsf2007_id": 66
+    },
+    {
+      "nishida_id": 70,
+      "meaning_bilingual": "河 river",
+      "ipa_reading": "ʔnja¹",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 447
+    },
+    {
+      "nishida_id": 71,
+      "meaning_bilingual": "井戸 well (water)",
+      "ipa_reading": "bən⁵",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 39
+    },
+    {
+      "nishida_id": 72,
+      "meaning_bilingual": "泉 spring (water)",
+      "ipa_reading": "kao",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 213
+    },
+    {
+      "nishida_id": 73,
+      "meaning_bilingual": "歩く to walk",
+      "ipa_reading": "saːm³",
+      "pdam22_codepoint": "U+1B423",
+      "wsf2007_id": 224
+    },
+    {
+      "nishida_id": 74,
+      "meaning_bilingual": "雨神 rain god",
+      "ipa_reading": "xià",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 467
+    },
+    {
+      "nishida_id": 75,
+      "meaning_bilingual": "埋葬する to bury",
+      "ipa_reading": "haːŋ⁵",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 406
+    },
+    {
+      "nishida_id": 76,
+      "meaning_bilingual": "person inverted or rotated = dead person turned into a ghost",
+      "ipa_reading": "maːŋ",
+      "pdam22_codepoint": "U+1B4B7",
+      "wsf2007_id": 204
+    },
+    {
+      "nishida_id": 77,
+      "meaning_bilingual": "姑母 aunt",
+      "ipa_reading": "pa³ (father's elder sister); ni⁴ti³ (father's younger sister)",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 6
+    },
+    {
+      "nishida_id": 78,
+      "meaning_bilingual": "棺 coffin",
+      "ipa_reading": "haːi²",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 49
+    },
+    {
+      "nishida_id": 79,
+      "meaning_bilingual": "穀物 grain",
+      "ipa_reading": "au⁴tik⁷",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 392
+    },
+    {
+      "nishida_id": 80,
+      "meaning_bilingual": "牛は囲いにあふれる cows filling the enclosure",
+      "ipa_reading": "kui²tik⁷ɣuŋ⁶",
+      "pdam22_codepoint": "",
+      "wsf2007_id": null
+    }
+  ],
+  "wsf_2007": [
+    {
+      "wsf_id": 1,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pit³²",
+      "meaning_zh_en": "弼星 Right Assistant Star (invisible 9th star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B418"
+    },
+    {
+      "wsf_id": 2,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pit³², qeu³³, taːi⁵²",
+      "meaning_zh_en": "盘 to move around, to follow",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 3,
+      "variant_glyph_count": 0,
+      "ipa_readings": "peu³⁵",
+      "meaning_zh_en": "豹 leopard",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 4,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pek³⁵",
+      "meaning_zh_en": "百 hundred",
+      "pdam22_codepoint": "U+1B3CC"
+    },
+    {
+      "wsf_id": 5,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pa³¹",
+      "meaning_zh_en": "耙 to rake",
+      "pdam22_codepoint": "U+1B310"
+    },
+    {
+      "wsf_id": 6,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pa³³, ni⁵² ti³³",
+      "meaning_zh_en": "姑 aunt (father's sister)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 7,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːi¹³",
+      "meaning_zh_en": "去 to go to",
+      "pdam22_codepoint": "U+1B411"
+    },
+    {
+      "wsf_id": 8,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːi¹³, taŋ¹³",
+      "meaning_zh_en": "进 to enter",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 9,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːi¹³",
+      "meaning_zh_en": "逝 to die (of adults)",
+      "pdam22_codepoint": "U+1B3EF"
+    },
+    {
+      "wsf_id": 10,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːi³⁵",
+      "meaning_zh_en": "败 to decline (of a family's fortunes)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 11,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːn³⁵, ȶot³²",
+      "meaning_zh_en": "半 half",
+      "pdam22_codepoint": "U+1B33B"
+    },
+    {
+      "wsf_id": 12,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːn³⁵ joŋ⁵⁵",
+      "meaning_zh_en": "半用 Banyong [\"half use\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 13,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːt³⁵",
+      "meaning_zh_en": "八 eight",
+      "pdam22_codepoint": "U+1B429"
+    },
+    {
+      "wsf_id": 14,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːt³⁵ pjən³¹",
+      "meaning_zh_en": "八平 Baping [\"eight level\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B4A4"
+    },
+    {
+      "wsf_id": 15,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːt³⁵ sup³² ȵan³¹",
+      "meaning_zh_en": "八本宫 Babengong (a year that is auspicious for people born in a certain year)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 16,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːk³⁵",
+      "meaning_zh_en": "嘴、口、口才、把 mouth; eloquence; measure word for knives and scissors",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 17,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paːk⁴²",
+      "meaning_zh_en": "北 north",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 18,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pan³⁵, tson³⁵",
+      "meaning_zh_en": "转 to rotate, to change directions",
+      "pdam22_codepoint": "U+1B392"
+    },
+    {
+      "wsf_id": 19,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paŋ, taːu³⁵; sam³⁵",
+      "meaning_zh_en": "倒；被杀死 to fall down, to collapse (of a building); to be killed",
+      "pdam22_codepoint": "U+1B3F4"
+    },
+    {
+      "wsf_id": 20,
+      "variant_glyph_count": 0,
+      "ipa_readings": "paŋ¹³ tha¹³",
+      "meaning_zh_en": "凶事 inauspicious event (loss or damage to people or property)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 21,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pu³¹",
+      "meaning_zh_en": "辅星 Left Assistant Star (invisible 8th star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B4B3"
+    },
+    {
+      "wsf_id": 22,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pu³¹ qam¹³",
+      "meaning_zh_en": "辅苦 Fuku [\"aiding bitterness\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 23,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pu³¹ taŋ³¹",
+      "meaning_zh_en": "傍堂 Bangtang [\"close to the hall\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 24,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pu³³",
+      "meaning_zh_en": "补 to mend, to repair, to supplement",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 25,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pu⁵²",
+      "meaning_zh_en": "父 father",
+      "pdam22_codepoint": "U+1B40C"
+    },
+    {
+      "wsf_id": 26,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pu⁵² ti³³",
+      "meaning_zh_en": "叔 uncle (father's younger brother)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 27,
+      "variant_glyph_count": 0,
+      "ipa_readings": "poŋ⁵², taːŋ³¹",
+      "meaning_zh_en": "塘、堂 pond; measure word for songs",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 28,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pə³¹ mu³¹",
+      "meaning_zh_en": "白木 Baimu [\"white tree\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 29,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pən⁵², ȶup³², ʔnam³⁵",
+      "meaning_zh_en": "和 to follow, to join together",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 30,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pha³⁵, tai¹³",
+      "meaning_zh_en": "死 to die (of children or livestock) or to suffer loss (to household property)",
+      "pdam22_codepoint": "U+1B402"
+    },
+    {
+      "wsf_id": 31,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pha³⁵, pha³⁵ ȶən¹³",
+      "meaning_zh_en": "破军星 Army Destroyer Star (7th star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B4B0"
+    },
+    {
+      "wsf_id": 32,
+      "variant_glyph_count": 0,
+      "ipa_readings": "phaːt³⁵; ke³³",
+      "meaning_zh_en": "队伍；队伍、规矩、体统 contingent (of troops); rule; decorum",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 33,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pho³⁵ haːn³⁵",
+      "meaning_zh_en": "破散 Posan [\"broken and dispersed\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B42E"
+    },
+    {
+      "wsf_id": 34,
+      "variant_glyph_count": 0,
+      "ipa_readings": "phən³⁵ phən³⁵",
+      "meaning_zh_en": "纷纷 one after another, in succession",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 35,
+      "variant_glyph_count": 0,
+      "ipa_readings": "phət⁵⁵",
+      "meaning_zh_en": "跨 to stride",
+      "pdam22_codepoint": "U+1B379"
+    },
+    {
+      "wsf_id": 36,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mbe¹³; nien³¹; hap⁵⁵ si³¹",
+      "meaning_zh_en": "年、时期；时期；周岁、周 期 year; time; year of age; period",
+      "pdam22_codepoint": "U+1B330"
+    },
+    {
+      "wsf_id": 37,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mbaːn¹³",
+      "meaning_zh_en": "男 male",
+      "pdam22_codepoint": "U+1B470"
+    },
+    {
+      "wsf_id": 38,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔbən¹³, thjən¹³",
+      "meaning_zh_en": "天 sky",
+      "pdam22_codepoint": "U+1B448"
+    },
+    {
+      "wsf_id": 39,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔbən³⁵",
+      "meaning_zh_en": "井、脶穴 well (for water); whorl (on fingerprint); hole (for burial)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 40,
+      "variant_glyph_count": 0,
+      "ipa_readings": "m̥ a¹³, ȶhon³³",
+      "meaning_zh_en": "犬、狗、光临、戌 dog; to visit; xu (11th earthly branch)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 41,
+      "variant_glyph_count": 0,
+      "ipa_readings": "m̥ a¹³, ȶen³¹, ȶhon³³, qau³³, hət⁵⁵",
+      "meaning_zh_en": "戌 xu (11th earthly branch)",
+      "pdam22_codepoint": "U+1B309"
+    },
+    {
+      "wsf_id": 42,
+      "variant_glyph_count": 0,
+      "ipa_readings": "m̥ ai³⁵; naːi⁵⁵",
+      "meaning_zh_en": "今；现在、这 now; this",
+      "pdam22_codepoint": "U+1B495"
+    },
+    {
+      "wsf_id": 43,
+      "variant_glyph_count": 0,
+      "ipa_readings": "m̥ u³⁵",
+      "meaning_zh_en": "豕、猪 pig",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 44,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mi⁵⁵, fən¹³, jaːŋ³¹",
+      "meaning_zh_en": "未 wei (8th earthly branch)",
+      "pdam22_codepoint": "U+1B44A"
+    },
+    {
+      "wsf_id": 45,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mit³²",
+      "meaning_zh_en": "刀、杀 knife; to kill",
+      "pdam22_codepoint": "U+1B397"
+    },
+    {
+      "wsf_id": 46,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ma⁵²",
+      "meaning_zh_en": "马、午 horse; wu (7th earthly branch)",
+      "pdam22_codepoint": "U+1B4CA"
+    },
+    {
+      "wsf_id": 47,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ma⁵², ŋo³¹, li³¹",
+      "meaning_zh_en": "午 wu (7th earthly branch)",
+      "pdam22_codepoint": "U+1B3E2"
+    },
+    {
+      "wsf_id": 48,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mai⁵²; mok³²",
+      "meaning_zh_en": "木、棺材；木 wood (5 elements); tree; coffin",
+      "pdam22_codepoint": "U+1B30C"
+    },
+    {
+      "wsf_id": 49,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mai⁵², haːi³¹, pən³¹",
+      "meaning_zh_en": "棺 coffin (also indicates a dead person)",
+      "pdam22_codepoint": "U+1B4AB"
+    },
+    {
+      "wsf_id": 50,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mai⁵² tit⁵⁵",
+      "meaning_zh_en": "帚 broom, to sweep",
+      "pdam22_codepoint": "U+1B43F"
+    },
+    {
+      "wsf_id": 51,
+      "variant_glyph_count": 0,
+      "ipa_readings": "maːu⁵², thu³⁵, tsan³⁵",
+      "meaning_zh_en": "卯 mao (4th earthly branch)",
+      "pdam22_codepoint": "U+1B364"
+    },
+    {
+      "wsf_id": 52,
+      "variant_glyph_count": 0,
+      "ipa_readings": "maːŋ¹³",
+      "meaning_zh_en": "神 spirit, god",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 53,
+      "variant_glyph_count": 0,
+      "ipa_readings": "maŋ⁵²",
+      "meaning_zh_en": "喜欢 to like",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 54,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mom⁵⁵",
+      "meaning_zh_en": "鱼 fish",
+      "pdam22_codepoint": "U+1B4E0"
+    },
+    {
+      "wsf_id": 55,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mon⁵⁵",
+      "meaning_zh_en": "猴、申 monkey; shen (9th earthly branch)",
+      "pdam22_codepoint": "U+1B4CB"
+    },
+    {
+      "wsf_id": 56,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mu⁵⁵",
+      "meaning_zh_en": "戊 wu (5th heavenly stem)",
+      "pdam22_codepoint": "U+1B3E7"
+    },
+    {
+      "wsf_id": 57,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mu⁵⁵ mot³²",
+      "meaning_zh_en": "墓木 Mumu [\"tomb tree\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 58,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mu⁵⁵ ɕek³²",
+      "meaning_zh_en": "墓玄 Muxuan [\"tomb darkness\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 59,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mum⁵²",
+      "meaning_zh_en": "虎、寅 tiger; yin (3rd earthly branch)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 60,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mən³¹, to¹³",
+      "meaning_zh_en": "门 door",
+      "pdam22_codepoint": "U+1B4A8"
+    },
+    {
+      "wsf_id": 61,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fe³¹",
+      "meaning_zh_en": "姐 elder sister",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 62,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fe³¹",
+      "meaning_zh_en": "嫂 sister-in-law",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 63,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fa¹³",
+      "meaning_zh_en": "右 right",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 64,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fa³³",
+      "meaning_zh_en": "云 cloud",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 65,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fa³³, fon³⁵",
+      "meaning_zh_en": "计 to plan, to ponder, to study",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 66,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fa³³, vi¹³",
+      "meaning_zh_en": "火 fire (5 elements)",
+      "pdam22_codepoint": "U+1B42B"
+    },
+    {
+      "wsf_id": 67,
+      "variant_glyph_count": 0,
+      "ipa_readings": "faːi⁵²",
+      "meaning_zh_en": "兄 elder brother",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 68,
+      "variant_glyph_count": 0,
+      "ipa_readings": "faːm⁵²",
+      "meaning_zh_en": "犯 Fan [\"violate\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 69,
+      "variant_glyph_count": 0,
+      "ipa_readings": "faːn¹³, tən⁵⁵",
+      "meaning_zh_en": "慢 slow",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 70,
+      "variant_glyph_count": 0,
+      "ipa_readings": "faːn⁵⁵",
+      "meaning_zh_en": "万 te thousand",
+      "pdam22_codepoint": "U+1B393"
+    },
+    {
+      "wsf_id": 71,
+      "variant_glyph_count": 0,
+      "ipa_readings": "faːn⁵⁵",
+      "meaning_zh_en": "线 thread",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 72,
+      "variant_glyph_count": 0,
+      "ipa_readings": "faːŋ¹³",
+      "meaning_zh_en": "方 direction",
+      "pdam22_codepoint": "U+1B34A"
+    },
+    {
+      "wsf_id": 73,
+      "variant_glyph_count": 0,
+      "ipa_readings": "faːŋ³³",
+      "meaning_zh_en": "宽 wide",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 74,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fan³¹, huŋ¹³",
+      "meaning_zh_en": "话、箴言、规劝 to talk; admonition; to admonish",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 75,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fan³¹",
+      "meaning_zh_en": "说、解释、介绍 to speak; to explain; to introduce",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 76,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fan³¹, fan³¹ ȶhok³²",
+      "meaning_zh_en": "文曲星 Literary Tune Star (4th star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B381"
+    },
+    {
+      "wsf_id": 77,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fon³³",
+      "meaning_zh_en": "欢 Huan [\"merry\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 78,
+      "variant_glyph_count": 0,
+      "ipa_readings": "foŋ¹³",
+      "meaning_zh_en": "封、修建、禁闭 to seal; to repair; to forbid usage of",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 79,
+      "variant_glyph_count": 0,
+      "ipa_readings": "foŋ³¹",
+      "meaning_zh_en": "堆 pile, heap",
+      "pdam22_codepoint": "U+1B36F"
+    },
+    {
+      "wsf_id": 80,
+      "variant_glyph_count": 0,
+      "ipa_readings": "foŋ³¹",
+      "meaning_zh_en": "逢 to encounter, to encounter",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 81,
+      "variant_glyph_count": 0,
+      "ipa_readings": "foŋ⁵⁵",
+      "meaning_zh_en": "胡 at random",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 82,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fu⁵²",
+      "meaning_zh_en": "符 talisman",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 83,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fu⁵², fu⁵² ȶhok³²",
+      "meaning_zh_en": "武曲星 Martial Tune Star (6th star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B353"
+    },
+    {
+      "wsf_id": 84,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fən¹³",
+      "meaning_zh_en": "坤 kun (trigram for earth)",
+      "pdam22_codepoint": "U+1B343"
+    },
+    {
+      "wsf_id": 85,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fən¹³",
+      "meaning_zh_en": "雨 rain",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 86,
+      "variant_glyph_count": 0,
+      "ipa_readings": "va³¹",
+      "meaning_zh_en": "荒 to go to waste (of land)",
+      "pdam22_codepoint": "U+1B46C"
+    },
+    {
+      "wsf_id": 87,
+      "variant_glyph_count": 0,
+      "ipa_readings": "va³¹ ɣaːn³¹",
+      "meaning_zh_en": "空房 unoccupied house",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 88,
+      "variant_glyph_count": 0,
+      "ipa_readings": "va³⁵; tsən¹³",
+      "meaning_zh_en": "翅膀；羽 wings (of birds); feathers",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 89,
+      "variant_glyph_count": 0,
+      "ipa_readings": "va³⁵ miŋ³¹",
+      "meaning_zh_en": "柏枝叶 cypress leaves (metaphor for confusion)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 90,
+      "variant_glyph_count": 0,
+      "ipa_readings": "vaːn³³",
+      "meaning_zh_en": "湾 Wan [\"river bend\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 91,
+      "variant_glyph_count": 0,
+      "ipa_readings": "vaːŋ¹³",
+      "meaning_zh_en": "高 high, tall",
+      "pdam22_codepoint": "U+1B460"
+    },
+    {
+      "wsf_id": 92,
+      "variant_glyph_count": 0,
+      "ipa_readings": "vaːŋ⁵⁵; sjeŋ⁵⁵",
+      "meaning_zh_en": "旺；旺盛 long-lived; prosperous, flourishing",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 93,
+      "variant_glyph_count": 0,
+      "ipa_readings": "van¹³, ȵət³²; ʔda¹³ van¹³",
+      "meaning_zh_en": "日；太阳 day; sun",
+      "pdam22_codepoint": "U+1B3DB"
+    },
+    {
+      "wsf_id": 94,
+      "variant_glyph_count": 0,
+      "ipa_readings": "vət³²; vjən³⁵",
+      "meaning_zh_en": "甩；挥动、收藏 to brandish, to to toss; to collect, to store",
+      "pdam22_codepoint": "U+1B314"
+    },
+    {
+      "wsf_id": 95,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti³³, to³¹, laːu³³; jeŋ³³, ʔjət⁵⁵",
+      "meaning_zh_en": "一；第一 one; first",
+      "pdam22_codepoint": "U+1B300"
+    },
+    {
+      "wsf_id": 96,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti³³",
+      "meaning_zh_en": "小 little",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 97,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti³³ tou³¹ zən¹³",
+      "meaning_zh_en": "一群人 a crowd of people",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 98,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti⁵⁵, ndaːi³⁵",
+      "meaning_zh_en": "地、代；土地 land, ground; generation",
+      "pdam22_codepoint": "U+1B306"
+    },
+    {
+      "wsf_id": 99,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti⁵⁵",
+      "meaning_zh_en": "第 ordinal number prefix",
+      "pdam22_codepoint": "U+1B306"
+    },
+    {
+      "wsf_id": 100,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti⁵⁵ thu³³ lok³²",
+      "meaning_zh_en": "氐土貉 Earth racoon-dog of the Di mansion (3rd constellation)",
+      "pdam22_codepoint": "U+1B4D0"
+    },
+    {
+      "wsf_id": 101,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti⁵⁵ ʔjət⁵⁵",
+      "meaning_zh_en": "元始 original, first",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 102,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ti⁵⁵ tson³⁵",
+      "meaning_zh_en": "地转 Dizhuan [\"earth rotates\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 103,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tiu³¹; joŋ³³ jeŋ³³",
+      "meaning_zh_en": "跳跃；活跃 to jump; active",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 104,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tin¹³",
+      "meaning_zh_en": "足、脚、相遇 foot; to encounter",
+      "pdam22_codepoint": "U+1B3BF"
+    },
+    {
+      "wsf_id": 105,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tin³¹",
+      "meaning_zh_en": "石碑 stone stele",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 106,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tik³⁵",
+      "meaning_zh_en": "满 full, complete",
+      "pdam22_codepoint": "U+1B41F"
+    },
+    {
+      "wsf_id": 107,
+      "variant_glyph_count": 0,
+      "ipa_readings": "te³³; lui³⁵",
+      "meaning_zh_en": "下；下、出生 under, below; to be born",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 108,
+      "variant_glyph_count": 0,
+      "ipa_readings": "te³³ faːm⁵²",
+      "meaning_zh_en": "大皇 Dahuang [\"great emperor\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 109,
+      "variant_glyph_count": 0,
+      "ipa_readings": "te³³ kən³⁵",
+      "meaning_zh_en": "歹耿 Daigeng (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 110,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ta³⁵",
+      "meaning_zh_en": "中 middle",
+      "pdam22_codepoint": "U+1B3A4"
+    },
+    {
+      "wsf_id": 111,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ta³⁵ si³¹ maːu⁵²",
+      "meaning_zh_en": "正卯时 exactly the hour of the rabbit (6 a.m.)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 112,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ta⁵⁵ va⁵⁵",
+      "meaning_zh_en": "歹瓦 Daiwa (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 113,
+      "variant_glyph_count": 0,
+      "ipa_readings": "taːi³⁵, laːu⁵²",
+      "meaning_zh_en": "大 big",
+      "pdam22_codepoint": "U+1B303"
+    },
+    {
+      "wsf_id": 114,
+      "variant_glyph_count": 0,
+      "ipa_readings": "taːi⁵⁵ paːi⁵⁵",
+      "meaning_zh_en": "歹摆 Daibai (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B3FE"
+    },
+    {
+      "wsf_id": 115,
+      "variant_glyph_count": 0,
+      "ipa_readings": "taːi⁵⁵ paŋ¹³",
+      "meaning_zh_en": "歹棒 Daibang [\"great collapse\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 116,
+      "variant_glyph_count": 0,
+      "ipa_readings": "taːŋ³¹",
+      "meaning_zh_en": "糖、堂 sweet; hall",
+      "pdam22_codepoint": "U+1B3AF"
+    },
+    {
+      "wsf_id": 117,
+      "variant_glyph_count": 0,
+      "ipa_readings": "taːŋ³¹ fə⁵²",
+      "meaning_zh_en": "堂扶 Tangfu [\"hall support\"] (direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 118,
+      "variant_glyph_count": 0,
+      "ipa_readings": "taːŋ¹³; taːŋ³⁵",
+      "meaning_zh_en": "当；典押、除去、取走、清 洗 to pawn; to remove; to take away; to clean",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 119,
+      "variant_glyph_count": 0,
+      "ipa_readings": "taːp⁴²",
+      "meaning_zh_en": "踢、排挤 to kick; to push aside",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 120,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tai¹³ ja⁵²",
+      "meaning_zh_en": "代牙 Daiya (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 121,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tai³¹ pjaːi³¹",
+      "meaning_zh_en": "重丧 Chongsang [\"double funeral\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B4AC"
+    },
+    {
+      "wsf_id": 122,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tai³³, ʔniŋ³⁵, qau³⁵, tsjeu³⁵",
+      "meaning_zh_en": "看 to watch, to take care of, to give medical treatment",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 123,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tau³¹, qam⁵², ku³³",
+      "meaning_zh_en": "头 head",
+      "pdam22_codepoint": "U+1B461"
+    },
+    {
+      "wsf_id": 124,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tau³¹",
+      "meaning_zh_en": "众、群 crowd",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 125,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tam³¹",
+      "meaning_zh_en": "鼓 drum",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 126,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tam³³, ŋap³²",
+      "meaning_zh_en": "关、忍住、闭气 to shut (a door); to endure; to hold one's breath",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 127,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tam³⁵, jum¹³",
+      "meaning_zh_en": "阴 yin (of yin-yang); cloudy",
+      "pdam22_codepoint": "U+1B34F"
+    },
+    {
+      "wsf_id": 128,
+      "variant_glyph_count": 0,
+      "ipa_readings": "to¹³, kuŋ³¹",
+      "meaning_zh_en": "多 many",
+      "pdam22_codepoint": "U+1B3F6"
+    },
+    {
+      "wsf_id": 129,
+      "variant_glyph_count": 0,
+      "ipa_readings": "to¹³ faːŋ¹³",
+      "meaning_zh_en": "窗 window",
+      "pdam22_codepoint": "U+1B488"
+    },
+    {
+      "wsf_id": 130,
+      "variant_glyph_count": 0,
+      "ipa_readings": "to¹³ ɕiŋ¹³",
+      "meaning_zh_en": "寨门 village gate",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 131,
+      "variant_glyph_count": 0,
+      "ipa_readings": "toi³⁵ taːu³¹",
+      "meaning_zh_en": "退逃 Tuitao [\"run away\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 132,
+      "variant_glyph_count": 0,
+      "ipa_readings": "toi⁵⁵",
+      "meaning_zh_en": "兑、西 dui (trigram for lake); west",
+      "pdam22_codepoint": "U+1B30B"
+    },
+    {
+      "wsf_id": 133,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tom³⁵ haːu³³",
+      "meaning_zh_en": "滴酒 few drops of rice wine",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 134,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ton⁵², naŋ⁵⁵",
+      "meaning_zh_en": "最 most",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 135,
+      "variant_glyph_count": 0,
+      "ipa_readings": "toŋ¹³, n̥o¹³",
+      "meaning_zh_en": "冬 winter",
+      "pdam22_codepoint": "U+1B410"
+    },
+    {
+      "wsf_id": 136,
+      "variant_glyph_count": 0,
+      "ipa_readings": "toŋ¹³",
+      "meaning_zh_en": "东 east",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 137,
+      "variant_glyph_count": 0,
+      "ipa_readings": "toŋ⁵²; tuk³²; tshuk³²",
+      "meaning_zh_en": "促；驱使、催逼；挑拨、催 动 to urge on; to press someone; to incite; to urge",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 138,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tui⁵² pjek³² ljeŋ³¹",
+      "meaning_zh_en": "队别连 Duibielian (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 139,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tu³³ ȶui³³",
+      "meaning_zh_en": "都居 Duju (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 140,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tu³³ ʔnon³⁵ tau³¹",
+      "meaning_zh_en": "殴打状 mass fight",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 141,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tu⁵⁵",
+      "meaning_zh_en": "斗 Dou (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 142,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tui⁵²",
+      "meaning_zh_en": "碗 bowl",
+      "pdam22_codepoint": "U+1B3AE"
+    },
+    {
+      "wsf_id": 143,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tuŋ³⁵, ȵoŋ³¹",
+      "meaning_zh_en": "浓 thick, dense",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 144,
+      "variant_glyph_count": 0,
+      "ipa_readings": "thaːm¹³, thaːm¹³ laːŋ³⁵",
+      "meaning_zh_en": "贪狼星 Greedy Wolf Star (1st star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B3BD"
+    },
+    {
+      "wsf_id": 145,
+      "variant_glyph_count": 0,
+      "ipa_readings": "thu³³, hum³⁵",
+      "meaning_zh_en": "土；土壤 earth (5 elements); soil",
+      "pdam22_codepoint": "U+1B441"
+    },
+    {
+      "wsf_id": 146,
+      "variant_glyph_count": 0,
+      "ipa_readings": "thu³⁵ mok³² haːi³⁵",
+      "meaning_zh_en": "斗木蟹 Wood crab of the Dou mansion (8th constellation)",
+      "pdam22_codepoint": "U+1B4E3"
+    },
+    {
+      "wsf_id": 147,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nda¹³",
+      "meaning_zh_en": "眼、眼光 eyes; sight",
+      "pdam22_codepoint": "U+1B463"
+    },
+    {
+      "wsf_id": 148,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ndo¹³ qo⁵²",
+      "meaning_zh_en": "上吊 to hang oneself",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 149,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ndoŋ³⁵, ho³³",
+      "meaning_zh_en": "项圈 neck ornament",
+      "pdam22_codepoint": "U+1B433"
+    },
+    {
+      "wsf_id": 150,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ndut³⁵, ndju¹³",
+      "meaning_zh_en": "抽、长出 to pull out; to elongate",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 151,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ndən¹³",
+      "meaning_zh_en": "腰 waist",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 152,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔde³³",
+      "meaning_zh_en": "梯 ladder",
+      "pdam22_codepoint": "U+1B334"
+    },
+    {
+      "wsf_id": 153,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔdaːi¹³; ʔdaːu³³",
+      "meaning_zh_en": "好；适合、完成 good; appropriate; complete",
+      "pdam22_codepoint": "U+1B3AD"
+    },
+    {
+      "wsf_id": 154,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔdaːu³³",
+      "meaning_zh_en": "宜 appropriate",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 155,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔdai³³, fak⁵⁵",
+      "meaning_zh_en": "获得 to get, to obtain",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 156,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔdap⁵⁵, mjet³²",
+      "meaning_zh_en": "灭 Mie [\"extinguish\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B333"
+    },
+    {
+      "wsf_id": 157,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔdoŋ¹³",
+      "meaning_zh_en": "林 woods, forest",
+      "pdam22_codepoint": "U+1B322"
+    },
+    {
+      "wsf_id": 158,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔdu¹³",
+      "meaning_zh_en": "寿 long-lived; alive adjective",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 159,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔduk⁵⁵",
+      "meaning_zh_en": "衣 clothes",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 160,
+      "variant_glyph_count": 0,
+      "ipa_readings": "n̥a³³",
+      "meaning_zh_en": "弓 bow (for shooting arrows)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 161,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ni⁵²",
+      "meaning_zh_en": "母 mother",
+      "pdam22_codepoint": "U+1B365"
+    },
+    {
+      "wsf_id": 162,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ni⁵² ja⁵², ɕa³³",
+      "meaning_zh_en": "妇 wife",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 163,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ni⁵² fa³³ fu³³",
+      "meaning_zh_en": "尾火虎 Fire tiger of the Wei mansion (6th constellation)",
+      "pdam22_codepoint": "U+1B4D1"
+    },
+    {
+      "wsf_id": 164,
+      "variant_glyph_count": 0,
+      "ipa_readings": "naːu⁵⁵",
+      "meaning_zh_en": "竹鼬 bamboo rat",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 165,
+      "variant_glyph_count": 0,
+      "ipa_readings": "naːm³¹",
+      "meaning_zh_en": "南、罗盘 south; geomantic compass",
+      "pdam22_codepoint": "U+1B39D"
+    },
+    {
+      "wsf_id": 166,
+      "variant_glyph_count": 0,
+      "ipa_readings": "naːn⁵²",
+      "meaning_zh_en": "兽 wild animal",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 167,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nam³³, sui³³",
+      "meaning_zh_en": "水 water (5 elements)",
+      "pdam22_codepoint": "U+1B384"
+    },
+    {
+      "wsf_id": 168,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nok³²",
+      "meaning_zh_en": "鸟 bird",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 169,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nu³¹",
+      "meaning_zh_en": "山 mountain",
+      "pdam22_codepoint": "U+1B44E"
+    },
+    {
+      "wsf_id": 170,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nu⁵²",
+      "meaning_zh_en": "弟 younger brother",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 171,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nu⁵²",
+      "meaning_zh_en": "妹 younger sister",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 172,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nui³¹",
+      "meaning_zh_en": "虫 bug, worm",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 173,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nuk³²",
+      "meaning_zh_en": "花 flower",
+      "pdam22_codepoint": "U+1B398"
+    },
+    {
+      "wsf_id": 174,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔna³³",
+      "meaning_zh_en": "脸 face",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 175,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔnam³⁵, ȶup³²; tsan⁵⁵",
+      "meaning_zh_en": "随、与、和；陪同 to follow; with; and; to accompany",
+      "pdam22_codepoint": "U+1B46A"
+    },
+    {
+      "wsf_id": 176,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔnaŋ¹³",
+      "meaning_zh_en": "鼻 nose",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 177,
+      "variant_glyph_count": 0,
+      "ipa_readings": "li³¹, ȶoi¹³",
+      "meaning_zh_en": "犁 plough",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 178,
+      "variant_glyph_count": 0,
+      "ipa_readings": "li³¹",
+      "meaning_zh_en": "离、南 li (trigram for fire); south",
+      "pdam22_codepoint": "U+1B373"
+    },
+    {
+      "wsf_id": 179,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lik³⁵",
+      "meaning_zh_en": "换 to exchnage",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 180,
+      "variant_glyph_count": 0,
+      "ipa_readings": "laːŋ³⁵",
+      "meaning_zh_en": "狼、凶 wolf; inauspicious",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 181,
+      "variant_glyph_count": 0,
+      "ipa_readings": "laːk⁴²",
+      "meaning_zh_en": "儿 son",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 182,
+      "variant_glyph_count": 0,
+      "ipa_readings": "laːk⁴² ɕek³²",
+      "meaning_zh_en": "腊血 Laxue (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 183,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lau¹³",
+      "meaning_zh_en": "涵洞、相通 culvert; to link",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 184,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lau⁵²",
+      "meaning_zh_en": "驱使 to urge on",
+      "pdam22_codepoint": "U+1B3B2"
+    },
+    {
+      "wsf_id": 185,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lam¹³",
+      "meaning_zh_en": "果 fruit",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 186,
+      "variant_glyph_count": 0,
+      "ipa_readings": "laŋ³⁵, tjem¹³; ʔjon¹³",
+      "meaning_zh_en": "立、单身；站立、作证、盼 望 to stand; single, unmarried; to give evidence; to long for",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 187,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lo⁵², ȶiu³¹",
+      "meaning_zh_en": "桥 bridge",
+      "pdam22_codepoint": "U+1B430"
+    },
+    {
+      "wsf_id": 188,
+      "variant_glyph_count": 0,
+      "ipa_readings": "loi³¹ ȶum¹³ qau³³",
+      "meaning_zh_en": "娄金狗 Gold dog of the Lou mansion (16th constellation)",
+      "pdam22_codepoint": "U+1B4C3"
+    },
+    {
+      "wsf_id": 189,
+      "variant_glyph_count": 0,
+      "ipa_readings": "loŋ⁵²",
+      "meaning_zh_en": "箩 basket",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 190,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lok³⁵",
+      "meaning_zh_en": "仓 granary",
+      "pdam22_codepoint": "U+1B47D"
+    },
+    {
+      "wsf_id": 191,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lu⁵² thu³³ tsaːŋ¹³",
+      "meaning_zh_en": "柳土獐 Earth river-deer of the Liu mansion (24th constellation)",
+      "pdam22_codepoint": "U+1B4E2"
+    },
+    {
+      "wsf_id": 192,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lu¹³ foŋ¹³",
+      "meaning_zh_en": "鲁封 Lufeng (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 193,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lui³⁵",
+      "meaning_zh_en": "流 to flow (of water)",
+      "pdam22_codepoint": "U+1B4B2"
+    },
+    {
+      "wsf_id": 194,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lui³⁵ tsən³¹",
+      "meaning_zh_en": "下山 to go down a mountain",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 195,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lui³⁵ tən³⁵",
+      "meaning_zh_en": "吕墩 Lüdun (time period name and direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 196,
+      "variant_glyph_count": 0,
+      "ipa_readings": "luŋ³¹",
+      "meaning_zh_en": "伯 uncle (father's elder brother)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 197,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsi⁵⁵",
+      "meaning_zh_en": "忌 to taboo",
+      "pdam22_codepoint": "U+1B47A"
+    },
+    {
+      "wsf_id": 198,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsi⁵⁵ tui³¹ ndoŋ³⁵",
+      "meaning_zh_en": "忌打项圈 Jidaxiangquan [\"taboo making neck ornaments\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 199,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsiŋ³⁵, ȵai³³",
+      "meaning_zh_en": "枝 branch",
+      "pdam22_codepoint": "U+1B4E5"
+    },
+    {
+      "wsf_id": 200,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsem⁵²",
+      "meaning_zh_en": "占 Zhan [\"to divine\"] (direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 201,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsek³²",
+      "meaning_zh_en": "用力撑 to strongly support",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 202,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsa³⁵",
+      "meaning_zh_en": "那 that",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 203,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsaːŋ¹³ ȵət³² lok³²",
+      "meaning_zh_en": "张月鹿 Moon deer of the Zhang mansion (26th constellation)",
+      "pdam22_codepoint": "U+1B361"
+    },
+    {
+      "wsf_id": 204,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsam¹³, ȶui³³",
+      "meaning_zh_en": "鬼 ghost",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 205,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsaːk³⁵",
+      "meaning_zh_en": "草鞋 grass shoes",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 206,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsan³⁵",
+      "meaning_zh_en": "震、东 zhen (trigram for thunder); east",
+      "pdam22_codepoint": "U+1B338"
+    },
+    {
+      "wsf_id": 207,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsoŋ³¹",
+      "meaning_zh_en": "层 layer",
+      "pdam22_codepoint": "U+1B3A3"
+    },
+    {
+      "wsf_id": 208,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsoŋ³¹, ji³¹, hu³³",
+      "meaning_zh_en": "寅 yin (3rd earthly branch)",
+      "pdam22_codepoint": "U+1B420"
+    },
+    {
+      "wsf_id": 209,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsoŋ³³ haːŋ¹³",
+      "meaning_zh_en": "那种 that kind of, such, so",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 210,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsu¹³, ʁaːi³³, qai⁵²",
+      "meaning_zh_en": "亥 hai (12th earthly branch)",
+      "pdam22_codepoint": "U+1B336"
+    },
+    {
+      "wsf_id": 211,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsu³¹",
+      "meaning_zh_en": "舅 uncle (mother's brother)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 212,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsum³¹, kok³²; tsum³¹, ʔbən³⁵",
+      "meaning_zh_en": "坑、穴；墓穴 pit; cave",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 213,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsum³¹ pjaːu⁵⁵",
+      "meaning_zh_en": "泉 spring (water)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 214,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsum⁵⁵, hən⁵⁵",
+      "meaning_zh_en": "坳 col (gap between two mountain peaks)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 215,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsən³¹",
+      "meaning_zh_en": "坡 slope",
+      "pdam22_codepoint": "U+1B3B6"
+    },
+    {
+      "wsf_id": 216,
+      "variant_glyph_count": 0,
+      "ipa_readings": "si³¹; ȶhi³⁵",
+      "meaning_zh_en": "时；一会儿 time; sometimes, a short time, soon",
+      "pdam22_codepoint": "U+1B3CF"
+    },
+    {
+      "wsf_id": 217,
+      "variant_glyph_count": 0,
+      "ipa_readings": "si⁵²",
+      "meaning_zh_en": "左 left",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 218,
+      "variant_glyph_count": 0,
+      "ipa_readings": "se¹³",
+      "meaning_zh_en": "梳子 comb",
+      "pdam22_codepoint": "U+1B48C"
+    },
+    {
+      "wsf_id": 219,
+      "variant_glyph_count": 0,
+      "ipa_readings": "se¹³",
+      "meaning_zh_en": "西 west",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 220,
+      "variant_glyph_count": 0,
+      "ipa_readings": "se³¹; koi³¹",
+      "meaning_zh_en": "抓、查找；抓、锄 to grab; to search for; to hoe",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 221,
+      "variant_glyph_count": 0,
+      "ipa_readings": "seŋ¹³",
+      "meaning_zh_en": "牲口 livestock",
+      "pdam22_codepoint": "U+1B4D3"
+    },
+    {
+      "wsf_id": 222,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sa¹³ poŋ³¹",
+      "meaning_zh_en": "沙朋 Shapeng (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B359"
+    },
+    {
+      "wsf_id": 223,
+      "variant_glyph_count": 0,
+      "ipa_readings": "saːi³³",
+      "meaning_zh_en": "问、介绍 to ask; to introduce",
+      "pdam22_codepoint": "U+1B4A9"
+    },
+    {
+      "wsf_id": 224,
+      "variant_glyph_count": 0,
+      "ipa_readings": "saːm³³",
+      "meaning_zh_en": "走、行、做、下 to go; to walk; to do; to play chess",
+      "pdam22_codepoint": "U+1B423"
+    },
+    {
+      "wsf_id": 225,
+      "variant_glyph_count": 0,
+      "ipa_readings": "saːŋ³³",
+      "meaning_zh_en": "丧 funeral",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 226,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sam³⁵ sui³³ jon³¹",
+      "meaning_zh_en": "参水猿 Water gibbon of the Shen mansion (21st constellation)",
+      "pdam22_codepoint": "U+1B4C9"
+    },
+    {
+      "wsf_id": 227,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sat⁵⁵ ȶa¹³",
+      "meaning_zh_en": "撒家 family ruined (property gone and people dead)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 228,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sat⁵⁵ sai¹³",
+      "meaning_zh_en": "撒晒 Sashai (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 229,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sat⁵⁵ sjaːŋ¹³",
+      "meaning_zh_en": "撒象 Saxiang [\"terrible death\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 230,
+      "variant_glyph_count": 0,
+      "ipa_readings": "so¹³",
+      "meaning_zh_en": "初 beginning",
+      "pdam22_codepoint": "U+1B349"
+    },
+    {
+      "wsf_id": 231,
+      "variant_glyph_count": 0,
+      "ipa_readings": "so¹³",
+      "meaning_zh_en": "错 wrong; to apologise",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 232,
+      "variant_glyph_count": 0,
+      "ipa_readings": "so³³ haŋ¹³",
+      "meaning_zh_en": "梭项 Suoxiang [\"root\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 233,
+      "variant_glyph_count": 0,
+      "ipa_readings": "su¹³ ȵət³² su¹³",
+      "meaning_zh_en": "虚日鼠 Sun rat of the Xu mansion (11th constellation)",
+      "pdam22_codepoint": "U+1B4CD"
+    },
+    {
+      "wsf_id": 234,
+      "variant_glyph_count": 0,
+      "ipa_readings": "su³³, ȵu³¹, kui³¹, ŋau³¹, qan³⁵",
+      "meaning_zh_en": "丑 chou (2nd earthly branch)",
+      "pdam22_codepoint": "U+1B3EC"
+    },
+    {
+      "wsf_id": 235,
+      "variant_glyph_count": 0,
+      "ipa_readings": "su³³, ɕi³³, qhaːm³³, n̥o³³",
+      "meaning_zh_en": "子 zi (1st earthly branch)",
+      "pdam22_codepoint": "U+1B3EB"
+    },
+    {
+      "wsf_id": 236,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sui³³",
+      "meaning_zh_en": "篦子 fine-toothed comb",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 237,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sui³³ sjaːŋ¹³",
+      "meaning_zh_en": "水伤 Shuishang [\"water injury\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 238,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sum¹³",
+      "meaning_zh_en": "针 needle",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 239,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sup³²",
+      "meaning_zh_en": "十 ten",
+      "pdam22_codepoint": "U+1B3DC"
+    },
+    {
+      "wsf_id": 240,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sup³² ȵi⁵⁵",
+      "meaning_zh_en": "十二 twelve",
+      "pdam22_codepoint": "U+1B3E4"
+    },
+    {
+      "wsf_id": 241,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sup³² ʔjət⁵⁵",
+      "meaning_zh_en": "十一 eleven",
+      "pdam22_codepoint": "U+1B3DE"
+    },
+    {
+      "wsf_id": 242,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sən¹³, jon³¹, ʁau¹³",
+      "meaning_zh_en": "申 shen (9th earthly branch)",
+      "pdam22_codepoint": "U+1B3BA"
+    },
+    {
+      "wsf_id": 243,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sən¹³",
+      "meaning_zh_en": "春 spring",
+      "pdam22_codepoint": "U+1B404"
+    },
+    {
+      "wsf_id": 244,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sən³¹, ljoŋ³¹, hən³⁵",
+      "meaning_zh_en": "辰 chen (5th earthly branch)",
+      "pdam22_codepoint": "U+1B44C"
+    },
+    {
+      "wsf_id": 245,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sək⁵⁵ fa³³ tsu¹³",
+      "meaning_zh_en": "室火猪 Fire pig of the Shi mansion (13th constellation) Shi",
+      "pdam22_codepoint": "U+1B4CF"
+    },
+    {
+      "wsf_id": 246,
+      "variant_glyph_count": 0,
+      "ipa_readings": "zən¹³, ȵən³¹",
+      "meaning_zh_en": "人 person",
+      "pdam22_codepoint": "U+1B4B9"
+    },
+    {
+      "wsf_id": 247,
+      "variant_glyph_count": 0,
+      "ipa_readings": "zət⁵⁵",
+      "meaning_zh_en": "星 star",
+      "pdam22_codepoint": "U+1B3A8"
+    },
+    {
+      "wsf_id": 248,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶi¹³",
+      "meaning_zh_en": "己 ji (6th heavenly stem)",
+      "pdam22_codepoint": "U+1B37D"
+    },
+    {
+      "wsf_id": 249,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶi¹³, ju⁵², toi⁵⁵",
+      "meaning_zh_en": "酉 you (10th earthly branch)",
+      "pdam22_codepoint": "U+1B308"
+    },
+    {
+      "wsf_id": 250,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶi³¹",
+      "meaning_zh_en": "旗 flag",
+      "pdam22_codepoint": "U+1B436"
+    },
+    {
+      "wsf_id": 251,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶen³¹",
+      "meaning_zh_en": "乾、西北 qian (trigram for sky); northwest",
+      "pdam22_codepoint": "U+1B462"
+    },
+    {
+      "wsf_id": 252,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶen³¹",
+      "meaning_zh_en": "夹住 to press tight",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 253,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶa¹³",
+      "meaning_zh_en": "财产 property",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 254,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶaːi³⁵, koŋ³¹, faŋ³¹",
+      "meaning_zh_en": "边 edge, side",
+      "pdam22_codepoint": "U+1B415"
+    },
+    {
+      "wsf_id": 255,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶaːp³⁵",
+      "meaning_zh_en": "甲 jia (1st heavenly stem)",
+      "pdam22_codepoint": "U+1B362"
+    },
+    {
+      "wsf_id": 256,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶoŋ³³, ʔɣum¹³",
+      "meaning_zh_en": "瘦 thin",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 257,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶu³¹, ȶu³¹ mən³¹",
+      "meaning_zh_en": "巨门星 Giant Door star (2nd star of the Big Dipper) Cf. #263",
+      "pdam22_codepoint": "U+1B445"
+    },
+    {
+      "wsf_id": 258,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶu³³",
+      "meaning_zh_en": "九 nine",
+      "pdam22_codepoint": "U+1B3E1"
+    },
+    {
+      "wsf_id": 259,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶu³³ ȶi³³",
+      "meaning_zh_en": "九己 Jiuji [\"nine selves\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 260,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶu³³ ȶa¹³",
+      "meaning_zh_en": "九架 Nine frames, i.e. the property of the entire family",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 261,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶu³³ ho³³",
+      "meaning_zh_en": "九火 Jiuhuo [\"nine fires\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 262,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶu³³ sui³³ peu³⁵",
+      "meaning_zh_en": "箕水豹 Water leopard of the Ji mansion (7th constellation)",
+      "pdam22_codepoint": "U+1B388"
+    },
+    {
+      "wsf_id": 263,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶu³⁵",
+      "meaning_zh_en": "锯 saw Cf. #257",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 264,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶui³³",
+      "meaning_zh_en": "选中 to be selected",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 265,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶui³³ ȶum¹³ jaːŋ³¹",
+      "meaning_zh_en": "鬼金羊 Gold sheep of the Gui mansion (23rd constellation)",
+      "pdam22_codepoint": "U+1B4B8"
+    },
+    {
+      "wsf_id": 266,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶui³⁵",
+      "meaning_zh_en": "癸 gui (10th heavenly stem)",
+      "pdam22_codepoint": "U+1B34B"
+    },
+    {
+      "wsf_id": 267,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶui³⁵ ȵan³¹",
+      "meaning_zh_en": "举银 Juyin [\"lifting silver\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 268,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶum¹³; ȶum¹³ qok³⁵",
+      "meaning_zh_en": "金；金果 gold (5 elements); Jinguo (item name)",
+      "pdam22_codepoint": "U+1B414"
+    },
+    {
+      "wsf_id": 269,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶum¹³ lin³⁵",
+      "meaning_zh_en": "金醒 Jinxing [\"sober\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 270,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶum¹³ qok³⁵ pjət⁵⁵",
+      "meaning_zh_en": "金果笔 Jinguobi [\"golden fruit brush\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 271,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶən¹³",
+      "meaning_zh_en": "群 a crowd of people",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 272,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶət⁵⁵",
+      "meaning_zh_en": "吉 ausicious",
+      "pdam22_codepoint": "U+1B3D3"
+    },
+    {
+      "wsf_id": 273,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶhep³², ɕim³⁵; ʁaːp³⁵",
+      "meaning_zh_en": "议论 to comment, discuss, spread rumours",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 274,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȶhaːŋ¹³",
+      "meaning_zh_en": "跃 to leap; to go towards, to go over",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 275,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵi⁵⁵, ɣa³¹",
+      "meaning_zh_en": "二 two",
+      "pdam22_codepoint": "U+1B31A"
+    },
+    {
+      "wsf_id": 276,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵaːu⁵⁵, haːi⁵²",
+      "meaning_zh_en": "在 at (time or place)",
+      "pdam22_codepoint": "U+1B46B"
+    },
+    {
+      "wsf_id": 277,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵan³¹",
+      "meaning_zh_en": "银 silver",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 278,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵot³²; njen³¹",
+      "meaning_zh_en": "月；月亮、月份 month; moon",
+      "pdam22_codepoint": "U+1B34C"
+    },
+    {
+      "wsf_id": 279,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵu³¹ va³³",
+      "meaning_zh_en": "牛洼 Niuwa [\"ox depression\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 280,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵu³¹ ȶum¹³ ȵu³¹",
+      "meaning_zh_en": "牛金牛 Gold ox of the Niu mansion (9th constellation)",
+      "pdam22_codepoint": "U+1B4D2"
+    },
+    {
+      "wsf_id": 281,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵum³¹",
+      "meaning_zh_en": "壬 ren (9th heavenly stem)",
+      "pdam22_codepoint": "U+1B383"
+    },
+    {
+      "wsf_id": 282,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ȵun³¹",
+      "meaning_zh_en": "恨 to hate, to be hostile",
+      "pdam22_codepoint": "U+1B3D5"
+    },
+    {
+      "wsf_id": 283,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔȵaːm¹³",
+      "meaning_zh_en": "恶 evil",
+      "pdam22_codepoint": "U+1B3FA"
+    },
+    {
+      "wsf_id": 284,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔȵoŋ³⁵",
+      "meaning_zh_en": "虾 shrimp",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 285,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕi³³",
+      "meaning_zh_en": "桌 table",
+      "pdam22_codepoint": "U+1B3F2"
+    },
+    {
+      "wsf_id": 286,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕi³³ ja³¹ mən³¹",
+      "meaning_zh_en": "衙门桌 official's table",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 287,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕi⁵², sja³¹",
+      "meaning_zh_en": "巳 si (6th earthly branch)",
+      "pdam22_codepoint": "U+1B3EA"
+    },
+    {
+      "wsf_id": 288,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕi³⁵",
+      "meaning_zh_en": "四 four",
+      "pdam22_codepoint": "U+1B49F"
+    },
+    {
+      "wsf_id": 289,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕiu¹³",
+      "meaning_zh_en": "凿子、挖凿 drill; to carve a trough",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 290,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕin⁵²; jən³¹",
+      "meaning_zh_en": "兴；兴旺 flourishing",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 291,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕət⁵⁵",
+      "meaning_zh_en": "七 seven",
+      "pdam22_codepoint": "U+1B3DD"
+    },
+    {
+      "wsf_id": 292,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕeu³³ mok³² ŋaːn⁵⁵",
+      "meaning_zh_en": "井木犴 Wood bi'an of the Jing mansion (22nd constellation)",
+      "pdam22_codepoint": "U+1B4DB"
+    },
+    {
+      "wsf_id": 293,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕeu³³ ɕen⁵⁵",
+      "meaning_zh_en": "休显 Xiuxian (time period name and direction name ⇒ item name)",
+      "pdam22_codepoint": "U+1B358"
+    },
+    {
+      "wsf_id": 294,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕen¹³ ȶum¹³",
+      "meaning_zh_en": "千金 thousand pieces of gold, i.e. great riches",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 295,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕen³¹ ɕi³³",
+      "meaning_zh_en": "绝体 Jueti [\"severed body\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 296,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕaːŋ¹³",
+      "meaning_zh_en": "香 incense",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 297,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕaːŋ⁵⁵, ka¹³, ljoŋ³¹",
+      "meaning_zh_en": "龙 dragon (but many different forms, including horse-head snake body, human-form, snake-form, ox-form, chicken-form)",
+      "pdam22_codepoint": "U+1B360"
+    },
+    {
+      "wsf_id": 298,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕai¹³",
+      "meaning_zh_en": "乖 well-behaved",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 299,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕam³³",
+      "meaning_zh_en": "爻 monogram",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 300,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕam³³",
+      "meaning_zh_en": "箭 arrow",
+      "pdam22_codepoint": "U+1B31C"
+    },
+    {
+      "wsf_id": 301,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕaŋ¹³ ȵot³² ma⁵²",
+      "meaning_zh_en": "星日马 Sun horse of the Xing mansion (25th constellation)",
+      "pdam22_codepoint": "U+1B4C5"
+    },
+    {
+      "wsf_id": 302,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕoi³⁵",
+      "meaning_zh_en": "屠 to butcher",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 303,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕon⁵⁵",
+      "meaning_zh_en": "轩 type of bronze gong used for ritual",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 304,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕoŋ¹³",
+      "meaning_zh_en": "凶 inauspicious",
+      "pdam22_codepoint": "U+1B36E"
+    },
+    {
+      "wsf_id": 305,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕot³²",
+      "meaning_zh_en": "跟 and, together with",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 306,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕu¹³",
+      "meaning_zh_en": "绿 green",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 307,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕu¹³",
+      "meaning_zh_en": "秋 autumn",
+      "pdam22_codepoint": "U+1B426"
+    },
+    {
+      "wsf_id": 308,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕum¹³ ȵot³² ʔu¹³",
+      "meaning_zh_en": "心月狐 Moon fox of the Xin mansion (5th constellation)",
+      "pdam22_codepoint": "U+1B40E"
+    },
+    {
+      "wsf_id": 309,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕən¹³",
+      "meaning_zh_en": "辛 xin (8th heavenly stem)",
+      "pdam22_codepoint": "U+1B321"
+    },
+    {
+      "wsf_id": 310,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɕən³³",
+      "meaning_zh_en": "裳 skirt",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 311,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jiu⁵⁵",
+      "meaning_zh_en": "鹞子 sparrow hawk",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 312,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jeŋ³³",
+      "meaning_zh_en": "竹蒸笼 bamboo steamer",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 313,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jeŋ³³; ʔdjən³⁵",
+      "meaning_zh_en": "鳞；鳞甲、踪迹 fish scales; footprints",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 314,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ja¹³, kaŋ¹³",
+      "meaning_zh_en": "草 grass",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 315,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ja³³",
+      "meaning_zh_en": "夏 summer",
+      "pdam22_codepoint": "U+1B3C8"
+    },
+    {
+      "wsf_id": 316,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jaːŋ³¹",
+      "meaning_zh_en": "阳 yang (of yin-yang); sunny",
+      "pdam22_codepoint": "U+1B34D"
+    },
+    {
+      "wsf_id": 317,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jo³³, ʔuk⁵⁵",
+      "meaning_zh_en": "出 to come out",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 318,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ju³³",
+      "meaning_zh_en": "鲇鱼 catfish",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 319,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jui⁵⁵",
+      "meaning_zh_en": "位 position",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 320,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jət³² fa³³ sja³¹",
+      "meaning_zh_en": "翼火蛇 Fire snake of the Yi mansion (27th constellation)",
+      "pdam22_codepoint": "U+1B4DC"
+    },
+    {
+      "wsf_id": 321,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔji¹³, thjen¹³ qau³³",
+      "meaning_zh_en": "天狗 heavenly dog (baneful star)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 322,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔjət⁵⁵",
+      "meaning_zh_en": "乙 yi (2nd heavenly stem)",
+      "pdam22_codepoint": "U+1B352"
+    },
+    {
+      "wsf_id": 323,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔjam¹³",
+      "meaning_zh_en": "深、保密、瞒 deep; to keep secret; to deceive",
+      "pdam22_codepoint": "U+1B346"
+    },
+    {
+      "wsf_id": 324,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔjum³⁵",
+      "meaning_zh_en": "漫 to gush up",
+      "pdam22_codepoint": "U+1B3D2"
+    },
+    {
+      "wsf_id": 325,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔjum³⁵ hən³¹",
+      "meaning_zh_en": "涌恒 Yongheng [\"gushing eternal\"] (direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 326,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔjən³⁵ laːk⁴²",
+      "meaning_zh_en": "引腊 Yinla (direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 327,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔjən³⁵ kwaːn¹³",
+      "meaning_zh_en": "引贯 Yinguan (time period name and direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 328,
+      "variant_glyph_count": 0,
+      "ipa_readings": "khaːŋ³⁵",
+      "meaning_zh_en": "风 wind",
+      "pdam22_codepoint": "U+1B316"
+    },
+    {
+      "wsf_id": 329,
+      "variant_glyph_count": 0,
+      "ipa_readings": "khuŋ¹³ moŋ³¹",
+      "meaning_zh_en": "空濛 Kongmeng (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 330,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ken⁵², thjep³⁵",
+      "meaning_zh_en": "从 from",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 331,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ka¹³ quk⁵⁵",
+      "meaning_zh_en": "凤 phoenix",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 332,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ka³³",
+      "meaning_zh_en": "等 to wait",
+      "pdam22_codepoint": "U+1B438"
+    },
+    {
+      "wsf_id": 333,
+      "variant_glyph_count": 0,
+      "ipa_readings": "kaːm³³",
+      "meaning_zh_en": "叉 fork",
+      "pdam22_codepoint": "U+1B380"
+    },
+    {
+      "wsf_id": 334,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ko⁵² nda¹³",
+      "meaning_zh_en": "瞎眼 blind",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 335,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ mbe¹³",
+      "meaning_zh_en": "岁数 count of years",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 336,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ van¹³",
+      "meaning_zh_en": "天数",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 337,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ ti⁵⁵",
+      "meaning_zh_en": "元 cycle of sixty years",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 338,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ tok³²",
+      "meaning_zh_en": "孤铎 Guduo (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 339,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ nam³³",
+      "meaning_zh_en": "源 source of water",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 340,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ zən¹³, ŋu³¹, qam⁵² zən¹³",
+      "meaning_zh_en": "人头 human head (refers to the head of a murder victim)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 341,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ ɕu¹³",
+      "meaning_zh_en": "姑秀 Guxiu (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 342,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ jiu¹³",
+      "meaning_zh_en": "姑又 Guyou [\"sharp as a knife\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 343,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ qon⁵²",
+      "meaning_zh_en": "姑短 Guduan (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B46D"
+    },
+    {
+      "wsf_id": 344,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ku³³ njen³¹",
+      "meaning_zh_en": "月数 count of months",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 345,
+      "variant_glyph_count": 0,
+      "ipa_readings": "kui³¹, ȵu³¹",
+      "meaning_zh_en": "牛 ox; chou (2nd earthly branch)",
+      "pdam22_codepoint": "U+1B4C7"
+    },
+    {
+      "wsf_id": 346,
+      "variant_glyph_count": 0,
+      "ipa_readings": "kə³¹ liŋ³¹",
+      "meaning_zh_en": "铃铛 bell",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 347,
+      "variant_glyph_count": 0,
+      "ipa_readings": "kən³⁵ sui³³ jən⁵²",
+      "meaning_zh_en": "轸水蚓 Water worm of the Zhen mansion (28th constellation)",
+      "pdam22_codepoint": "U+1B432"
+    },
+    {
+      "wsf_id": 348,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋai¹³",
+      "meaning_zh_en": "开 to open",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 349,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋam³³",
+      "meaning_zh_en": "晕 faint, dizzy",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 350,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋam³³ ŋan³⁵ pan³⁵ ti⁵⁵",
+      "meaning_zh_en": "天旋地转 the sky turns and the earth rotates",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 351,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋa³¹ ȵət³² ȶi¹³",
+      "meaning_zh_en": "昂日鸡 Sun rooster of the Ang [sic] mansion (18th constellation)",
+      "pdam22_codepoint": "U+1B4D8"
+    },
+    {
+      "wsf_id": 352,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋaːn⁵⁵",
+      "meaning_zh_en": "鹅 goose",
+      "pdam22_codepoint": "U+1B4D6"
+    },
+    {
+      "wsf_id": 353,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋan⁵⁵ faŋ¹³",
+      "meaning_zh_en": "天鹅 swan",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 354,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋo⁵²",
+      "meaning_zh_en": "五 five",
+      "pdam22_codepoint": "U+1B442"
+    },
+    {
+      "wsf_id": 355,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋo⁵² ȶui³³",
+      "meaning_zh_en": "俄居 Eju [\"five ghosts\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 356,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋo⁵² qui³⁵",
+      "meaning_zh_en": "五锤 Wuchui [\"five hammers\"] (direction name ⇒ item name)",
+      "pdam22_codepoint": "U+1B43E"
+    },
+    {
+      "wsf_id": 357,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋo⁵² hu³³",
+      "meaning_zh_en": "五虎 Wuhu [\"five tigers\"] (time period name and direction name ⇒ item name)",
+      "pdam22_codepoint": "U+1B387"
+    },
+    {
+      "wsf_id": 358,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔŋe³³",
+      "meaning_zh_en": "哭 to cry",
+      "pdam22_codepoint": "U+1B47F"
+    },
+    {
+      "wsf_id": 359,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɣaːn³¹",
+      "meaning_zh_en": "屋、家 house; home",
+      "pdam22_codepoint": "U+1B367"
+    },
+    {
+      "wsf_id": 360,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɣo¹³",
+      "meaning_zh_en": "蜘蛛 spider",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 361,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ɣot³²",
+      "meaning_zh_en": "退 to retreat, to withdraw",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 362,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔɣe¹³",
+      "meaning_zh_en": "夫 husband",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 363,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔɣa³⁵, tjen³",
+      "meaning_zh_en": "田 field",
+      "pdam22_codepoint": "U+1B467"
+    },
+    {
+      "wsf_id": 364,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔɣaːi³³",
+      "meaning_zh_en": "长 long (distance or time)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 365,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qeŋ¹³",
+      "meaning_zh_en": "庚 geng (7th heavenly stem)",
+      "pdam22_codepoint": "U+1B450"
+    },
+    {
+      "wsf_id": 366,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qeŋ¹³",
+      "meaning_zh_en": "粥 porridge, congee",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 367,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qa¹³",
+      "meaning_zh_en": "鸦 crow",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 368,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qaːi³⁵",
+      "meaning_zh_en": "鸡 rooster, chicken; you (10th earthly branch)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 369,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qaːu³⁵",
+      "meaning_zh_en": "古 ancient",
+      "pdam22_codepoint": "U+1B3D0"
+    },
+    {
+      "wsf_id": 370,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qaːn⁵⁵ ɕaːŋ¹³",
+      "meaning_zh_en": "梭标 spear",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 371,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qau¹³ zaːi³⁵",
+      "meaning_zh_en": "勾采 Goucai (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B376"
+    },
+    {
+      "wsf_id": 372,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qau¹³ ȶaːp³⁵",
+      "meaning_zh_en": "勾夹 Goujia (time period name and direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 373,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qau¹³ ȵai³³",
+      "meaning_zh_en": "勾捏 Gounie [\"cut off life\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 374,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qam⁵² ʔȵa³³",
+      "meaning_zh_en": "雷 thunder",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 375,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qam³⁵ mok³² qaːu¹³",
+      "meaning_zh_en": "角木蛟 Wood hornless-dragon of the Jiao mansion (1st constellation)",
+      "pdam22_codepoint": "U+1B4DE"
+    },
+    {
+      "wsf_id": 376,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qan³⁵",
+      "meaning_zh_en": "艮 gen (trigram for mountain); northeast",
+      "pdam22_codepoint": "U+1B492"
+    },
+    {
+      "wsf_id": 377,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qan³⁵ ȶum¹³ ljoŋ³¹",
+      "meaning_zh_en": "亢金龙 Gold dragon of the Kang mansion (2nd constellation)",
+      "pdam22_codepoint": "U+1B4DD"
+    },
+    {
+      "wsf_id": 378,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qo³¹ mok³²",
+      "meaning_zh_en": "各木 Gemu (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 379,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qoŋ³⁵",
+      "meaning_zh_en": "公 grandfather",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 380,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qoŋ³⁵ pu⁵²",
+      "meaning_zh_en": "祖 ancestor",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 381,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qoŋ³⁵ ta¹³",
+      "meaning_zh_en": "岳父 father-in-law",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 382,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qui³⁵",
+      "meaning_zh_en": "锤 hammer",
+      "pdam22_codepoint": "U+1B31B"
+    },
+    {
+      "wsf_id": 383,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qha¹³",
+      "meaning_zh_en": "耳 ear",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 384,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qhaːm³³",
+      "meaning_zh_en": "坎 kan (trigram for water); north",
+      "pdam22_codepoint": "U+1B478"
+    },
+    {
+      "wsf_id": 385,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qham³⁵ ʔde³³",
+      "meaning_zh_en": "翻梯 Fanti [\"overturned ladder\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 386,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qhui¹³",
+      "meaning_zh_en": "螺 snail",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 387,
+      "variant_glyph_count": 0,
+      "ipa_readings": "qhui¹³ mok³² laːŋ³¹",
+      "meaning_zh_en": "奎木狼 Wood wolf of the Kui mansion (15th constellation)",
+      "pdam22_codepoint": "U+1B3B9"
+    },
+    {
+      "wsf_id": 388,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔaːu³³ mbjaːm³⁵",
+      "meaning_zh_en": "潮 wet",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 389,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔoŋ¹³ joŋ³¹",
+      "meaning_zh_en": "风溶 Fengrong [\"wind melts\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 390,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔaːu³³ naːu⁵²",
+      "meaning_zh_en": "阿挠 Anao (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 391,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔaːn¹³",
+      "meaning_zh_en": "鞍 saddle",
+      "pdam22_codepoint": "U+1B47C"
+    },
+    {
+      "wsf_id": 392,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔau⁵² ȶik³⁵",
+      "meaning_zh_en": "谷 grain (unhulled rice)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 393,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔu¹³, sjeŋ⁵⁵",
+      "meaning_zh_en": "上 above, on",
+      "pdam22_codepoint": "U+1B3CD"
+    },
+    {
+      "wsf_id": 394,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ha³³, te³⁵",
+      "meaning_zh_en": "杀 to kill",
+      "pdam22_codepoint": "U+1B3CB"
+    },
+    {
+      "wsf_id": 395,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːi³¹",
+      "meaning_zh_en": "骸 corpse",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 396,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːi⁵²",
+      "meaning_zh_en": "肠、中心、性子 intestines; centre; temper",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 397,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːi³⁵",
+      "meaning_zh_en": "诬害 to malign, to falsely accuse",
+      "pdam22_codepoint": "U+1B434"
+    },
+    {
+      "wsf_id": 398,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːu³³",
+      "meaning_zh_en": "酒 alcohol, wine",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 399,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːu⁵²",
+      "meaning_zh_en": "婿 son-in-law",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 400,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːm¹³",
+      "meaning_zh_en": "三 three",
+      "pdam22_codepoint": "U+1B31D"
+    },
+    {
+      "wsf_id": 401,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːm¹³",
+      "meaning_zh_en": "三人行 three people walking together",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 402,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːn¹³",
+      "meaning_zh_en": "孙 grandson",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 403,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːn¹³",
+      "meaning_zh_en": "甥 nephew (sister's son)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 404,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːn³⁵; pjaːn⁵⁵",
+      "meaning_zh_en": "散；散、败 to disperse; to be defeated",
+      "pdam22_codepoint": "U+1B439"
+    },
+    {
+      "wsf_id": 405,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːŋ¹³",
+      "meaning_zh_en": "根 root",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 406,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːŋ³⁵",
+      "meaning_zh_en": "葬 to bury",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 407,
+      "variant_glyph_count": 0,
+      "ipa_readings": "haːk⁴² ȵət³² tu³⁵",
+      "meaning_zh_en": "房日兔 Sun rabbit of the Fang mansion (4th constellation)",
+      "pdam22_codepoint": "U+1B4CE"
+    },
+    {
+      "wsf_id": 408,
+      "variant_glyph_count": 0,
+      "ipa_readings": "han⁵²",
+      "meaning_zh_en": "蚯蚓 worm",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 409,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ho⁵²",
+      "meaning_zh_en": "放置 to place, to put down",
+      "pdam22_codepoint": "U+1B3B7"
+    },
+    {
+      "wsf_id": 410,
+      "variant_glyph_count": 0,
+      "ipa_readings": "hoi³³ fa³³ ʁau¹³",
+      "meaning_zh_en": "觜火猴 Fire monkey of the Zi mansion (20th constellation)",
+      "pdam22_codepoint": "U+1B4CC"
+    },
+    {
+      "wsf_id": 411,
+      "variant_glyph_count": 0,
+      "ipa_readings": "hu³³ thu³⁵",
+      "meaning_zh_en": "虎兔 Hutu [\"tiger and rabbit [hours]\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 412,
+      "variant_glyph_count": 0,
+      "ipa_readings": "hui³¹, sja³¹",
+      "meaning_zh_en": "蛇 snake; si (6th earthly branch)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 413,
+      "variant_glyph_count": 0,
+      "ipa_readings": "hum⁵²",
+      "meaning_zh_en": "房间 room",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 414,
+      "variant_glyph_count": 0,
+      "ipa_readings": "hən³¹",
+      "meaning_zh_en": "地方 place, area",
+      "pdam22_codepoint": "U+1B3A5"
+    },
+    {
+      "wsf_id": 415,
+      "variant_glyph_count": 0,
+      "ipa_readings": "hən³⁵",
+      "meaning_zh_en": "巽、东南 xun (trigram for wind); southeast",
+      "pdam22_codepoint": "U+1B424"
+    },
+    {
+      "wsf_id": 416,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pjət⁵⁵",
+      "meaning_zh_en": "笔 writing brush",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 417,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pjət⁵⁵ ȵot³² ʔu¹³",
+      "meaning_zh_en": "毕月乌 Moon crow of the Bi mansion (19th constellation)",
+      "pdam22_codepoint": "U+1B4D9"
+    },
+    {
+      "wsf_id": 418,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pjeŋ³³",
+      "meaning_zh_en": "丙 bing (3rd heavenly stem)",
+      "pdam22_codepoint": "U+1B301"
+    },
+    {
+      "wsf_id": 419,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pjek⁵⁵ sui³³ ɕi¹³",
+      "meaning_zh_en": "壁水貐 Water yayu of the Bi mansion (14th constellation)",
+      "pdam22_codepoint": "U+1B4DF"
+    },
+    {
+      "wsf_id": 420,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pja¹³ khu¹³",
+      "meaning_zh_en": "岜负 leprosy; time period name and direction name (⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 421,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pjaːi³¹ ɕi³⁵ ʔjən³⁵",
+      "meaning_zh_en": "排四引 Paisiyin (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 422,
+      "variant_glyph_count": 0,
+      "ipa_readings": "pjo⁵⁵",
+      "meaning_zh_en": "壶 jug (for water or wine)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 423,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mbjaːŋ¹³ ʔau⁵²",
+      "meaning_zh_en": "谷穗 ear of grain",
+      "pdam22_codepoint": "U+1B440"
+    },
+    {
+      "wsf_id": 424,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔbjiŋ³⁵",
+      "meaning_zh_en": "卦 divination (symbols or equipment)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 425,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔbjaːk³⁵",
+      "meaning_zh_en": "女 girl",
+      "pdam22_codepoint": "U+1B33D"
+    },
+    {
+      "wsf_id": 426,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mja¹³",
+      "meaning_zh_en": "手 hand",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 427,
+      "variant_glyph_count": 0,
+      "ipa_readings": "mjet³² mən³¹",
+      "meaning_zh_en": "灭门 Miemen [\"extinguish the family line\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B32A"
+    },
+    {
+      "wsf_id": 428,
+      "variant_glyph_count": 0,
+      "ipa_readings": "fit³²",
+      "meaning_zh_en": "鲫 crucian carp; playful term for children",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 429,
+      "variant_glyph_count": 0,
+      "ipa_readings": "vjən³³",
+      "meaning_zh_en": "飞 to fly",
+      "pdam22_codepoint": "U+1B35C"
+    },
+    {
+      "wsf_id": 430,
+      "variant_glyph_count": 0,
+      "ipa_readings": "vjən³⁵ lən³¹",
+      "meaning_zh_en": "祭 to sacrifice",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 431,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tjət⁵⁵",
+      "meaning_zh_en": "扫 to sweep, to clean",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 432,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tjeŋ¹³",
+      "meaning_zh_en": "丁 ding (4th heavenly stem)",
+      "pdam22_codepoint": "U+1B3C6"
+    },
+    {
+      "wsf_id": 433,
+      "variant_glyph_count": 0,
+      "ipa_readings": "jau³³",
+      "meaning_zh_en": "束、聚成一团的火把 bundle (of firewood); bunch of torches",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 434,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tjaŋ¹³",
+      "meaning_zh_en": "久 long time",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 435,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tjaŋ³⁵",
+      "meaning_zh_en": "醉 drunk",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 436,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tjum¹³",
+      "meaning_zh_en": "伞 parasol",
+      "pdam22_codepoint": "U+1B33C"
+    },
+    {
+      "wsf_id": 437,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tjuŋ¹³ sjaːŋ¹³",
+      "meaning_zh_en": "抬凶死者 to carry the body of someone who was murdered or died in an accident",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 438,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tjət⁵⁵ ti⁵⁵",
+      "meaning_zh_en": "典地 Diandi [\"sweep clean\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 439,
+      "variant_glyph_count": 0,
+      "ipa_readings": "thjen¹³ paːk³⁵ qaːi³⁵",
+      "meaning_zh_en": "天嘴鸡 Tianzuiji [\"heaven's mouth rooster\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 440,
+      "variant_glyph_count": 0,
+      "ipa_readings": "thjen¹³ fen³³",
+      "meaning_zh_en": "天翻 Tianfan [\"heaven overturns\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 441,
+      "variant_glyph_count": 0,
+      "ipa_readings": "thjen¹³ qaːŋ¹³",
+      "meaning_zh_en": "天罡 Tiangang [\"big dipper [stars]\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B46F"
+    },
+    {
+      "wsf_id": 442,
+      "variant_glyph_count": 0,
+      "ipa_readings": "thjen¹³ qaːŋ¹³ mbaːŋ³⁵",
+      "meaning_zh_en": "天罡缺 Tiangangque [\"big dipper lacking\"] (time period name and direction name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 443,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔdjan¹³",
+      "meaning_zh_en": "滑 slippery",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 444,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nju⁵² thu³³ fok³²",
+      "meaning_zh_en": "女土蝠 Earth bat of the Nü mansion (10th constellation)",
+      "pdam22_codepoint": "U+1B4BC"
+    },
+    {
+      "wsf_id": 445,
+      "variant_glyph_count": 0,
+      "ipa_readings": "njem⁵² ju³⁵",
+      "meaning_zh_en": "念友 Nianyou [\"remember friends\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 446,
+      "variant_glyph_count": 0,
+      "ipa_readings": "nju⁵² ȵok³² ʔin³⁵",
+      "meaning_zh_en": "危月燕 Moon swallow of the Wei mansion (12th constellation)",
+      "pdam22_codepoint": "U+1B4D7"
+    },
+    {
+      "wsf_id": 447,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔnja¹³",
+      "meaning_zh_en": "河 river",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 448,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ʔnja¹³; vjaːn³⁵",
+      "meaning_zh_en": "川；原野 river; wilderness",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 449,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljem³¹ ljem³¹ tsiŋ³⁵",
+      "meaning_zh_en": "廉贞星 Pure and Chaste Star (5th star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B3BC"
+    },
+    {
+      "wsf_id": 450,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljem³¹ tsem³¹",
+      "meaning_zh_en": "闪烁 to twinkle",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 451,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljem⁵²",
+      "meaning_zh_en": "镰刀 sickle",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 452,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljen³¹, ljeŋ⁵²",
+      "meaning_zh_en": "连 in succession",
+      "pdam22_codepoint": "U+1B3D7"
+    },
+    {
+      "wsf_id": 453,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljoŋ³¹ ȶhon³³",
+      "meaning_zh_en": "龙犬 Longquan [\"dragon and dog\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 454,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljok³²",
+      "meaning_zh_en": "六 six",
+      "pdam22_codepoint": "U+1B41D"
+    },
+    {
+      "wsf_id": 455,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljok³² ȵaːm⁵²",
+      "meaning_zh_en": "六顽 Liuwan (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 456,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljok³² to³¹",
+      "meaning_zh_en": "六铎 Liuduo",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 457,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljok³² ndok³⁵",
+      "meaning_zh_en": "六朵 Liuduo [\"disperse\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 458,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljok³², ljok³² hən³¹",
+      "meaning_zh_en": "禄存星 Rewards star (3rd star of the Big Dipper)",
+      "pdam22_codepoint": "U+1B449"
+    },
+    {
+      "wsf_id": 459,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljok³² ljeŋ⁵²",
+      "meaning_zh_en": "六连 Liulian (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 460,
+      "variant_glyph_count": 0,
+      "ipa_readings": "lju³³ haːi³¹",
+      "meaning_zh_en": "鲁骸 Luhai (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 461,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljəm³¹ nam³³",
+      "meaning_zh_en": "水槽 water trough",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 462,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ljək³²",
+      "meaning_zh_en": "力 strength",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 463,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsje³³ lje³³",
+      "meaning_zh_en": "则列 Zelie (time period name ⇒ item name)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 464,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsja⁵²",
+      "meaning_zh_en": "水虿 dragonfly nymph",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 465,
+      "variant_glyph_count": 0,
+      "ipa_readings": "tsjeŋ¹³",
+      "meaning_zh_en": "正 first month (approximately corresponds to the 9th month of the Chinese calendar)",
+      "pdam22_codepoint": "U+1B443"
+    },
+    {
+      "wsf_id": 466,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sjaːŋ¹³; sjaːŋ³³",
+      "meaning_zh_en": "伤；负伤 wounded (an evil omen)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 467,
+      "variant_glyph_count": 0,
+      "ipa_readings": "sja⁵²",
+      "meaning_zh_en": "霞 Xia (name of a water god venerated by the Shui people)",
+      "pdam22_codepoint": ""
+    },
+    {
+      "wsf_id": 468,
+      "variant_glyph_count": 0,
+      "ipa_readings": "kwaːi³⁵",
+      "meaning_zh_en": "怪物 monster",
+      "pdam22_codepoint": "U+1B37A"
+    },
+    {
+      "wsf_id": 469,
+      "variant_glyph_count": 0,
+      "ipa_readings": "kwaːn¹³",
+      "meaning_zh_en": "斧 axe",
+      "pdam22_codepoint": "U+1B466"
+    },
+    {
+      "wsf_id": 470,
+      "variant_glyph_count": 0,
+      "ipa_readings": "kwaːn³³ ʔən³⁵",
+      "meaning_zh_en": "官印 Guanyin [\"official's seal\"] (time period name ⇒ item name)",
+      "pdam22_codepoint": "U+1B469"
+    },
+    {
+      "wsf_id": 471,
+      "variant_glyph_count": 0,
+      "ipa_readings": "ŋwet³² tu³³ ti³⁵",
+      "meaning_zh_en": "胃土雉 Earth pheasant of the Wei mansion (17th constellation)",
+      "pdam22_codepoint": "U+1B4DA"
+    }
+  ],
+  "wzl_2011_glossary": [
+    {
+      "wzl_id": 3,
+      "raw_columns": [
+        "",
+        "日 day",
+        "1B3A2",
+        "",
+        "93",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3A2"
+    },
+    {
+      "wzl_id": 5,
+      "raw_columns": [
+        "",
+        "东 east",
+        "",
+        "",
+        "135",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 6,
+      "raw_columns": [
+        "",
+        "南 south",
+        "",
+        "",
+        "165",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 7,
+      "raw_columns": [
+        "",
+        "西 west",
+        "",
+        "",
+        "219",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 8,
+      "raw_columns": [
+        "",
+        "北 north",
+        "",
+        "",
+        "17",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 9,
+      "raw_columns": [
+        "",
+        "中 centre",
+        "1B3A4",
+        "",
+        "110",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3A4"
+    },
+    {
+      "wzl_id": 10,
+      "raw_columns": [
+        "",
+        "上 up",
+        "1B3CD",
+        "",
+        "393",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3CD"
+    },
+    {
+      "wzl_id": 11,
+      "raw_columns": [
+        "",
+        "下 down",
+        "",
+        "",
+        "107",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 14,
+      "raw_columns": [
+        "",
+        "水 water",
+        "1B384",
+        "",
+        "167",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B384"
+    },
+    {
+      "wzl_id": 15,
+      "raw_columns": [
+        "",
+        "火 fire",
+        "1B42B",
+        "",
+        "66",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B42B"
+    },
+    {
+      "wzl_id": 17,
+      "raw_columns": [
+        "",
+        "阴 yin",
+        "1B34F",
+        "",
+        "127",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B34F"
+    },
+    {
+      "wzl_id": 18,
+      "raw_columns": [
+        "",
+        "阳 yang",
+        "1B34D",
+        "",
+        "316",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B34D"
+    },
+    {
+      "wzl_id": 20,
+      "raw_columns": [
+        "",
+        "凶 inauspicious",
+        "1B36E",
+        "",
+        "304",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B36E"
+    },
+    {
+      "wzl_id": 21,
+      "raw_columns": [
+        "",
+        "子 zi (rat)",
+        "1B3EB",
+        "",
+        "235",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3EB"
+    },
+    {
+      "wzl_id": 22,
+      "raw_columns": [
+        "",
+        "丑 chou (ox)",
+        "1B3EC",
+        "",
+        "234",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3EC"
+    },
+    {
+      "wzl_id": 24,
+      "raw_columns": [
+        "",
+        "卯 mao (hare)",
+        "1B364",
+        "",
+        "51",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B364"
+    },
+    {
+      "wzl_id": 25,
+      "raw_columns": [
+        "",
+        "辰 chen (dragon)",
+        "1B44C",
+        "",
+        "244",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B44C"
+    },
+    {
+      "wzl_id": 26,
+      "raw_columns": [
+        "",
+        "巳 si (snake)",
+        "1B3EA",
+        "",
+        "287",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3EA"
+    },
+    {
+      "wzl_id": 28,
+      "raw_columns": [
+        "",
+        "未 wei (sheep)",
+        "1B44A",
+        "",
+        "44",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B44A"
+    },
+    {
+      "wzl_id": 29,
+      "raw_columns": [
+        "",
+        "申 shen (monkey)",
+        "1B3BA",
+        "",
+        "242",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3BA"
+    },
+    {
+      "wzl_id": 30,
+      "raw_columns": [
+        "",
+        "酉 you (rooster)",
+        "1B308",
+        "",
+        "249",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B308"
+    },
+    {
+      "wzl_id": 31,
+      "raw_columns": [
+        "",
+        "戌 xu (dog)",
+        "1B309",
+        "",
+        "41",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B309"
+    },
+    {
+      "wzl_id": 32,
+      "raw_columns": [
+        "",
+        "亥 hai (pig)",
+        "1B336",
+        "",
+        "210",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B336"
+    },
+    {
+      "wzl_id": 34,
+      "raw_columns": [
+        "",
+        "乙 yi",
+        "1B352",
+        "",
+        "322",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B352"
+    },
+    {
+      "wzl_id": 35,
+      "raw_columns": [
+        "",
+        "丙 bing",
+        "1B301",
+        "",
+        "418",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B301"
+    },
+    {
+      "wzl_id": 36,
+      "raw_columns": [
+        "",
+        "丁 ding",
+        "1B3C6",
+        "",
+        "432",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3C6"
+    },
+    {
+      "wzl_id": 37,
+      "raw_columns": [
+        "",
+        "戊 wu",
+        "1B3E7",
+        "",
+        "56",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3E7"
+    },
+    {
+      "wzl_id": 38,
+      "raw_columns": [
+        "",
+        "己 ji",
+        "1B37D",
+        "",
+        "248",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B37D"
+    },
+    {
+      "wzl_id": 39,
+      "raw_columns": [
+        "",
+        "庚 geng",
+        "1B450",
+        "",
+        "365",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B450"
+    },
+    {
+      "wzl_id": 41,
+      "raw_columns": [
+        "",
+        "壬 ren",
+        "1B383",
+        "",
+        "281",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B383"
+    },
+    {
+      "wzl_id": 42,
+      "raw_columns": [
+        "",
+        "癸 gui",
+        "1B34B",
+        "",
+        "266",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B34B"
+    },
+    {
+      "wzl_id": 44,
+      "raw_columns": [
+        "",
+        "雨 rain",
+        "",
+        "",
+        "85",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 46,
+      "raw_columns": [
+        "",
+        "云 cloud",
+        "",
+        "",
+        "64",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 47,
+      "raw_columns": [
+        "",
+        "卦 trigram",
+        "",
+        "",
+        "424",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 48,
+      "raw_columns": [
+        "",
+        "爻 monogram",
+        "",
+        "",
+        "299",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 49,
+      "raw_columns": [
+        "",
+        "乾 qian (heaven)",
+        "1B462",
+        "",
+        "251",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B462"
+    },
+    {
+      "wzl_id": 50,
+      "raw_columns": [
+        "",
+        "坤 kun (earth)",
+        "1B343",
+        "",
+        "84",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B343"
+    },
+    {
+      "wzl_id": 51,
+      "raw_columns": [
+        "",
+        "离 li (fire)",
+        "1B373",
+        "",
+        "178",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B373"
+    },
+    {
+      "wzl_id": 52,
+      "raw_columns": [
+        "",
+        "震 zhen (thunder)",
+        "1B338",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B338"
+    },
+    {
+      "wzl_id": 53,
+      "raw_columns": [
+        "",
+        "巽 xun (wind)",
+        "1B424",
+        "",
+        "415",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B424"
+    },
+    {
+      "wzl_id": 54,
+      "raw_columns": [
+        "",
+        "坎 kan (water)",
+        "1B478",
+        "",
+        "384",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B478"
+    },
+    {
+      "wzl_id": 55,
+      "raw_columns": [
+        "",
+        "艮 gen (mountain)",
+        "1B492",
+        "",
+        "376",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B492"
+    },
+    {
+      "wzl_id": 56,
+      "raw_columns": [
+        "",
+        "兑 dui (marsh)",
+        "1B30B",
+        "",
+        "132",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B30B"
+    },
+    {
+      "wzl_id": 57,
+      "raw_columns": [
+        "",
+        "一 one",
+        "1B300",
+        "",
+        "95",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B300"
+    },
+    {
+      "wzl_id": 58,
+      "raw_columns": [
+        "",
+        "二 two",
+        "1B31A",
+        "",
+        "275",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B31A"
+    },
+    {
+      "wzl_id": 59,
+      "raw_columns": [
+        "",
+        "三 three",
+        "1B31D",
+        "",
+        "400",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B31D"
+    },
+    {
+      "wzl_id": 60,
+      "raw_columns": [
+        "",
+        "四 four",
+        "1B49F",
+        "",
+        "288",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B49F"
+    },
+    {
+      "wzl_id": 61,
+      "raw_columns": [
+        "",
+        "五 five",
+        "1B442",
+        "",
+        "354",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B442"
+    },
+    {
+      "wzl_id": 62,
+      "raw_columns": [
+        "",
+        "六 six",
+        "1B41D",
+        "",
+        "454",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B41D"
+    },
+    {
+      "wzl_id": 63,
+      "raw_columns": [
+        "",
+        "七 seven",
+        "1B3DD",
+        "",
+        "291",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3DD"
+    },
+    {
+      "wzl_id": 64,
+      "raw_columns": [
+        "",
+        "八 eight",
+        "1B429",
+        "",
+        "13",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B429"
+    },
+    {
+      "wzl_id": 65,
+      "raw_columns": [
+        "",
+        "九 nine",
+        "1B3E1",
+        "",
+        "258",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3E1"
+    },
+    {
+      "wzl_id": 66,
+      "raw_columns": [
+        "",
+        "十 ten",
+        "1B3DC",
+        "",
+        "239",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3DC"
+    },
+    {
+      "wzl_id": 67,
+      "raw_columns": [
+        "",
+        "天 sky",
+        "1B448",
+        "",
+        "38",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B448"
+    },
+    {
+      "wzl_id": 68,
+      "raw_columns": [
+        "",
+        "地 earth",
+        "1B306",
+        "",
+        "98",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B306"
+    },
+    {
+      "wzl_id": 69,
+      "raw_columns": [
+        "",
+        "左 left",
+        "",
+        "",
+        "217",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 70,
+      "raw_columns": [
+        "",
+        "右 right",
+        "",
+        "",
+        "63",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 71,
+      "raw_columns": [
+        "",
+        "姑 aunt (father's sister)",
+        "",
+        "",
+        "6",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 72,
+      "raw_columns": [
+        "",
+        "嫂 sister-in-law",
+        "",
+        "",
+        "62",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 73,
+      "raw_columns": [
+        "",
+        "山 mountain",
+        "",
+        "",
+        "169",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 75,
+      "raw_columns": [
+        "",
+        "河 river",
+        "",
+        "",
+        "447",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 76,
+      "raw_columns": [
+        "",
+        "泉 spring (water)",
+        "",
+        "",
+        "213",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 77,
+      "raw_columns": [
+        "",
+        "花 flower",
+        "1B398",
+        "",
+        "173",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B398"
+    },
+    {
+      "wzl_id": 78,
+      "raw_columns": [
+        "",
+        "草 grass",
+        "",
+        "",
+        "314",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 82,
+      "raw_columns": [
+        "",
+        "鬼 ghost, demon",
+        "1B4B7",
+        "",
+        "204",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4B7"
+    },
+    {
+      "wzl_id": 83,
+      "raw_columns": [
+        "",
+        "人 person",
+        "1B4B9",
+        "",
+        "246",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4B9"
+    },
+    {
+      "wzl_id": 84,
+      "raw_columns": [
+        "",
+        "祖 ancestor",
+        "",
+        "",
+        "380",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 87,
+      "raw_columns": [
+        "",
+        "夫 husband",
+        "",
+        "",
+        "362",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 88,
+      "raw_columns": [
+        "",
+        "妇 wife",
+        "",
+        "",
+        "162",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 89,
+      "raw_columns": [
+        "",
+        "子 son",
+        "",
+        "",
+        "181",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 90,
+      "raw_columns": [
+        "",
+        "孙 grandson",
+        "",
+        "",
+        "402",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 91,
+      "raw_columns": [
+        "",
+        "兄 elder brother",
+        "",
+        "",
+        "67",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 92,
+      "raw_columns": [
+        "",
+        "弟 younger brother",
+        "",
+        "",
+        "170",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 93,
+      "raw_columns": [
+        "",
+        "姐 elder sister",
+        "",
+        "",
+        "61",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 94,
+      "raw_columns": [
+        "",
+        "妹 younger sister",
+        "",
+        "",
+        "171",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 95,
+      "raw_columns": [
+        "",
+        "叔 uncle (father's younger brother)",
+        "",
+        "",
+        "26",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 96,
+      "raw_columns": [
+        "",
+        "伯 uncle (father's elder brother)",
+        "",
+        "",
+        "196",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 97,
+      "raw_columns": [
+        "",
+        "文 literary",
+        "1B381",
+        "",
+        "75",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B381"
+    },
+    {
+      "wzl_id": 98,
+      "raw_columns": [
+        "",
+        "禄 official salary",
+        "1B449",
+        "",
+        "458",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B449"
+    },
+    {
+      "wzl_id": 99,
+      "raw_columns": [
+        "",
+        "巨 huge",
+        "1B445",
+        "",
+        "257",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B445"
+    },
+    {
+      "wzl_id": 100,
+      "raw_columns": [
+        "",
+        "弼 to assist",
+        "1B418",
+        "",
+        "1",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B418"
+    },
+    {
+      "wzl_id": 101,
+      "raw_columns": [
+        "",
+        "辅 to assist",
+        "1B4B3",
+        "",
+        "21",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4B3"
+    },
+    {
+      "wzl_id": 102,
+      "raw_columns": [
+        "",
+        "破 to break",
+        "1B4B0",
+        "",
+        "31",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4B0"
+    },
+    {
+      "wzl_id": 103,
+      "raw_columns": [
+        "",
+        "武 martial",
+        "1B353",
+        "",
+        "83",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B353"
+    },
+    {
+      "wzl_id": 106,
+      "raw_columns": [
+        "",
+        "廉 honest",
+        "",
+        "",
+        "449",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 107,
+      "raw_columns": [
+        "",
+        "恶 evil",
+        "",
+        "",
+        "5",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 108,
+      "raw_columns": [
+        "",
+        "歹 bad",
+        "",
+        "",
+        "173",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 109,
+      "raw_columns": [
+        "",
+        "舅 uncle (mother's brother)",
+        "",
+        "",
+        "211",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 110,
+      "raw_columns": [
+        "",
+        "甥 nephew (sister's son)",
+        "",
+        "",
+        "403",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 111,
+      "raw_columns": [
+        "",
+        "岳 wife's parents",
+        "",
+        "",
+        "381",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 112,
+      "raw_columns": [
+        "",
+        "婿 daughter-in-law",
+        "",
+        "",
+        "399",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 113,
+      "raw_columns": [
+        "",
+        "兽 animal",
+        "",
+        "",
+        "166",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 114,
+      "raw_columns": [
+        "",
+        "虫 worm",
+        "",
+        "",
+        "172",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 115,
+      "raw_columns": [
+        "",
+        "龙 dragon",
+        "1B360",
+        "",
+        "297",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B360"
+    },
+    {
+      "wzl_id": 116,
+      "raw_columns": [
+        "",
+        "鱼 fish",
+        "1B4E0",
+        "",
+        "54",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4E0"
+    },
+    {
+      "wzl_id": 117,
+      "raw_columns": [
+        "",
+        "蜘蛛 spider",
+        "",
+        "",
+        "360",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 118,
+      "raw_columns": [
+        "",
+        "鹅 goose",
+        "1B4D6",
+        "",
+        "352",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4D6"
+    },
+    {
+      "wzl_id": 119,
+      "raw_columns": [
+        "",
+        "牛 ox",
+        "1B4D2",
+        "",
+        "345",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4D2"
+    },
+    {
+      "wzl_id": 120,
+      "raw_columns": [
+        "",
+        "马 horse",
+        "1B3F3",
+        "",
+        "391",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3F3"
+    },
+    {
+      "wzl_id": 121,
+      "raw_columns": [
+        "",
+        "猴 monkey",
+        "1B4CB",
+        "",
+        "55",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4CB"
+    },
+    {
+      "wzl_id": 122,
+      "raw_columns": [
+        "",
+        "蛇 snake",
+        "1B4DC",
+        "",
+        "412",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4DC"
+    },
+    {
+      "wzl_id": 123,
+      "raw_columns": [
+        "",
+        "燕 swallow",
+        "1B4D7",
+        "",
+        "446",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4D7"
+    },
+    {
+      "wzl_id": 124,
+      "raw_columns": [
+        "",
+        "犬 dog",
+        "",
+        "",
+        "40",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 125,
+      "raw_columns": [
+        "",
+        "虎 tiger",
+        "1B387",
+        "",
+        "59",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B387"
+    },
+    {
+      "wzl_id": 126,
+      "raw_columns": [
+        "",
+        "豹 leopard",
+        "",
+        "",
+        "3",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 127,
+      "raw_columns": [
+        "",
+        "千金 gold and riches",
+        "1B43A",
+        "",
+        "294",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B43A"
+    },
+    {
+      "wzl_id": 128,
+      "raw_columns": [
+        "",
+        "百 hundred",
+        "1B3CC",
+        "",
+        "4",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3CC"
+    },
+    {
+      "wzl_id": 129,
+      "raw_columns": [
+        "",
+        "手 hand",
+        "",
+        "",
+        "426",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 130,
+      "raw_columns": [
+        "",
+        "耳 ear",
+        "",
+        "",
+        "383",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 131,
+      "raw_columns": [
+        "",
+        "目 eye",
+        "1B463",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B463"
+    },
+    {
+      "wzl_id": 133,
+      "raw_columns": [
+        "",
+        "鼻 nose",
+        "",
+        "",
+        "176",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 134,
+      "raw_columns": [
+        "",
+        "头 head",
+        "1B461",
+        "",
+        "123",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B461"
+    },
+    {
+      "wzl_id": 135,
+      "raw_columns": [
+        "",
+        "足 foot",
+        "",
+        "",
+        "104",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 136,
+      "raw_columns": [
+        "",
+        "脸 face",
+        "",
+        "",
+        "174",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 138,
+      "raw_columns": [
+        "",
+        "夏 summer",
+        "1B3C8",
+        "",
+        "315",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3C8"
+    },
+    {
+      "wzl_id": 139,
+      "raw_columns": [
+        "",
+        "秋 autumn",
+        "1B426",
+        "",
+        "307",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B426"
+    },
+    {
+      "wzl_id": 140,
+      "raw_columns": [
+        "",
+        "冬 winter",
+        "1B410",
+        "",
+        "135",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B410"
+    },
+    {
+      "wzl_id": 141,
+      "raw_columns": [
+        "",
+        "刀 knife",
+        "1B397",
+        "",
+        "45",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B397"
+    },
+    {
+      "wzl_id": 142,
+      "raw_columns": [
+        "",
+        "斧 axe",
+        "1B466",
+        "",
+        "469",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B466"
+    },
+    {
+      "wzl_id": 143,
+      "raw_columns": [
+        "",
+        "弓 bow",
+        "",
+        "",
+        "160",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 144,
+      "raw_columns": [
+        "",
+        "箭 arrow",
+        "",
+        "",
+        "300",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 145,
+      "raw_columns": [
+        "",
+        "笔 writing brush",
+        "",
+        "",
+        "416",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 146,
+      "raw_columns": [
+        "",
+        "桌 table",
+        "1B3F2",
+        "",
+        "285",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3F2"
+    },
+    {
+      "wzl_id": 147,
+      "raw_columns": [
+        "",
+        "镰 sickle",
+        "",
+        "",
+        "451",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 148,
+      "raw_columns": [
+        "",
+        "耙 rake",
+        "1B310",
+        "",
+        "5",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B310"
+    },
+    {
+      "wzl_id": 149,
+      "raw_columns": [
+        "",
+        "房间 house",
+        "",
+        "",
+        "413",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 151,
+      "raw_columns": [
+        "",
+        "门 door",
+        "1B4A8",
+        "",
+        "60",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4A8"
+    },
+    {
+      "wzl_id": 152,
+      "raw_columns": [
+        "",
+        "窗 window",
+        "1B488",
+        "",
+        "129",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B488"
+    },
+    {
+      "wzl_id": 153,
+      "raw_columns": [
+        "",
+        "帚 broom",
+        "1B43F",
+        "",
+        "50",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B43F"
+    },
+    {
+      "wzl_id": 154,
+      "raw_columns": [
+        "",
+        "寨门 village gate",
+        "",
+        "",
+        "130",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 155,
+      "raw_columns": [
+        "",
+        "仓 granary",
+        "1B47D",
+        "",
+        "190",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B47D"
+    },
+    {
+      "wzl_id": 157,
+      "raw_columns": [
+        "",
+        "井 well (water)",
+        "",
+        "",
+        "39",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 158,
+      "raw_columns": [
+        "",
+        "塘 pond",
+        "",
+        "",
+        "27",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 159,
+      "raw_columns": [
+        "",
+        "坑 ditch",
+        "",
+        "",
+        "212",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 160,
+      "raw_columns": [
+        "",
+        "田 field",
+        "1B467",
+        "",
+        "363",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B467"
+    },
+    {
+      "wzl_id": 162,
+      "raw_columns": [
+        "",
+        "宜 fitting",
+        "",
+        "",
+        "154",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 163,
+      "raw_columns": [
+        "",
+        "叉 fork",
+        "",
+        "",
+        "333",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 164,
+      "raw_columns": [
+        "",
+        "腰 waist",
+        "",
+        "",
+        "151",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 165,
+      "raw_columns": [
+        "",
+        "官印 official's seal",
+        "1B469",
+        "",
+        "470",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B469"
+    },
+    {
+      "wzl_id": 167,
+      "raw_columns": [
+        "",
+        "衙官桌 yamen table",
+        "1B388",
+        "",
+        "286",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B388"
+    },
+    {
+      "wzl_id": 168,
+      "raw_columns": [
+        "",
+        "眼 eyes",
+        "",
+        "",
+        "147",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 169,
+      "raw_columns": [
+        "",
+        "谷 grain",
+        "",
+        "",
+        "392",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 170,
+      "raw_columns": [
+        "",
+        "穗 ear of grain",
+        "1B440",
+        "",
+        "392, 423",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B440"
+    },
+    {
+      "wzl_id": 171,
+      "raw_columns": [
+        "",
+        "酒 alcohol, wine",
+        "",
+        "",
+        "249",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 172,
+      "raw_columns": [
+        "",
+        "糖 sugar",
+        "1B3AF",
+        "",
+        "116",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3AF"
+    },
+    {
+      "wzl_id": 173,
+      "raw_columns": [
+        "",
+        "果 fruit",
+        "",
+        "",
+        "185",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 174,
+      "raw_columns": [
+        "",
+        "粥 porridge",
+        "",
+        "",
+        "366",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 175,
+      "raw_columns": [
+        "",
+        "衣 clothing",
+        "",
+        "",
+        "159",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 176,
+      "raw_columns": [
+        "",
+        "裳 skirt",
+        "",
+        "",
+        "310",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 177,
+      "raw_columns": [
+        "",
+        "乖 well-behaved",
+        "",
+        "",
+        "298",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 178,
+      "raw_columns": [
+        "",
+        "小 small",
+        "",
+        "",
+        "96",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 179,
+      "raw_columns": [
+        "",
+        "元 original, first",
+        "",
+        "",
+        "337",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 180,
+      "raw_columns": [
+        "",
+        "旦 day",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 181,
+      "raw_columns": [
+        "",
+        "古 ancient",
+        "",
+        "",
+        "369",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 182,
+      "raw_columns": [
+        "",
+        "今 modern",
+        "",
+        "",
+        "42",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 183,
+      "raw_columns": [
+        "",
+        "倒 to fall over",
+        "",
+        "",
+        "19",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 184,
+      "raw_columns": [
+        "",
+        "正 upright, first month",
+        "1B443",
+        "",
+        "465",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B443"
+    },
+    {
+      "wzl_id": 185,
+      "raw_columns": [
+        "",
+        "出 to go out",
+        "",
+        "",
+        "317",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 186,
+      "raw_columns": [
+        "",
+        "走 to walk",
+        "1B423",
+        "",
+        "224",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B423"
+    },
+    {
+      "wzl_id": 187,
+      "raw_columns": [
+        "",
+        "转 to turn",
+        "1B392",
+        "",
+        "18",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B392"
+    },
+    {
+      "wzl_id": 188,
+      "raw_columns": [
+        "",
+        "在 at",
+        "1B46B",
+        "",
+        "276",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B46B"
+    },
+    {
+      "wzl_id": 189,
+      "raw_columns": [
+        "",
+        "等 to wait",
+        "",
+        "",
+        "332",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 190,
+      "raw_columns": [
+        "",
+        "问 to ask",
+        "1B4A9",
+        "",
+        "223",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4A9"
+    },
+    {
+      "wzl_id": 191,
+      "raw_columns": [
+        "",
+        "进 to enter",
+        "",
+        "",
+        "8",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 192,
+      "raw_columns": [
+        "",
+        "退 to retreat",
+        "",
+        "",
+        "131",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 193,
+      "raw_columns": [
+        "",
+        "逢 to encounter",
+        "",
+        "",
+        "80",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 194,
+      "raw_columns": [
+        "",
+        "享 to enjoy",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 195,
+      "raw_columns": [
+        "",
+        "随从 to follow",
+        "",
+        "",
+        "119",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 196,
+      "raw_columns": [
+        "",
+        "踢 to kick",
+        "",
+        "",
+        "119",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 197,
+      "raw_columns": [
+        "",
+        "去 to go",
+        "",
+        "",
+        "7",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 198,
+      "raw_columns": [
+        "",
+        "祭 to sacrifice",
+        "",
+        "",
+        "430",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 199,
+      "raw_columns": [
+        "",
+        "忌 to taboo",
+        "1B47A",
+        "",
+        "197",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B47A"
+    },
+    {
+      "wzl_id": 200,
+      "raw_columns": [
+        "",
+        "第 ordinal number",
+        "1B306",
+        "",
+        "98",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B306"
+    },
+    {
+      "wzl_id": 201,
+      "raw_columns": [
+        "",
+        "犯 to offend against",
+        "",
+        "",
+        "68",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 202,
+      "raw_columns": [
+        "",
+        "死 to die",
+        "1B402",
+        "",
+        "30",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B402"
+    },
+    {
+      "wzl_id": 203,
+      "raw_columns": [
+        "",
+        "丧 funeral",
+        "",
+        "",
+        "225",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 204,
+      "raw_columns": [
+        "",
+        "棺 coffin",
+        "1B4AB",
+        "",
+        "49",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4AB"
+    },
+    {
+      "wzl_id": 205,
+      "raw_columns": [
+        "",
+        "重丧 double funeral",
+        "1B4AC",
+        "",
+        "121",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4AC"
+    },
+    {
+      "wzl_id": 206,
+      "raw_columns": [
+        "",
+        "年数 year count",
+        "",
+        "",
+        "335",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 207,
+      "raw_columns": [
+        "",
+        "月数 month count",
+        "",
+        "",
+        "344",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 208,
+      "raw_columns": [
+        "",
+        "天数 day count",
+        "",
+        "",
+        "336",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 209,
+      "raw_columns": [
+        "",
+        "壶 pot (see note)",
+        "",
+        "",
+        "422",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 210,
+      "raw_columns": [
+        "",
+        "地方 place",
+        "1B3A5",
+        "",
+        "414",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3A5"
+    },
+    {
+      "wzl_id": 211,
+      "raw_columns": [
+        "",
+        "缘 cause (see note)",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 212,
+      "raw_columns": [
+        "",
+        "两边倒 to collapse on both sides",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 213,
+      "raw_columns": [
+        "",
+        "力 strength",
+        "",
+        "",
+        "462",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 214,
+      "raw_columns": [
+        "",
+        "计 to plan",
+        "",
+        "",
+        "65",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 215,
+      "raw_columns": [
+        "",
+        "针 needle",
+        "",
+        "",
+        "238",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 216,
+      "raw_columns": [
+        "",
+        "线 thread",
+        "",
+        "",
+        "71",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 217,
+      "raw_columns": [
+        "",
+        "浓 thick, dense",
+        "",
+        "",
+        "143",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 218,
+      "raw_columns": [
+        "[no glyph given]",
+        "宽 wide",
+        "",
+        "",
+        "73",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 219,
+      "raw_columns": [
+        "",
+        "慢 slow",
+        "",
+        "",
+        "69",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 220,
+      "raw_columns": [
+        "",
+        "最 most",
+        "",
+        "",
+        "134",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 221,
+      "raw_columns": [
+        "",
+        "多 many",
+        "1B3F6",
+        "",
+        "128",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3F6"
+    },
+    {
+      "wzl_id": 223,
+      "raw_columns": [
+        "",
+        "初 first day",
+        "1B349",
+        "",
+        "230",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B349"
+    },
+    {
+      "wzl_id": 225,
+      "raw_columns": [
+        "",
+        "或 or",
+        "1B30A",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B30A"
+    },
+    {
+      "wzl_id": 226,
+      "raw_columns": [
+        "",
+        "三人行 three people walking together",
+        "",
+        "",
+        "401",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 228,
+      "raw_columns": [
+        "",
+        "荒 wasteland",
+        "1B46C",
+        "",
+        "86",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B46C"
+    },
+    {
+      "wzl_id": 229,
+      "raw_columns": [
+        "",
+        "奎木狼 kui wood wolf (constellation name)",
+        "1B3B9",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3B9"
+    },
+    {
+      "wzl_id": 230,
+      "raw_columns": [
+        "",
+        "醉 drunk",
+        "",
+        "",
+        "435",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 232,
+      "raw_columns": [
+        "",
+        "败 to be defeated",
+        "1B3F4",
+        "",
+        "10",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3F4"
+    },
+    {
+      "wzl_id": 233,
+      "raw_columns": [
+        "",
+        "穷 poor",
+        "1B38C",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B38C"
+    },
+    {
+      "wzl_id": 234,
+      "raw_columns": [
+        "",
+        "下山 to go down the mountain",
+        "",
+        "",
+        "194",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 235,
+      "raw_columns": [
+        "",
+        "房 house",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 240,
+      "raw_columns": [
+        "",
+        "女 girl",
+        "1B33D",
+        "",
+        "425",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B33D"
+    },
+    {
+      "wzl_id": 241,
+      "raw_columns": [
+        "",
+        "有 to have",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 242,
+      "raw_columns": [
+        "",
+        "要 to want",
+        "1B481",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B481"
+    },
+    {
+      "wzl_id": 244,
+      "raw_columns": [
+        "",
+        "隔两天 every two days",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 245,
+      "raw_columns": [
+        "",
+        "锣 gong",
+        "1B382",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B382"
+    },
+    {
+      "wzl_id": 248,
+      "raw_columns": [
+        "",
+        "濉 Sui people",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 249,
+      "raw_columns": [
+        "",
+        "书 book",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 261,
+      "raw_columns": [
+        "",
+        "官桌 official's table",
+        "1B3B3",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3B3"
+    },
+    {
+      "wzl_id": 263,
+      "raw_columns": [
+        "",
+        "厚葬 lavish funeral",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 266,
+      "raw_columns": [
+        "",
+        "睢 Sui people",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 273,
+      "raw_columns": [
+        "",
+        "两兄弟 two brothers",
+        "1B4C2",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B4C2"
+    },
+    {
+      "wzl_id": 275,
+      "raw_columns": [
+        "",
+        "挡门 to close a gate (?)",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 276,
+      "raw_columns": [
+        "",
+        "正卯 first mao",
+        "",
+        "",
+        "111",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 278,
+      "raw_columns": [
+        "",
+        "三个月 three months",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 280,
+      "raw_columns": [
+        "",
+        "项圈 necklace",
+        "1B433",
+        "",
+        "149",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B433"
+    },
+    {
+      "wzl_id": 281,
+      "raw_columns": [
+        "",
+        "垫柱石 pillar stone",
+        "1B438",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B438"
+    },
+    {
+      "wzl_id": 286,
+      "raw_columns": [
+        "",
+        "两时辰 two two-hour periods",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 288,
+      "raw_columns": [
+        "",
+        "移棺 to move the coffin",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 292,
+      "raw_columns": [
+        "",
+        "跟 to follow",
+        "1B46A",
+        "",
+        "175",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B46A"
+    },
+    {
+      "wzl_id": 293,
+      "raw_columns": [
+        "",
+        "引贯（鬼名） yinguan (demon name)",
+        "",
+        "",
+        "327",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 294,
+      "raw_columns": [
+        "",
+        "秩序 order, sequence",
+        "",
+        "",
+        "32",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 295,
+      "raw_columns": [
+        "",
+        "瞎眼 blind",
+        "",
+        "",
+        "334",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    },
+    {
+      "wzl_id": 296,
+      "raw_columns": [
+        "",
+        "半 half",
+        "1B33B",
+        "",
+        "11",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B33B"
+    },
+    {
+      "wzl_id": 297,
+      "raw_columns": [
+        "",
+        "十一 eleven",
+        "1B3DE",
+        "",
+        "241",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3DE"
+    },
+    {
+      "wzl_id": 298,
+      "raw_columns": [
+        "",
+        "十二 twelve",
+        "1B3E4",
+        "",
+        "240",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B3E4"
+    },
+    {
+      "wzl_id": 300,
+      "raw_columns": [
+        "",
+        "弼星 bi (star name)",
+        "1B418",
+        "",
+        "1",
+        ""
+      ],
+      "pdam22_codepoint": "U+1B418"
+    },
+    {
+      "wzl_id": 301,
+      "raw_columns": [
+        "",
+        "傍堂（鬼名） bangtang (demon name)",
+        "",
+        "",
+        "23",
+        ""
+      ],
+      "pdam22_codepoint": ""
+    }
+  ],
+  "mojikyo_font": [
+    {
+      "seq_no": 1,
+      "mojikyo_code": "M069801",
+      "ipa_reading": "ȶaːp⁷",
+      "meaning_bilingual": "甲 jia",
+      "pdam22_codepoint": "U+1B362",
+      "wsf2007_id": 255
+    },
+    {
+      "seq_no": 2,
+      "mojikyo_code": "M069802",
+      "ipa_reading": "ʔjət⁷",
+      "meaning_bilingual": "乙 yi",
+      "pdam22_codepoint": "U+1B352",
+      "wsf2007_id": 322
+    },
+    {
+      "seq_no": 3,
+      "mojikyo_code": "M069803",
+      "ipa_reading": "pjeŋ³",
+      "meaning_bilingual": "丙 bing",
+      "pdam22_codepoint": "U+1B301",
+      "wsf2007_id": 418
+    },
+    {
+      "seq_no": 4,
+      "mojikyo_code": "M069804",
+      "ipa_reading": "tjeŋ¹",
+      "meaning_bilingual": "丁 ding",
+      "pdam22_codepoint": "U+1B3C6",
+      "wsf2007_id": 432
+    },
+    {
+      "seq_no": 5,
+      "mojikyo_code": "M069805",
+      "ipa_reading": "mu⁶",
+      "meaning_bilingual": "戊 wu",
+      "pdam22_codepoint": "U+1B3E7",
+      "wsf2007_id": 56
+    },
+    {
+      "seq_no": 6,
+      "mojikyo_code": "M069806",
+      "ipa_reading": "ȶi¹",
+      "meaning_bilingual": "己 ji",
+      "pdam22_codepoint": "U+1B37D",
+      "wsf2007_id": 248
+    },
+    {
+      "seq_no": 7,
+      "mojikyo_code": "M069807",
+      "ipa_reading": "qeŋ¹",
+      "meaning_bilingual": "庚 geng",
+      "pdam22_codepoint": "U+1B450",
+      "wsf2007_id": 365
+    },
+    {
+      "seq_no": 8,
+      "mojikyo_code": "M069808",
+      "ipa_reading": "ɕən¹",
+      "meaning_bilingual": "辛 xin",
+      "pdam22_codepoint": "U+1B321",
+      "wsf2007_id": 309
+    },
+    {
+      "seq_no": 9,
+      "mojikyo_code": "M069809",
+      "ipa_reading": "ȵim²",
+      "meaning_bilingual": "壬 ren",
+      "pdam22_codepoint": "U+1B383",
+      "wsf2007_id": 281
+    },
+    {
+      "seq_no": 10,
+      "mojikyo_code": "M069810",
+      "ipa_reading": "ȶui⁵",
+      "meaning_bilingual": "癸 gui",
+      "pdam22_codepoint": "U+1B34B",
+      "wsf2007_id": 266
+    },
+    {
+      "seq_no": 11,
+      "mojikyo_code": "M069811",
+      "ipa_reading": "ɕi³",
+      "meaning_bilingual": "子 zi (rat)",
+      "pdam22_codepoint": "U+1B3EB",
+      "wsf2007_id": 235
+    },
+    {
+      "seq_no": 12,
+      "mojikyo_code": "M069812",
+      "ipa_reading": "su³",
+      "meaning_bilingual": "丑 chou (ox)",
+      "pdam22_codepoint": "U+1B3EC",
+      "wsf2007_id": 234
+    },
+    {
+      "seq_no": 13,
+      "mojikyo_code": "M069813",
+      "ipa_reading": "ji²",
+      "meaning_bilingual": "寅 yin (tiger)",
+      "pdam22_codepoint": "U+1B420",
+      "wsf2007_id": 208
+    },
+    {
+      "seq_no": 14,
+      "mojikyo_code": "M069814",
+      "ipa_reading": "maːu⁴",
+      "meaning_bilingual": "卯 mao (hare)",
+      "pdam22_codepoint": "U+1B364",
+      "wsf2007_id": 51
+    },
+    {
+      "seq_no": 15,
+      "mojikyo_code": "M069815",
+      "ipa_reading": "sən²",
+      "meaning_bilingual": "辰 chen (dragon)",
+      "pdam22_codepoint": "U+1B44C",
+      "wsf2007_id": 244
+    },
+    {
+      "seq_no": 16,
+      "mojikyo_code": "M069816",
+      "ipa_reading": "ɕi⁴",
+      "meaning_bilingual": "巳 si (snake)",
+      "pdam22_codepoint": "U+1B3EA",
+      "wsf2007_id": 287
+    },
+    {
+      "seq_no": 17,
+      "mojikyo_code": "M069817",
+      "ipa_reading": "ŋo²",
+      "meaning_bilingual": "午 wu (horse)",
+      "pdam22_codepoint": "U+1B3E2",
+      "wsf2007_id": 47
+    },
+    {
+      "seq_no": 18,
+      "mojikyo_code": "M069818",
+      "ipa_reading": "mi⁶",
+      "meaning_bilingual": "未 wei (goat)",
+      "pdam22_codepoint": "U+1B44A",
+      "wsf2007_id": 44
+    },
+    {
+      "seq_no": 19,
+      "mojikyo_code": "M069819",
+      "ipa_reading": "sən¹",
+      "meaning_bilingual": "申 shen (monkey)",
+      "pdam22_codepoint": "U+1B3BA",
+      "wsf2007_id": 242
+    },
+    {
+      "seq_no": 20,
+      "mojikyo_code": "M069820",
+      "ipa_reading": "ju⁴",
+      "meaning_bilingual": "酉 you (rooster)",
+      "pdam22_codepoint": "U+1B308",
+      "wsf2007_id": 249
+    },
+    {
+      "seq_no": 21,
+      "mojikyo_code": "M069821",
+      "ipa_reading": "hət⁷",
+      "meaning_bilingual": "戌 xu (dog)",
+      "pdam22_codepoint": "U+1B309",
+      "wsf2007_id": 41
+    },
+    {
+      "seq_no": 22,
+      "mojikyo_code": "M069822",
+      "ipa_reading": "ʁaːi³",
+      "meaning_bilingual": "亥 hai (pig)",
+      "pdam22_codepoint": "U+1B336",
+      "wsf2007_id": 210
+    },
+    {
+      "seq_no": 23,
+      "mojikyo_code": "M069823",
+      "ipa_reading": "ȶum¹",
+      "meaning_bilingual": "金 gold",
+      "pdam22_codepoint": "U+1B414",
+      "wsf2007_id": 268
+    },
+    {
+      "seq_no": 24,
+      "mojikyo_code": "M069824",
+      "ipa_reading": "mok⁸",
+      "meaning_bilingual": "木 wood",
+      "pdam22_codepoint": "U+1B30C",
+      "wsf2007_id": 48
+    },
+    {
+      "seq_no": 25,
+      "mojikyo_code": "M069825",
+      "ipa_reading": "sui³",
+      "meaning_bilingual": "水 water",
+      "pdam22_codepoint": "U+1B384",
+      "wsf2007_id": 167
+    },
+    {
+      "seq_no": 26,
+      "mojikyo_code": "M069826",
+      "ipa_reading": "fa³",
+      "meaning_bilingual": "火 fire",
+      "pdam22_codepoint": "U+1B42B",
+      "wsf2007_id": 66
+    },
+    {
+      "seq_no": 27,
+      "mojikyo_code": "M069827",
+      "ipa_reading": "thu³",
+      "meaning_bilingual": "土 earth",
+      "pdam22_codepoint": "U+1B441",
+      "wsf2007_id": 145
+    },
+    {
+      "seq_no": 28,
+      "mojikyo_code": "M069828",
+      "ipa_reading": "sən¹",
+      "meaning_bilingual": "春 spring",
+      "pdam22_codepoint": "U+1B404",
+      "wsf2007_id": 243
+    },
+    {
+      "seq_no": 29,
+      "mojikyo_code": "M069829",
+      "ipa_reading": "ja³",
+      "meaning_bilingual": "夏 summer",
+      "pdam22_codepoint": "U+1B3C8",
+      "wsf2007_id": 315
+    },
+    {
+      "seq_no": 30,
+      "mojikyo_code": "M069830",
+      "ipa_reading": "ɕu¹",
+      "meaning_bilingual": "秋 autumn",
+      "pdam22_codepoint": "U+1B426",
+      "wsf2007_id": 307
+    },
+    {
+      "seq_no": 31,
+      "mojikyo_code": "M069831",
+      "ipa_reading": "toŋ¹",
+      "meaning_bilingual": "冬 winter",
+      "pdam22_codepoint": "U+1B410",
+      "wsf2007_id": 135
+    },
+    {
+      "seq_no": 32,
+      "mojikyo_code": "M069832",
+      "ipa_reading": "njen²",
+      "meaning_bilingual": "年 year",
+      "pdam22_codepoint": "U+1B330",
+      "wsf2007_id": 36
+    },
+    {
+      "seq_no": 33,
+      "mojikyo_code": "M069833",
+      "ipa_reading": "ȵot⁸",
+      "meaning_bilingual": "月 month",
+      "pdam22_codepoint": "U+1B34C",
+      "wsf2007_id": 278
+    },
+    {
+      "seq_no": 34,
+      "mojikyo_code": "M069834",
+      "ipa_reading": "van¹",
+      "meaning_bilingual": "日 day",
+      "pdam22_codepoint": "U+1B3A2",
+      "wsf2007_id": 93
+    },
+    {
+      "seq_no": 35,
+      "mojikyo_code": "M069835",
+      "ipa_reading": "si²",
+      "meaning_bilingual": "時 hour",
+      "pdam22_codepoint": "U+1B3CF",
+      "wsf2007_id": 216
+    },
+    {
+      "seq_no": 36,
+      "mojikyo_code": "M069836",
+      "ipa_reading": "faːŋ¹",
+      "meaning_bilingual": "方 direction",
+      "pdam22_codepoint": "U+1B34A",
+      "wsf2007_id": 72
+    },
+    {
+      "seq_no": 37,
+      "mojikyo_code": "M069837",
+      "ipa_reading": "ti⁶",
+      "meaning_bilingual": "第, 地 number; ground",
+      "pdam22_codepoint": "U+1B306",
+      "wsf2007_id": 98
+    },
+    {
+      "seq_no": 38,
+      "mojikyo_code": "M069838",
+      "ipa_reading": "tsjeŋ¹",
+      "meaning_bilingual": "正 first",
+      "pdam22_codepoint": "U+1B443",
+      "wsf2007_id": 465
+    },
+    {
+      "seq_no": 39,
+      "mojikyo_code": "M069839",
+      "ipa_reading": "ȵi⁶",
+      "meaning_bilingual": "二 two",
+      "pdam22_codepoint": "U+1B31A",
+      "wsf2007_id": 275
+    },
+    {
+      "seq_no": 40,
+      "mojikyo_code": "M069840",
+      "ipa_reading": "haːm¹",
+      "meaning_bilingual": "三 three",
+      "pdam22_codepoint": "U+1B31D",
+      "wsf2007_id": 400
+    },
+    {
+      "seq_no": 41,
+      "mojikyo_code": "M069841",
+      "ipa_reading": "ɕi⁵",
+      "meaning_bilingual": "四 four",
+      "pdam22_codepoint": "U+1B49F",
+      "wsf2007_id": 288
+    },
+    {
+      "seq_no": 42,
+      "mojikyo_code": "M069842",
+      "ipa_reading": "ŋo⁴",
+      "meaning_bilingual": "五 five",
+      "pdam22_codepoint": "U+1B442",
+      "wsf2007_id": 354
+    },
+    {
+      "seq_no": 43,
+      "mojikyo_code": "M069843",
+      "ipa_reading": "ljok⁸",
+      "meaning_bilingual": "六, 禄 six; official salary",
+      "pdam22_codepoint": "U+1B41D",
+      "wsf2007_id": 454
+    },
+    {
+      "seq_no": 44,
+      "mojikyo_code": "M069844",
+      "ipa_reading": "ɕət⁷",
+      "meaning_bilingual": "七 seven",
+      "pdam22_codepoint": "U+1B3DD",
+      "wsf2007_id": 291
+    },
+    {
+      "seq_no": 45,
+      "mojikyo_code": "M069845",
+      "ipa_reading": "paːt⁷",
+      "meaning_bilingual": "八 eight",
+      "pdam22_codepoint": "U+1B429",
+      "wsf2007_id": 13
+    },
+    {
+      "seq_no": 46,
+      "mojikyo_code": "M069846",
+      "ipa_reading": "ȶu³",
+      "meaning_bilingual": "九 nine",
+      "pdam22_codepoint": "U+1B3E1",
+      "wsf2007_id": 258
+    },
+    {
+      "seq_no": 47,
+      "mojikyo_code": "M069847",
+      "ipa_reading": "sup⁸",
+      "meaning_bilingual": "十 ten",
+      "pdam22_codepoint": "U+1B3DC",
+      "wsf2007_id": 239
+    },
+    {
+      "seq_no": 48,
+      "mojikyo_code": "M069848",
+      "ipa_reading": "ʔjət⁷",
+      "meaning_bilingual": "一 one",
+      "pdam22_codepoint": "U+1B300",
+      "wsf2007_id": 95
+    },
+    {
+      "seq_no": 49,
+      "mojikyo_code": "M069849",
+      "ipa_reading": "ȶit⁷",
+      "meaning_bilingual": "吉 auspicious",
+      "pdam22_codepoint": "U+1B3D3",
+      "wsf2007_id": 272
+    },
+    {
+      "seq_no": 50,
+      "mojikyo_code": "M069850",
+      "ipa_reading": "ɕoŋ¹",
+      "meaning_bilingual": "凶 inauspicious",
+      "pdam22_codepoint": "U+1B36E",
+      "wsf2007_id": 304
+    },
+    {
+      "seq_no": 51,
+      "mojikyo_code": "M069851",
+      "ipa_reading": "fan²",
+      "meaning_bilingual": "文 literary",
+      "pdam22_codepoint": "U+1B381",
+      "wsf2007_id": 75
+    },
+    {
+      "seq_no": 52,
+      "mojikyo_code": "M069852",
+      "ipa_reading": "fu⁴",
+      "meaning_bilingual": "武 martial",
+      "pdam22_codepoint": "U+1B353",
+      "wsf2007_id": 83
+    },
+    {
+      "seq_no": 53,
+      "mojikyo_code": "M069853",
+      "ipa_reading": "fu⁴",
+      "meaning_bilingual": "武 martial",
+      "pdam22_codepoint": "U+1B353",
+      "wsf2007_id": 83
+    },
+    {
+      "seq_no": 54,
+      "mojikyo_code": "M069854",
+      "ipa_reading": "pjet⁸",
+      "meaning_bilingual": "弼 right assistant",
+      "pdam22_codepoint": "U+1B418",
+      "wsf2007_id": 1
+    },
+    {
+      "seq_no": 55,
+      "mojikyo_code": "M069855",
+      "ipa_reading": "pjet⁸",
+      "meaning_bilingual": "弼 right assistant",
+      "pdam22_codepoint": "U+1B418",
+      "wsf2007_id": 1
+    },
+    {
+      "seq_no": 56,
+      "mojikyo_code": "M069856",
+      "ipa_reading": "pu²",
+      "meaning_bilingual": "輔 left assistant",
+      "pdam22_codepoint": "U+1B4B3",
+      "wsf2007_id": 21
+    },
+    {
+      "seq_no": 57,
+      "mojikyo_code": "M069857",
+      "ipa_reading": "pu²",
+      "meaning_bilingual": "輔 left assistant",
+      "pdam22_codepoint": "U+1B4B3",
+      "wsf2007_id": 21
+    },
+    {
+      "seq_no": 58,
+      "mojikyo_code": "M069858",
+      "ipa_reading": "pho⁵",
+      "meaning_bilingual": "破 break",
+      "pdam22_codepoint": "U+1B4B0",
+      "wsf2007_id": 31
+    },
+    {
+      "seq_no": 59,
+      "mojikyo_code": "M069859",
+      "ipa_reading": "pho⁵",
+      "meaning_bilingual": "破 break",
+      "pdam22_codepoint": "U+1B4B0",
+      "wsf2007_id": 31
+    },
+    {
+      "seq_no": 60,
+      "mojikyo_code": "M069860",
+      "ipa_reading": "thaːm¹",
+      "meaning_bilingual": "貪 greedy",
+      "pdam22_codepoint": "U+1B3BD",
+      "wsf2007_id": 144
+    },
+    {
+      "seq_no": 61,
+      "mojikyo_code": "M069861",
+      "ipa_reading": "ljem²",
+      "meaning_bilingual": "廉 honest",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 449
+    },
+    {
+      "seq_no": 62,
+      "mojikyo_code": "M069862",
+      "ipa_reading": "ȶu²",
+      "meaning_bilingual": "巨 huge",
+      "pdam22_codepoint": "U+1B445",
+      "wsf2007_id": 257
+    },
+    {
+      "seq_no": 63,
+      "mojikyo_code": "M069863",
+      "ipa_reading": "ȶu²",
+      "meaning_bilingual": "巨 huge",
+      "pdam22_codepoint": "U+1B445",
+      "wsf2007_id": 257
+    },
+    {
+      "seq_no": 64,
+      "mojikyo_code": "M069864",
+      "ipa_reading": "tsi⁶",
+      "meaning_bilingual": "忌 taboo",
+      "pdam22_codepoint": "U+1B47A",
+      "wsf2007_id": 197
+    },
+    {
+      "seq_no": 65,
+      "mojikyo_code": "M069865",
+      "ipa_reading": "hai²",
+      "meaning_bilingual": "棺 coffin",
+      "pdam22_codepoint": "U+1B4AB",
+      "wsf2007_id": 49
+    },
+    {
+      "seq_no": 66,
+      "mojikyo_code": "M069866",
+      "ipa_reading": "ȶhaŋ⁴, ȶhaŋ¹",
+      "meaning_bilingual": "項, 向 neck; towards",
+      "pdam22_codepoint": "",
+      "wsf2007_id": null
+    },
+    {
+      "seq_no": 67,
+      "mojikyo_code": "M069867",
+      "ipa_reading": "taːŋ¹",
+      "meaning_bilingual": "当 at (time)",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 16
+    },
+    {
+      "seq_no": 68,
+      "mojikyo_code": "M069868",
+      "ipa_reading": "so¹",
+      "meaning_bilingual": "初 first day",
+      "pdam22_codepoint": "U+1B349",
+      "wsf2007_id": 230
+    },
+    {
+      "seq_no": 69,
+      "mojikyo_code": "M069869",
+      "ipa_reading": "so¹",
+      "meaning_bilingual": "初 first day",
+      "pdam22_codepoint": "U+1B349",
+      "wsf2007_id": 230
+    },
+    {
+      "seq_no": 70,
+      "mojikyo_code": "M069870",
+      "ipa_reading": "saːi³",
+      "meaning_bilingual": "問 to ask",
+      "pdam22_codepoint": "U+1B4A9",
+      "wsf2007_id": 223
+    },
+    {
+      "seq_no": 71,
+      "mojikyo_code": "M069871",
+      "ipa_reading": "haːi⁴",
+      "meaning_bilingual": "在 at",
+      "pdam22_codepoint": "U+1B46B",
+      "wsf2007_id": 276
+    },
+    {
+      "seq_no": 72,
+      "mojikyo_code": "M069872",
+      "ipa_reading": "tap⁸",
+      "meaning_bilingual": "踢 to kick",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 119
+    },
+    {
+      "seq_no": 73,
+      "mojikyo_code": "M069873",
+      "ipa_reading": "tap⁸",
+      "meaning_bilingual": "踢 to kick",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 119
+    },
+    {
+      "seq_no": 74,
+      "mojikyo_code": "M069874",
+      "ipa_reading": "tap⁸",
+      "meaning_bilingual": "踢 to kick",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 119
+    },
+    {
+      "seq_no": 75,
+      "mojikyo_code": "M069875",
+      "ipa_reading": "foŋ²",
+      "meaning_bilingual": "逢 to encounter",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 80
+    },
+    {
+      "seq_no": 76,
+      "mojikyo_code": "M069876",
+      "ipa_reading": "foŋ²",
+      "meaning_bilingual": "逢 to encounter",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 80
+    },
+    {
+      "seq_no": 77,
+      "mojikyo_code": "M069877",
+      "ipa_reading": "foŋ²",
+      "meaning_bilingual": "逢 to encounter",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 80
+    },
+    {
+      "seq_no": 78,
+      "mojikyo_code": "M069878",
+      "ipa_reading": "teːn²",
+      "meaning_bilingual": "田 field",
+      "pdam22_codepoint": "U+1B467",
+      "wsf2007_id": 363
+    },
+    {
+      "seq_no": 79,
+      "mojikyo_code": "M069879",
+      "ipa_reading": "teːn²",
+      "meaning_bilingual": "田 field",
+      "pdam22_codepoint": "U+1B467",
+      "wsf2007_id": 363
+    },
+    {
+      "seq_no": 80,
+      "mojikyo_code": "M069880",
+      "ipa_reading": "hən²",
+      "meaning_bilingual": "地方 place",
+      "pdam22_codepoint": "U+1B3A5",
+      "wsf2007_id": 414
+    },
+    {
+      "seq_no": 81,
+      "mojikyo_code": "M069881",
+      "ipa_reading": "hən²",
+      "meaning_bilingual": "地方 place",
+      "pdam22_codepoint": "U+1B3A5",
+      "wsf2007_id": 414
+    },
+    {
+      "seq_no": 82,
+      "mojikyo_code": "M069882",
+      "ipa_reading": "pa²",
+      "meaning_bilingual": "耙 rake",
+      "pdam22_codepoint": "U+1B310",
+      "wsf2007_id": 5
+    },
+    {
+      "seq_no": 83,
+      "mojikyo_code": "M069883",
+      "ipa_reading": "ʔjən⁵",
+      "meaning_bilingual": "官印 official seal",
+      "pdam22_codepoint": "U+1B469",
+      "wsf2007_id": 470
+    },
+    {
+      "seq_no": 84,
+      "mojikyo_code": "M069884",
+      "ipa_reading": "ʔjən⁵",
+      "meaning_bilingual": "官印 official seal",
+      "pdam22_codepoint": "U+1B469",
+      "wsf2007_id": 470
+    },
+    {
+      "seq_no": 85,
+      "mojikyo_code": "M069885",
+      "ipa_reading": "jui⁴",
+      "meaning_bilingual": "位 position",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 319
+    },
+    {
+      "seq_no": 86,
+      "mojikyo_code": "M069886",
+      "ipa_reading": "ka³",
+      "meaning_bilingual": "等 to wait",
+      "pdam22_codepoint": "U+1B438",
+      "wsf2007_id": 332
+    },
+    {
+      "seq_no": 87,
+      "mojikyo_code": "M069887",
+      "ipa_reading": "ndu¹",
+      "meaning_bilingual": "抽 to pull",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 150
+    },
+    {
+      "seq_no": 88,
+      "mojikyo_code": "M069888",
+      "ipa_reading": "nda¹",
+      "meaning_bilingual": "眼 eyes",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 147
+    },
+    {
+      "seq_no": 89,
+      "mojikyo_code": "M069889",
+      "ipa_reading": "ɕi³",
+      "meaning_bilingual": "桌 table",
+      "pdam22_codepoint": "U+1B3F2",
+      "wsf2007_id": 285
+    },
+    {
+      "seq_no": 90,
+      "mojikyo_code": "M069890",
+      "ipa_reading": "pjo⁶",
+      "meaning_bilingual": "壷 pot",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 422
+    },
+    {
+      "seq_no": 91,
+      "mojikyo_code": "M069891",
+      "ipa_reading": "de³",
+      "meaning_bilingual": "梯 ladder",
+      "pdam22_codepoint": "U+1B334",
+      "wsf2007_id": 152
+    },
+    {
+      "seq_no": 92,
+      "mojikyo_code": "M069892",
+      "ipa_reading": "mən²",
+      "meaning_bilingual": "門 door",
+      "pdam22_codepoint": "U+1B4A8",
+      "wsf2007_id": 60
+    },
+    {
+      "seq_no": 93,
+      "mojikyo_code": "M069901",
+      "ipa_reading": "ȶui³ ȶum¹ jaːŋ¹",
+      "meaning_bilingual": "鬼金羊 Gu goldsheep",
+      "pdam22_codepoint": "U+1B4B8",
+      "wsf2007_id": 265
+    },
+    {
+      "seq_no": 94,
+      "mojikyo_code": "M069902",
+      "ipa_reading": "loi² ȶum¹ gau²",
+      "meaning_bilingual": "娄金狗 Lou gold dog",
+      "pdam22_codepoint": "U+1B4C3",
+      "wsf2007_id": 188
+    },
+    {
+      "seq_no": 95,
+      "mojikyo_code": "M069903",
+      "ipa_reading": "ȵu² ȶum¹ ȵu²",
+      "meaning_bilingual": "牛金牛 Niu gold ox",
+      "pdam22_codepoint": "U+1B4D2",
+      "wsf2007_id": 280
+    },
+    {
+      "seq_no": 96,
+      "mojikyo_code": "M069904",
+      "ipa_reading": "qan⁵ ȶum¹ ljoŋ²",
+      "meaning_bilingual": "亢金龍 Kang gold dragon",
+      "pdam22_codepoint": "U+1B4DD",
+      "wsf2007_id": 377
+    },
+    {
+      "seq_no": 97,
+      "mojikyo_code": "M069905",
+      "ipa_reading": "pjək⁷ȵot⁸ ʔu¹",
+      "meaning_bilingual": "畢月乌 Bi moon crow",
+      "pdam22_codepoint": "U+1B4D9",
+      "wsf2007_id": 417
+    },
+    {
+      "seq_no": 98,
+      "mojikyo_code": "M069906",
+      "ipa_reading": "qan⁵ ȵət⁸ ȶi¹",
+      "meaning_bilingual": "昴日鷄 Mao sun rooster",
+      "pdam22_codepoint": "U+1B4D8",
+      "wsf2007_id": 351
+    },
+    {
+      "seq_no": 99,
+      "mojikyo_code": "M069907",
+      "ipa_reading": "ʁui¹ thu³ tsi¹",
+      "meaning_bilingual": "胃土雉 Wei earth pheasant",
+      "pdam22_codepoint": "U+1B4DA",
+      "wsf2007_id": 471
+    },
+    {
+      "seq_no": 100,
+      "mojikyo_code": "M069908",
+      "ipa_reading": "si² fa³ tsu¹",
+      "meaning_bilingual": "室火猪 Shi fire pig",
+      "pdam22_codepoint": "U+1B4CF",
+      "wsf2007_id": 245
+    },
+    {
+      "seq_no": 101,
+      "mojikyo_code": "M069909",
+      "ipa_reading": "ȵui³ thu³ fu²",
+      "meaning_bilingual": "女土蝠 Nü earth bat",
+      "pdam22_codepoint": "U+1B4BC",
+      "wsf2007_id": 444
+    },
+    {
+      "seq_no": 102,
+      "mojikyo_code": "M069910",
+      "ipa_reading": "tsa³ ȵot³ lok³",
+      "meaning_bilingual": "张月鹿 Zhang moon deer",
+      "pdam22_codepoint": "U+1B361",
+      "wsf2007_id": 203
+    },
+    {
+      "seq_no": 103,
+      "mojikyo_code": "M069911",
+      "ipa_reading": "ti³ thu³ lok³",
+      "meaning_bilingual": "氐土貉 Di earth racoon- dog",
+      "pdam22_codepoint": "U+1B4D0",
+      "wsf2007_id": 100
+    },
+    {
+      "seq_no": 104,
+      "mojikyo_code": "M069912",
+      "ipa_reading": "pik⁷ sui³ ɕaŋ¹",
+      "meaning_bilingual": "壁水貐 Bi water yayu",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 419
+    },
+    {
+      "seq_no": 105,
+      "mojikyo_code": "M069913",
+      "ipa_reading": "ɕu³ ȵət³ su³",
+      "meaning_bilingual": "虚日鼠 Xu sun rat",
+      "pdam22_codepoint": "U+1B4CD",
+      "wsf2007_id": 233
+    },
+    {
+      "seq_no": 106,
+      "mojikyo_code": "M069914",
+      "ipa_reading": "thu⁵ mok⁸ hai⁵",
+      "meaning_bilingual": "斗木蟹 Dou wood crab",
+      "pdam22_codepoint": "U+1B4E3",
+      "wsf2007_id": 146
+    },
+    {
+      "seq_no": 107,
+      "mojikyo_code": "M069915",
+      "ipa_reading": "ȶui³ fa³ ʁau¹",
+      "meaning_bilingual": "觜火猴 Zi fire monkey",
+      "pdam22_codepoint": "U+1B4CC",
+      "wsf2007_id": 410
+    },
+    {
+      "seq_no": 108,
+      "mojikyo_code": "M069921",
+      "ipa_reading": "",
+      "meaning_bilingual": "最凶 most inauspicious",
+      "pdam22_codepoint": "",
+      "wsf2007_id": null
+    },
+    {
+      "seq_no": 109,
+      "mojikyo_code": "M069922",
+      "ipa_reading": "",
+      "meaning_bilingual": "梭項鬼 Suoxiang demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 232
+    },
+    {
+      "seq_no": 110,
+      "mojikyo_code": "M069923",
+      "ipa_reading": "",
+      "meaning_bilingual": "蠟血鬼 Laxue demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 182
+    },
+    {
+      "seq_no": 111,
+      "mojikyo_code": "M069924",
+      "ipa_reading": "",
+      "meaning_bilingual": "堂扶鬼 Tangfu demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 117
+    },
+    {
+      "seq_no": 112,
+      "mojikyo_code": "M069925",
+      "ipa_reading": "",
+      "meaning_bilingual": "引貫鬼 Yinguang demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 327
+    },
+    {
+      "seq_no": 113,
+      "mojikyo_code": "M069926",
+      "ipa_reading": "",
+      "meaning_bilingual": "五錘鬼 Wuchui demon",
+      "pdam22_codepoint": "U+1B43E",
+      "wsf2007_id": 356
+    },
+    {
+      "seq_no": 114,
+      "mojikyo_code": "M069927",
+      "ipa_reading": "",
+      "meaning_bilingual": "姑又鬼 Gunu demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 342
+    },
+    {
+      "seq_no": 115,
+      "mojikyo_code": "M069928",
+      "ipa_reading": "",
+      "meaning_bilingual": "五虎鬼 Wuhu demon",
+      "pdam22_codepoint": "U+1B387",
+      "wsf2007_id": 357
+    },
+    {
+      "seq_no": 116,
+      "mojikyo_code": "M069929",
+      "ipa_reading": "",
+      "meaning_bilingual": "勾彩鬼 Goucai demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 371
+    },
+    {
+      "seq_no": 117,
+      "mojikyo_code": "M069930",
+      "ipa_reading": "",
+      "meaning_bilingual": "勾彩鬼 Goucai demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 371
+    },
+    {
+      "seq_no": 118,
+      "mojikyo_code": "M069931",
+      "ipa_reading": "",
+      "meaning_bilingual": "占鬼 Zhan demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 200
+    },
+    {
+      "seq_no": 119,
+      "mojikyo_code": "M069932",
+      "ipa_reading": "",
+      "meaning_bilingual": "沙朋鬼 Shapeng demon",
+      "pdam22_codepoint": "U+1B359",
+      "wsf2007_id": 222
+    },
+    {
+      "seq_no": 120,
+      "mojikyo_code": "M069933",
+      "ipa_reading": "",
+      "meaning_bilingual": "六朵鬼 Liuduo demon",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 457
+    },
+    {
+      "seq_no": 121,
+      "mojikyo_code": "M069934",
+      "ipa_reading": "",
+      "meaning_bilingual": "寨門 village gate",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 130
+    },
+    {
+      "seq_no": 122,
+      "mojikyo_code": "M069935",
+      "ipa_reading": "",
+      "meaning_bilingual": "倒向両辺 collapse on both sides",
+      "pdam22_codepoint": "",
+      "wsf2007_id": null
+    },
+    {
+      "seq_no": 123,
+      "mojikyo_code": "M069936",
+      "ipa_reading": "",
+      "meaning_bilingual": "空房之像 omen of an empty house",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 87
+    },
+    {
+      "seq_no": 124,
+      "mojikyo_code": "M069937",
+      "ipa_reading": "",
+      "meaning_bilingual": "衙官桌 yamen table",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 286
+    },
+    {
+      "seq_no": 125,
+      "mojikyo_code": "M069938",
+      "ipa_reading": "",
+      "meaning_bilingual": "伝細話 to spread rumours",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 273
+    },
+    {
+      "seq_no": 126,
+      "mojikyo_code": "M069939",
+      "ipa_reading": "",
+      "meaning_bilingual": "伝細話 to spread rumours",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 273
+    },
+    {
+      "seq_no": 127,
+      "mojikyo_code": "M069940",
+      "ipa_reading": "",
+      "meaning_bilingual": "樹枝 tree branch",
+      "pdam22_codepoint": "U+1B4E5",
+      "wsf2007_id": 199
+    },
+    {
+      "seq_no": 128,
+      "mojikyo_code": "M069941",
+      "ipa_reading": "",
+      "meaning_bilingual": "樹枝 tree branch",
+      "pdam22_codepoint": "U+1B4E5",
+      "wsf2007_id": 199
+    },
+    {
+      "seq_no": 129,
+      "mojikyo_code": "M069942",
+      "ipa_reading": "",
+      "meaning_bilingual": "死人之像 omen of a dead person",
+      "pdam22_codepoint": "U+1B4B7",
+      "wsf2007_id": 204
+    },
+    {
+      "seq_no": 130,
+      "mojikyo_code": "M069943",
+      "ipa_reading": "",
+      "meaning_bilingual": "死人之像 omen of a dead person",
+      "pdam22_codepoint": "U+1B4B7",
+      "wsf2007_id": 204
+    },
+    {
+      "seq_no": 131,
+      "mojikyo_code": "M069944",
+      "ipa_reading": "",
+      "meaning_bilingual": "死人之像 omen of a dead person",
+      "pdam22_codepoint": "U+1B4B7",
+      "wsf2007_id": 204
+    },
+    {
+      "seq_no": 132,
+      "mojikyo_code": "M069945",
+      "ipa_reading": "",
+      "meaning_bilingual": "死人之像 omen of a dead person",
+      "pdam22_codepoint": "U+1B4B7",
+      "wsf2007_id": 204
+    },
+    {
+      "seq_no": 133,
+      "mojikyo_code": "M069946",
+      "ipa_reading": "",
+      "meaning_bilingual": "火焼死人之像 omen of a dead person from fire",
+      "pdam22_codepoint": "",
+      "wsf2007_id": null
+    },
+    {
+      "seq_no": 134,
+      "mojikyo_code": "M069947",
+      "ipa_reading": "",
+      "meaning_bilingual": "天旋地転 sky turns and earth rotates",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 350
+    },
+    {
+      "seq_no": 135,
+      "mojikyo_code": "M069948",
+      "ipa_reading": "",
+      "meaning_bilingual": "天旋地転 sky turns and earth rotates",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 350
+    },
+    {
+      "seq_no": 136,
+      "mojikyo_code": "M069949",
+      "ipa_reading": "",
+      "meaning_bilingual": "一群人 a crowd of people",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 97
+    },
+    {
+      "seq_no": 137,
+      "mojikyo_code": "M069950",
+      "ipa_reading": "",
+      "meaning_bilingual": "山坳 mountain col",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 214
+    },
+    {
+      "seq_no": 138,
+      "mojikyo_code": "M069951",
+      "ipa_reading": "",
+      "meaning_bilingual": "瓷碗 porcelain bowl",
+      "pdam22_codepoint": "U+1B3AE",
+      "wsf2007_id": 142
+    },
+    {
+      "seq_no": 139,
+      "mojikyo_code": "M069952",
+      "ipa_reading": "",
+      "meaning_bilingual": "水槽 water trough",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 461
+    },
+    {
+      "seq_no": 140,
+      "mojikyo_code": "M069953",
+      "ipa_reading": "",
+      "meaning_bilingual": "滴酒 drops of wine",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 133
+    },
+    {
+      "seq_no": 141,
+      "mojikyo_code": "M069954",
+      "ipa_reading": "",
+      "meaning_bilingual": "殴打状 fighting",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 140
+    },
+    {
+      "seq_no": 142,
+      "mojikyo_code": "M069955",
+      "ipa_reading": "",
+      "meaning_bilingual": "天嘴雞 Heaven’s mouth rooster",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 439
+    },
+    {
+      "seq_no": 143,
+      "mojikyo_code": "M069956",
+      "ipa_reading": "",
+      "meaning_bilingual": "抬凶死者 to carry the body of someone who died unnaturally",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 437
+    },
+    {
+      "seq_no": 144,
+      "mojikyo_code": "M069957",
+      "ipa_reading": "",
+      "meaning_bilingual": "忌打項圈 taboo making neck ornaments",
+      "pdam22_codepoint": "",
+      "wsf2007_id": 198
+    },
+    {
+      "seq_no": 145,
+      "mojikyo_code": "M069958",
+      "ipa_reading": "",
+      "meaning_bilingual": "像猴子一様全身 一無所有 like a monkey — stark naked",
+      "pdam22_codepoint": "",
+      "wsf2007_id": null
+    }
+  ]
+}

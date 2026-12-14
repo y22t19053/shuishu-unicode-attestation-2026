@@ -1,0 +1,274 @@
+row_id	category	n4956_page	pdam22_codepoint	pdam22_name	pdam22_han_gloss	wsf2007_id	wsf2007_gloss	wsf2007_has_variants	wzl2011_id	zjr1980_id	nishida2001_id	mojikyo_id	attested_in_any_5	attested_in_4_academic
+13	01_numbers	24	U+1B454	NNI6 SUB8	二十			False					False	False
+15	01_numbers	25	U+1B3C2	XEEN1	千			False					False	False
+18	01_numbers	25	U+1B3E3	ZOU6	双			False					False	False
+104	08_time_and_seasons	50	U+1B453	QNNAM5	晚上			False					False	False
+106	08_time_and_seasons	51	U+1B4A7	XED7-B	早上			False					False	False
+126	09_direction_and_location	55	U+1B363	QNA3	前			False					False	False
+127	09_direction_and_location	55	U+1B371	LEN2	后			False					False	False
+128	09_direction_and_location	56	U+1B459	XGGAO3	里面			False					False	False
+130	10_sky_and_heavens	56	U+1B3DB	QDAI1 VAN1	太阳			False					False	False
+131	10_sky_and_heavens	56	U+1B30D	DYOU3 DYED7	扫把星			False					False	False
+132	10_sky_and_heavens	57	U+1B39C	LO1	行星			False					False	False
+135	11_weather	57	U+1B37E	YEENG3 GA1	彩虹			False					False	False
+136	11_weather	58	U+1B395	MON1	雾			False					False	False
+147	12_earth_and_geography	60	U+1B327	QDONG1 LAO4	大森林			False					False	False
+151	12_earth_and_geography	61	U+1B451	HEN2-B	地方			False					False	False
+153	12_earth_and_geography	62	U+1B36C	DA3	山地			False					False	False
+155	12_earth_and_geography	62	U+1B399	NDAI5	旱地			False					False	False
+156	12_earth_and_geography	63	U+1B39F	BANG1	垮			False					False	False
+158	12_earth_and_geography	63	U+1B416	DIN2	石			False					False	False
+159	12_earth_and_geography	63	U+1B42D	GGAAM1	山洞			False					False	False
+160	12_earth_and_geography	64	U+1B43B	DA5 WYAAN5	田坝			False					False	False
+176	14_people	67	U+1B313	FAI4 NU4	家族			False					False	False
+177	14_people	68	U+1B315	XGAAN2 FU5	富贵之家			False					False	False
+178	14_people	68	U+1B344	KKOU3-A	男仆			False					False	False
+179	14_people	68	U+1B496	KKOU3-B	女佣			False					False	False
+180	14_people	68	U+1B354	EI3 SOU3	主人			False					False	False
+181	14_people	69	U+1B3F8	SYEEN1	仙			False					False	False
+182	14_people	69	U+1B406	EI3 HO3	潦倒人			False					False	False
+183	14_people	69	U+1B43C	NI4 FU5	富人			False					False	False
+184	14_people	69	U+1B40D	LAAG8	孩子			False					False	False
+185	14_people	70	U+1B482	LAAG8	儿子			False					False	False
+187	14_people	70	U+1B4BD	REN1 DEI2	拿梭镖人			False					False	False
+188	14_people	71	U+1B4BE	REN1 DYAM2	扑碗人			False					False	False
+189	14_people	71	U+1B4C0	REN1 DEI2 JI2	拿旗人			False					False	False
+190	14_people	71	U+1B4C1	DEI1 ZOU6	一对人遭凶亡			False					False	False
+213	15_kinship_terms	76	U+1B35B	XA3	媳妇			False					False	False
+218	16_body_parts	78	U+1B311	NDEN1	身子			False					False	False
+219	16_body_parts	78	U+1B342	HED8	尾巴			False					False	False
+221	16_body_parts	78	U+1B446	DEN3	首			False					False	False
+236	17_animals_birds_bugs	82	U+1B368	QBA3	蝴蝶			False					False	False
+237	17_animals_birds_bugs	82	U+1B471	HONG5	虫蛀			False					False	False
+238	17_animals_birds_bugs	83	U+1B4C6	FA2	羊			False					False	False
+242	17_animals_birds_bugs	84	U+1B4D5	EEB7	鸭			False					False	False
+243	17_animals_birds_bugs	84	U+1B4E4	LU1	马蜂			False					False	False
+269	18_trees_and_plants	89	U+1B3B8	BU2 MBYIU1	葫芦			False					False	False
+270	18_trees_and_plants	90	U+1B40A	SAI6 FAN1	竹林			False					False	False
+271	18_trees_and_plants	90	U+1B489	HNNAANG3	米草			False					False	False
+272	18_trees_and_plants	90	U+1B48A	MYEEN2	棉			False					False	False
+279	19_buildings_structures	92	U+1B319	LUNG5	栏			False					False	False
+280	19_buildings_structures	92	U+1B328	BAAN2	篱笆			False					False	False
+281	19_buildings_structures	92	U+1B32D	DYEEN6	宫殿			False					False	False
+282	19_buildings_structures	93	U+1B32F	SAAN1	宫（掌宫）			False					False	False
+283	19_buildings_structures	93	U+1B390	KKAANG1	椽子			False					False	False
+284	19_buildings_structures	93	U+1B3BE	XGAAN6	晒楼			False					False	False
+285	19_buildings_structures	93	U+1B3FB	XGAAN2 MEN2	衙门			False					False	False
+286	19_buildings_structures	94	U+1B401	SING2	城墙			False					False	False
+288	19_buildings_structures	94	U+1B456	QBAAN3	寨子			False					False	False
+289	19_buildings_structures	94	U+1B47B	HUI6 DAANG2	堂、坐堂			False					False	False
+290	19_buildings_structures	95	U+1B4AE	KUN1	路			False					False	False
+299	20_furniture	97	U+1B31F	UN1 DANG5	凳子			False					False	False
+300	20_furniture	97	U+1B326	UN1 DANG5	椅子			False					False	False
+301	20_furniture	97	U+1B428	DAO2	床			False					False	False
+302	20_furniture	97	U+1B4A3	JA1	架子			False					False	False
+304	21_implements_tools_artefacts	98	U+1B3F3	AAN1 MA4	马鞍			False					False	False
+311	21_implements_tools_artefacts	100	U+1B307	DYUM1 FONG2	孝旗伞			False					False	False
+313	21_implements_tools_artefacts	100	U+1B431	ZUI2	锤			False					False	False
+316	21_implements_tools_artefacts	101	U+1B34E	ZI3	纸			False					False	False
+317	21_implements_tools_artefacts	101	U+1B350	BYONG4	竹箧			False					False	False
+318	21_implements_tools_artefacts	101	U+1B377	KKOU1	勾			False					False	False
+320	21_implements_tools_artefacts	102	U+1B396	ZEENG6	锅			False					False	False
+321	21_implements_tools_artefacts	102	U+1B39B	YIU1	剪刀			False					False	False
+322	21_implements_tools_artefacts	102	U+1B39D	NAAM2	罗盘			False					False	False
+323	21_implements_tools_artefacts	103	U+1B3A0	BEN2 DONG2	铜盆			False					False	False
+324	21_implements_tools_artefacts	103	U+1B3A1	PEEU1 NNAN2	银包			False					False	False
+325	21_implements_tools_artefacts	103	U+1B3A9	QBYAI5	瓢			False					False	False
+326	21_implements_tools_artefacts	103	U+1B3AA	NNAAN1	铜鼓			False					False	False
+328	21_implements_tools_artefacts	104	U+1B3D4	QDYU3	舂杵			False					False	False
+329	21_implements_tools_artefacts	104	U+1B421	LWA1	船			False					False	False
+331	21_implements_tools_artefacts	105	U+1B437	ZI3 LYEEU3	纸幡			False					False	False
+332	21_implements_tools_artefacts	105	U+1B45B	MEI4 NNEI3	木鞭			False					False	False
+333	21_implements_tools_artefacts	105	U+1B45D	XEEN2	钱			False					False	False
+336	21_implements_tools_artefacts	106	U+1B4A5	GUM1	碓			False					False	False
+360	23_food_and_drink	111	U+1B3AB	GEI5	蛋			False					False	False
+368	24_death_funeral_burial	113	U+1B480	HAAG8	地基			False					False	False
+369	24_death_funeral_burial	113	U+1B4AD	BYAI2 LAO4	大重丧			False					False	False
+382	25_divination	116	U+1B38D	DAI6 XONG1	大凶			False					False	False
+385	26_verbs	117	U+1B43A	DANG3	挡			False					False	False
+390	26_verbs	118	U+1B378	DU3 BYAI2	并排			False					False	False
+394	26_verbs	119	U+1B30E	KAAM3	管			False					False	False
+395	26_verbs	120	U+1B30F	ZAM2	躲藏			False					False	False
+396	26_verbs	120	U+1B312	LYEEU2	了			False					False	False
+398	26_verbs	120	U+1B31E	NYEEM6 YU5	喊去			False					False	False
+399	26_verbs	121	U+1B320	DYAB8	砸			False					False	False
+400	26_verbs	121	U+1B325	YAD8 MYA1	牵手			False					False	False
+401	26_verbs	121	U+1B329	BIG7 SUI3	泪涌			False					False	False
+402	26_verbs	121	U+1B32B	DONG2 SEI5	遭讦			False					False	False
+403	26_verbs	122	U+1B331	NNAO6-A	坐落			False					False	False
+404	26_verbs	122	U+1B335	AAN1 QWON5	安稳			False					False	False
+405	26_verbs	122	U+1B337	MAN6-A	丢下			False					False	False
+406	26_verbs	122	U+1B475	MAN6-B	留下			False					False	False
+407	26_verbs	123	U+1B339	YEN2 YUI2	整齐			False					False	False
+408	26_verbs	123	U+1B33A	MYO3	将要			False					False	False
+409	26_verbs	123	U+1B33E	HMAAG7	劈			False					False	False
+410	26_verbs	123	U+1B33F	DOI5	对			False					False	False
+411	26_verbs	124	U+1B340	MEE2	没			False					False	False
+412	26_verbs	124	U+1B345	LA1	架设			False					False	False
+413	26_verbs	124	U+1B347	DYU5	断			False					False	False
+414	26_verbs	124	U+1B351	PYEI5	近			False					False	False
+415	26_verbs	125	U+1B355	NDOU5	装			False					False	False
+416	26_verbs	125	U+1B356	BANG6	扶、撑			False					False	False
+417	26_verbs	125	U+1B357	LYU2 LI2 SUI3	哭丧			False					False	False
+419	26_verbs	126	U+1B35E	DEE5	砍			False					False	False
+420	26_verbs	126	U+1B375	BU1	膨胀			False					False	False
+422	26_verbs	126	U+1B37B	HAM3	扑			False					False	False
+423	26_verbs	127	U+1B389	JED7 SAAD7	劫杀			False					False	False
+424	26_verbs	127	U+1B38B	DAO5	倒			False					False	False
+425	26_verbs	127	U+1B38F	QXGOG7	涨			False					False	False
+426	26_verbs	127	U+1B391	DO5	指向			False					False	False
+427	26_verbs	128	U+1B394	GAM6	闯越			False					False	False
+428	26_verbs	128	U+1B3A6	HUN4	送			False					False	False
+429	26_verbs	128	U+1B3A7	XONG1 QYED7	虫咬			False					False	False
+430	26_verbs	128	U+1B3AC	QYOU5 JA1	败财			False					False	False
+431	26_verbs	129	U+1B3B1	GA4 FA1	乞讨			False					False	False
+433	26_verbs	129	U+1B3B5	KKAG7	相克			False					False	False
+435	26_verbs	130	U+1B3BB	GGAD7 DYU5	剪断			False					False	False
+436	26_verbs	130	U+1B3C3	HAANG4	养			False					False	False
+437	26_verbs	130	U+1B3C4	SOG8-A	属			False					False	False
+438	26_verbs	130	U+1B473	SOG8-B	熟			False					False	False
+439	26_verbs	131	U+1B3C7	GGAAN5	干活			False					False	False
+440	26_verbs	131	U+1B3C9	DOG7	落下			False					False	False
+444	26_verbs	132	U+1B3D6	HAAD8	爬			False					False	False
+445	26_verbs	132	U+1B3D8	QYU3	伸			False					False	False
+446	26_verbs	132	U+1B3DF	GAM3	与			False					False	False
+447	26_verbs	133	U+1B3E0	GUB7	咀嚼			False					False	False
+448	26_verbs	133	U+1B3E5	HAG7	堵塞			False					False	False
+449	26_verbs	133	U+1B3E8	ZYEE1	吃			False					False	False
+450	26_verbs	133	U+1B3ED	HMA3	赚			False					False	False
+451	26_verbs	134	U+1B3EE	UM3	抱			False					False	False
+453	26_verbs	134	U+1B3F7	LAI6	选			False					False	False
+454	26_verbs	134	U+1B3F9	BYAAN6-A	散开			False					False	False
+455	26_verbs	135	U+1B3FC	MING6	命			False					False	False
+456	26_verbs	135	U+1B3FF	NGAAN5	疯			False					False	False
+457	26_verbs	135	U+1B400	QDEI3	得			False					False	False
+458	26_verbs	135	U+1B403	HAANG4	生出			False					False	False
+459	26_verbs	136	U+1B405	UN1	扛			False					False	False
+460	26_verbs	136	U+1B407	MOG8 FONG2	缠绕			False					False	False
+461	26_verbs	136	U+1B40B	VA2	声）			False					False	False
+463	26_verbs	137	U+1B422	PYA3	翻			False					False	False
+464	26_verbs	137	U+1B427	QYON1	站			False					False	False
+465	26_verbs	137	U+1B42A	DU3 HA3	吵架			False					False	False
+466	26_verbs	137	U+1B42C	NUN2	睡			False					False	False
+467	26_verbs	138	U+1B42F	SA5	增殖			False					False	False
+470	26_verbs	138	U+1B43D	DONG2 SEI5	攻讦			False					False	False
+471	26_verbs	139	U+1B444	SU3-B	守			False					False	False
+472	26_verbs	139	U+1B447	DYUNG3	舂			False					False	False
+473	26_verbs	139	U+1B44B	YONG6	用			False					False	False
+474	26_verbs	139	U+1B44D	GGEE4	集市			False					False	False
+475	26_verbs	140	U+1B44F	SA5 XEEN2	挣钱			False					False	False
+476	26_verbs	140	U+1B457	HEE4	造；做			False					False	False
+477	26_verbs	140	U+1B458	BEE1	卖			False					False	False
+478	26_verbs	140	U+1B465	SID7	撕开			False					False	False
+479	26_verbs	141	U+1B468	DA6	过			False					False	False
+480	26_verbs	141	U+1B472	BYED8-B	回环			False					False	False
+481	26_verbs	141	U+1B474	KUI3	衰败			False					False	False
+482	26_verbs	141	U+1B476	JID7	病			False					False	False
+483	26_verbs	142	U+1B477	HAI1	给			False					False	False
+484	26_verbs	142	U+1B479	GGAD7	割			False					False	False
+486	26_verbs	142	U+1B484	LANG6	避开			False					False	False
+487	26_verbs	143	U+1B485	DAAB7	挑			False					False	False
+488	26_verbs	143	U+1B486	XING1 NDA1	斜视			False					False	False
+489	26_verbs	143	U+1B48B	QDYA1	剩			False					False	False
+490	26_verbs	143	U+1B48E	SAO5	烧			False					False	False
+491	26_verbs	144	U+1B48F	BAI1 QNUG7	出去			False					False	False
+492	26_verbs	144	U+1B490	DEI2	拿、捏			False					False	False
+493	26_verbs	144	U+1B493	HUI6	坐			False					False	False
+494	26_verbs	144	U+1B494	YONG2	融化			False					False	False
+495	26_verbs	145	U+1B497	NDAAN5	逃			False					False	False
+496	26_verbs	145	U+1B498	DYUM1-B	积蓄			False					False	False
+497	26_verbs	145	U+1B499	XEN1-B	成			False					False	False
+498	26_verbs	145	U+1B49A	HAI1 GGONG1	出工			False					False	False
+499	26_verbs	146	U+1B49C	DANG1	来			False					False	False
+500	26_verbs	146	U+1B49D	NDYEI3	买			False					False	False
+501	26_verbs	146	U+1B49E	ZUD7	出人才			False					False	False
+502	26_verbs	146	U+1B4A0	XI5 HAAN5	四散			False					False	False
+503	26_verbs	147	U+1B4A1	AM5	披			False					False	False
+504	26_verbs	147	U+1B4B1	DU3 ZEN3	争嘴			False					False	False
+506	26_verbs	147	U+1B4B4	DUI2 NDONG5	打项圈			False					False	False
+507	26_verbs	148	U+1B4BA	DAN3 NDONG5	戴项圈			False					False	False
+508	26_verbs	148	U+1B4BB	GGUI5-B	击打			False					False	False
+509	26_verbs	148	U+1B4BF	HEE4 FAAB7	作法			False					False	False
+510	26_verbs	148	U+1B4E1	VYEN5 MOM6	供鱼			False					False	False
+559	27_adjectives	160	U+1B341	JAN3	紧			False					False	False
+561	27_adjectives	161	U+1B369	GGEEN1	聪明			False					False	False
+562	27_adjectives	161	U+1B36A	DIG7-A	满足			False					False	False
+563	27_adjectives	161	U+1B374	DIG7-B	满、盈			False					False	False
+565	27_adjectives	162	U+1B370	VA3	愚笨			False					False	False
+566	27_adjectives	162	U+1B372	NYUM5	顺			False					False	False
+568	27_adjectives	162	U+1B3B0	GING3	美丽			False					False	False
+569	27_adjectives	163	U+1B3C0	GON5	先			False					False	False
+570	27_adjectives	163	U+1B3C1	LIU4	完			False					False	False
+571	27_adjectives	163	U+1B3CA	BAAG8	白			False					False	False
+572	27_adjectives	163	U+1B3CE	PYEE1	低能			False					False	False
+573	27_adjectives	164	U+1B3D1	FU5	富			False					False	False
+574	27_adjectives	164	U+1B3DA	DU3 QDAO3	和睦、和好			False					False	False
+576	27_adjectives	164	U+1B408	HNGAAN5	冷			False					False	False
+577	27_adjectives	165	U+1B409	HAN5	健康			False					False	False
+578	27_adjectives	165	U+1B412	BYEENG2	平			False					False	False
+579	27_adjectives	165	U+1B435	JA6	假			False					False	False
+580	27_adjectives	165	U+1B455	GGAM1	苦			False					False	False
+581	27_adjectives	166	U+1B45A	XU1 YU3	清澈			False					False	False
+582	27_adjectives	166	U+1B45C	MEE2 DU3	不团结			False					False	False
+583	27_adjectives	166	U+1B45E	YEN2	齐全			False					False	False
+585	27_adjectives	167	U+1B46E	DON2 XGON2	短寿			False					False	False
+586	27_adjectives	167	U+1B47E	PA5-A	坏			False					False	False
+587	27_adjectives	167	U+1B483	NDU3	热			False					False	False
+588	27_adjectives	167	U+1B487	BYA6	富贵			False					False	False
+589	27_adjectives	168	U+1B491	MEI4 NUG8	黄（黄饭花）			False					False	False
+590	27_adjectives	168	U+1B4A2	XEEN6	辛苦			False					False	False
+591	27_adjectives	168	U+1B4A6	BYEEG7	肮脏			False					False	False
+608	28_adverbs	172	U+1B3F5	SUM3	刚刚			False					False	False
+620	29_time_direction_headings	175	U+1B348	DOI5 DOU2	称）			False					False	False
+622	29_time_direction_headings	176	U+1B35F	SO3 SYEEN1	称）			False					False	False
+624	29_time_direction_headings	176	U+1B37C	SA5 SYEENG1	称）			False					False	False
+625	29_time_direction_headings	177	U+1B38A	FONG1 YONG2	称）			False					False	False
+627	29_time_direction_headings	177	U+1B41A	QYEN5 DI4	称）			False					False	False
+631	29_time_direction_headings	179	U+1B48D	FAAM4	称）			False					False	False
+633	29_time_direction_headings	179	U+1B4B5	JU3 PEN1	称）			False					False	False
+634	29_time_direction_headings	180	U+1B4B6	JU3 GGAO3	称）			False					False	False
+699	30_miscellaneous	194	U+1B302	HNGAAN5	冷清			False					False	False
+700	30_miscellaneous	194	U+1B304	BI2 KU1	麻风病			False					False	False
+701	30_miscellaneous	195	U+1B305	QYUM5-A	遍布			False					False	False
+702	30_miscellaneous	195	U+1B317	DI6-B	代			False					False	False
+703	30_miscellaneous	195	U+1B318	GGAM4 MOG8	树桩			False					False	False
+704	30_miscellaneous	195	U+1B324	REN1-A	人才			False					False	False
+705	30_miscellaneous	196	U+1B32C	GWE1	疏			False					False	False
+706	30_miscellaneous	196	U+1B32E	ZAB8	全部			False					False	False
+707	30_miscellaneous	196	U+1B332	GGAG7	自			False					False	False
+708	30_miscellaneous	196	U+1B35A	DI6 HAANG1	人丁发达			False					False	False
+709	30_miscellaneous	197	U+1B35D	BYED8 XONG1	绕凶			False					False	False
+710	30_miscellaneous	197	U+1B366	YUM1-B	荫			False					False	False
+711	30_miscellaneous	197	U+1B36B	GU3 SUB7	程度			False					False	False
+712	30_miscellaneous	197	U+1B36D	BEN3	本			False					False	False
+713	30_miscellaneous	198	U+1B37F	LIN3	翻转			False					False	False
+714	30_miscellaneous	198	U+1B385	MAN1	他			False					False	False
+715	30_miscellaneous	198	U+1B386	LYEEU4 JA1	家产破败			False					False	False
+716	30_miscellaneous	198	U+1B38E	JUI3 SAAD7	鬼转家			False					False	False
+717	30_miscellaneous	199	U+1B39A	LAM1	个			False					False	False
+718	30_miscellaneous	199	U+1B39E	XOD8 LU6	绝路			False					False	False
+720	30_miscellaneous	199	U+1B3B4	XEEN2 BYED8	财满屋			False					False	False
+721	30_miscellaneous	200	U+1B3C5	LO5	声音			False					False	False
+723	30_miscellaneous	200	U+1B3D9	BYAM1	孵			False					False	False
+724	30_miscellaneous	200	U+1B3E6	DAI6 JED7	接连不断之吉			False					False	False
+725	30_miscellaneous	201	U+1B3E9	DEI2 JEN1	领队			False					False	False
+726	30_miscellaneous	201	U+1B3F0	FONG2 DOU3	灵前供盘			False					False	False
+727	30_miscellaneous	201	U+1B3F1	TYEEN1	米天罡			False					False	False
+728	30_miscellaneous	201	U+1B3FD	DA4	排纱线			False					False	False
+729	30_miscellaneous	202	U+1B40F	ZEEM4	煞			False					False	False
+730	30_miscellaneous	202	U+1B413	BIG7 SUI3	泪干			False					False	False
+732	30_miscellaneous	202	U+1B417	BYED8 YING5	刚刚过山坳			False					False	False
+733	30_miscellaneous	203	U+1B419	BYEENG2	平坦、平安			False					False	False
+734	30_miscellaneous	203	U+1B41B	JI3	几			False					False	False
+735	30_miscellaneous	203	U+1B41C	DAI6 SAD7	大煞			False					False	False
+736	30_miscellaneous	203	U+1B41E	LA2 MAANG4	腊忙			False					False	False
+737	30_miscellaneous	204	U+1B425	DIG7 XGAAN2	满屋			False					False	False
+738	30_miscellaneous	204	U+1B452	DU3 DONG2	共同			False					False	False
+739	30_miscellaneous	204	U+1B45F	GWUN5	根本			False					False	False
+740	30_miscellaneous	204	U+1B464	BYA6 SEENG1	六畜兴旺			False					False	False
+741	30_miscellaneous	205	U+1B49B	VAANG6	成活			False					False	False
+742	30_miscellaneous	205	U+1B4AA	HAN5 VI1	火籽			False					False	False
+743	30_miscellaneous	205	U+1B4AF	GGO1 JEN1	队伍慢步移动			False					False	False
+744	30_miscellaneous	205	U+1B4C4	JI1 NGA6 MA4	饥饿如马			False					False	False
+745	30_miscellaneous	206	U+1B4C8	JI1 NGA6	饥饿如猪			False					False	False
+746	30_miscellaneous	206	U+1B4D4	JI1 NGA6	饥饿如鸡			False					False	False

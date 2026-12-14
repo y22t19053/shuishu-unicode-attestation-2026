@@ -1,0 +1,223 @@
+{
+  "campaign": "Sui (Shuishu) 1,021-Manuscript Unicode Attestation & Catalog Rescue",
+  "author": "Jason Yao (Independent Researcher)",
+  "copyright_compliance": "Zero raw scan image redistribution; all attestations use live British Library IIIF ImageService2 region pointers.",
+  "catalog_rescue_sample": {
+    "shelfmark": "EAP460/13/1",
+    "bl_current_title": "Unrecognizible [1980]",
+    "bl_catalog_url": "https://searcharchives.bl.uk/catalog/040-002898462",
+    "iiif_manifest": "https://eap.bl.uk/archive-file/EAP460-13-1/manifest",
+    "rescued_title_zh": "八山忌山龍（封面题签：這本全八[山]）",
+    "rescued_title_en": "Ba shan ji shan long [Taboo Stem-Branch Almanac of the Eight Mountain Dragons]",
+    "village_accession_tag": "摆赖56号 (Bailai Village No. 56, Rongjiang County, Guizhou)",
+    "scribe_owner": "石文锋 (Shi Wenfeng)",
+    "exact_colophon_zh": "一九八零年庚申岁四月廿六日订",
+    "colophon_sexagenary_check": {
+      "gregorian_year": 1980,
+      "expected_ganzhi_year": "庚申",
+      "attested_ganzhi_year": "庚申",
+      "match": true
+    },
+    "iiif_evidence_regions": [
+      {
+        "field": "cover_colophon_1980_gengshen",
+        "iiif_url": "https://images.eap.bl.uk/EAP460/EAP460_13_1/0.jp2/pct:70,22,14,55/full/0/default.jpg"
+      },
+      {
+        "field": "cover_scribe_shi_wenfeng",
+        "iiif_url": "https://images.eap.bl.uk/EAP460/EAP460_13_1/0.jp2/pct:43,54,12,18/full/0/default.jpg"
+      },
+      {
+        "field": "folio3_section_header_ba_shan_ji_shan_long",
+        "iiif_url": "https://images.eap.bl.uk/EAP460/EAP460_13_1/3.jp2/pct:78,27,9,20/full/0/default.jpg"
+      }
+    ]
+  },
+  "dead_judge_2_qiyuan_420_matrix_proof": {
+    "shelfmark": "EAP460/13/2",
+    "title": "Ershi ba xiu [1982] (二十八宿七元甲子表)",
+    "iiif_manifest": "https://eap.bl.uk/archive-file/EAP460-13-2/manifest",
+    "supercycle_lcm_days": 420,
+    "epochs_rows": 7,
+    "ganzhi_cols": 60,
+    "closed_form_law": "M(k, d) = (10 + 4*k + d) mod 28, where M_0 = 10 (虚日鼠, Xu Ri Shu)",
+    "shift_invariant": "M(k - 1, d + 4) == M(k, d) for all 1 <= k <= 6, 0 <= d <= 55",
+    "unicode_dual_tradition_discovery": [
+      {
+        "mansion_index": 14,
+        "han_name": "奎木狼",
+        "pdam22_cp": "U+1B3B9",
+        "wsf2007_id": "387",
+        "zjr1980_id": "60",
+        "verified_cells": [
+          {
+            "epoch_k": 0,
+            "day_d": 4,
+            "ganzhi": "戊辰",
+            "canvas": "1.jp2"
+          },
+          {
+            "epoch_k": 1,
+            "day_d": 0,
+            "ganzhi": "甲子",
+            "canvas": "1.jp2"
+          }
+        ],
+        "finding": "Attested as coiled spiral shell (Sui homophone qhu1 = snail), proving spiral glyph is Mansion 14 (奎木狼), NOT Mansion 26 (翼火蛇)."
+      },
+      {
+        "mansion_index": 23,
+        "han_name": "柳土獐",
+        "pdam22_cp": "U+1B4E2",
+        "wsf2007_id": "191",
+        "verified_cells": [
+          {
+            "epoch_k": 3,
+            "day_d": 1,
+            "ganzhi": "乙丑",
+            "canvas": "1.jp2"
+          },
+          {
+            "epoch_k": 2,
+            "day_d": 5,
+            "ganzhi": "己巳",
+            "canvas": "2.jp2"
+          },
+          {
+            "epoch_k": 1,
+            "day_d": 9,
+            "ganzhi": "癸酉",
+            "canvas": "3.jp2"
+          },
+          {
+            "epoch_k": 0,
+            "day_d": 13,
+            "ganzhi": "丁丑",
+            "canvas": "3.jp2"
+          }
+        ],
+        "finding": "Attested across all 4 shifted diagonal cells as winged insect/beetle matching PDAM 2.2 U+1B4E2, geometrically distinct from WSF #191 linear glyph — proving two non-unifiable graphic traditions."
+      },
+      {
+        "mansion_index": 24,
+        "han_name": "星日马",
+        "pdam22_cp": "U+1B4C5",
+        "wsf2007_id": "301",
+        "verified_cells": [
+          {
+            "epoch_k": 3,
+            "day_d": 2,
+            "ganzhi": "丙寅",
+            "canvas": "1.jp2"
+          },
+          {
+            "epoch_k": 2,
+            "day_d": 6,
+            "ganzhi": "庚午",
+            "canvas": "2.jp2"
+          },
+          {
+            "epoch_k": 1,
+            "day_d": 10,
+            "ganzhi": "甲戌",
+            "canvas": "3.jp2"
+          }
+        ],
+        "finding": "Attested as full quadruped horse pictograph matching PDAM 2.2 U+1B4C5 vs WSF #301 linearized comb-shape."
+      },
+      {
+        "mansion_index": 25,
+        "han_name": "张月鹿",
+        "pdam22_cp": "U+1B361",
+        "wsf2007_id": "203",
+        "verified_cells": [
+          {
+            "epoch_k": 3,
+            "day_d": 3,
+            "ganzhi": "丁卯",
+            "canvas": "1.jp2"
+          },
+          {
+            "epoch_k": 2,
+            "day_d": 7,
+            "ganzhi": "辛未",
+            "canvas": "2.jp2"
+          },
+          {
+            "epoch_k": 1,
+            "day_d": 11,
+            "ganzhi": "乙亥",
+            "canvas": "3.jp2"
+          }
+        ],
+        "finding": "Attested as 8-legged spider pictograph matching PDAM 2.2 U+1B361 & Mojikyo M069910 vs WSF #203 abstract linear glyph."
+      },
+      {
+        "mansion_index": 3,
+        "han_name": "房日兔",
+        "pdam22_cp": "U+1B4CE",
+        "wsf2007_id": "407",
+        "verified_cells": [
+          {
+            "epoch_k": 5,
+            "day_d": 1,
+            "ganzhi": "乙丑",
+            "canvas": "1.jp2"
+          },
+          {
+            "epoch_k": 4,
+            "day_d": 5,
+            "ganzhi": "己巳",
+            "canvas": "2.jp2"
+          },
+          {
+            "epoch_k": 3,
+            "day_d": 9,
+            "ganzhi": "癸酉",
+            "canvas": "3.jp2"
+          },
+          {
+            "epoch_k": 2,
+            "day_d": 13,
+            "ganzhi": "丁丑",
+            "canvas": "3.jp2"
+          }
+        ],
+        "finding": "Long-eared rabbit pictograph verified across 4 diagonal shift positions (+4 days, -1 epoch)."
+      },
+      {
+        "mansion_index": 7,
+        "han_name": "斗木獬",
+        "pdam22_cp": "U+1B4E3",
+        "wsf2007_id": "146",
+        "verified_cells": [
+          {
+            "epoch_k": 6,
+            "day_d": 1,
+            "ganzhi": "乙丑",
+            "canvas": "1.jp2"
+          },
+          {
+            "epoch_k": 5,
+            "day_d": 5,
+            "ganzhi": "己巳",
+            "canvas": "2.jp2"
+          },
+          {
+            "epoch_k": 4,
+            "day_d": 9,
+            "ganzhi": "癸酉",
+            "canvas": "3.jp2"
+          },
+          {
+            "epoch_k": 3,
+            "day_d": 13,
+            "ganzhi": "丁丑",
+            "canvas": "3.jp2"
+          }
+        ],
+        "finding": "Crab pictograph (matching WSF #146 Sui gloss '斗木蟹' = crab!), one epoch (+60 days == +4 mod 28) below Mansion 3 (房日兔)."
+      }
+    ]
+  }
+}
